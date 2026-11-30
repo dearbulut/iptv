@@ -1268,7 +1268,7 @@
 {"channel":"Kanal8.mk","feed":"HD","site":"alexastream.kanal8.mk","site_id":"Kanal8.mk","site_name":"Kanal 8","lang":"mk","sources":[]}
 {"channel":"AlJazeera2.qa","feed":"HD","site":"aljazeera.com","site_id":"aja#aj2","site_name":"Al Jazeera 2","lang":"ar","sources":[]}
 {"channel":"AlJazeera.qa","feed":"Arabic","site":"aljazeera.com","site_id":"aja#","site_name":"Al Jazeera Arabic","lang":"ar","sources":[]}
-{"channel":"AlJazeera.qa","feed":"English","site":"aljazeera.com","site_id":"aje#","site_name":"Al Jazeera English","lang":"en","sources":[{"host":"worker-9dd4.onrender.com","url":"https://worker-9dd4.onrender.com/guide.xml","format":"XML"},{"host":"worker-9dd4.onrender.com","url":"https://worker-9dd4.onrender.com/guide.xml.gz","format":"GZIP"}]}
+{"channel":"AlJazeera.qa","feed":"English","site":"aljazeera.com","site_id":"aje#","site_name":"Al Jazeera English","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"allente.dk","site_id":"10001","site_name":"NRK1 HD","lang":"da","sources":[]}
 {"channel":null,"feed":null,"site":"allente.dk","site_id":"10002","site_name":"NRK2 HD","lang":"da","sources":[]}
 {"channel":null,"feed":null,"site":"allente.dk","site_id":"10003","site_name":"NRK Super / NRK3 HD","lang":"da","sources":[]}
@@ -1780,7 +1780,7 @@
 {"channel":"MIEM.uy","feed":"SD","site":"anteltv.com.uy","site_id":"2str3","site_name":"MIEM","lang":"es","sources":[]}
 {"channel":null,"feed":null,"site":"anteltv.com.uy","site_id":"2stzy","site_name":"Inti TV","lang":"es","sources":[]}
 {"channel":null,"feed":null,"site":"anteltv.com.uy","site_id":"22s13","site_name":"T5 SATELITAL","lang":"es","sources":[]}
-{"channel":"ANT1Europe.gr","feed":"SD","site":"antennaeurope.gr","site_id":"#","site_name":"ANT1 Europe","lang":"el","sources":[{"host":"worker-9dd4.onrender.com","url":"https://worker-9dd4.onrender.com/guide.xml","format":"XML"},{"host":"worker-9dd4.onrender.com","url":"https://worker-9dd4.onrender.com/guide.xml.gz","format":"GZIP"}]}
+{"channel":"ANT1Europe.gr","feed":"SD","site":"antennaeurope.gr","site_id":"#","site_name":"ANT1 Europe","lang":"el","sources":[]}
 {"channel":"ANT1Pacific.gr","feed":"SD","site":"antennapacific.gr","site_id":"#","site_name":"ANT1 PACIFIC","lang":"el","sources":[]}
 {"channel":"ANT1Satellite.gr","feed":"SD","site":"antennasatellite.gr","site_id":"#","site_name":"ANT1 SATELLITE","lang":"el","sources":[]}
 {"channel":"TVUFOP.br","feed":"HD","site":"app.tvufop.com.br","site_id":"TVUFOP.br@HD","site_name":"TV UFOP","lang":"pt","sources":[]}
