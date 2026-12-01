@@ -184,7 +184,9 @@
 {"channel":"360AfricaTV.ss","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/YWl9o5g.jpeg"}
 {"channel":"360Anime.vn","feed":null,"in_use":true,"tags":[],"width":300,"height":168,"format":"PNG","url":"https://i.ibb.co/1kKR02g/IMG-2884.png"}
 {"channel":"360Bundesliga.vn","feed":null,"in_use":true,"tags":[],"width":1089,"height":479,"format":"PNG","url":"https://i.ibb.co/Z1YC0ZRv/IMG-2880.png"}
+{"channel":"360Doraemon.vn","feed":null,"in_use":true,"tags":[],"width":358,"height":215,"format":"WebP","url":"https://i.ibb.co/DHyC8xZM/IMG-2928.webp"}
 {"channel":"360Golf.vn","feed":null,"in_use":true,"tags":[],"width":181,"height":162,"format":"WebP","url":"https://i.ibb.co/FL5NC29d/IMG-2893.webp"}
+{"channel":"360Movies4K.vn","feed":null,"in_use":true,"tags":[],"width":640,"height":360,"format":"PNG","url":"https://i.ibb.co/G49Jx381/IMG-2886.png"}
 {"channel":"360MrBean.vn","feed":null,"in_use":true,"tags":[],"width":304,"height":215,"format":"WebP","url":"https://static.wikia.nocookie.net/logos/images/1/1d/360_Mr._Bean.png/revision/latest?cb=20261031105652&path-prefix=vi"}
 {"channel":"360News.ru","feed":null,"in_use":true,"tags":[],"width":490,"height":282,"format":"PNG","url":"https://i.imgur.com/YXDeX8q.png"}
 {"channel":"360RFTV.cr","feed":null,"in_use":true,"tags":[],"width":512,"height":341,"format":"PNG","url":"https://i.imgur.com/EBtgnxR.png"}
@@ -797,6 +799,7 @@
 {"channel":"AccuWeatherNOW.us","feed":null,"in_use":true,"tags":[],"width":497,"height":510,"format":"PNG","url":"https://i.imgur.com/M8wbVYK.png"}
 {"channel":"ACECountryRadio.us","feed":null,"in_use":true,"tags":[],"width":300,"height":163,"format":"PNG","url":"https://i.imgur.com/iPtuku6.png"}
 {"channel":"AcehTV.id","feed":null,"in_use":true,"tags":[],"width":459,"height":178,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/id/3/3d/Logo_acehtv.png"}
+{"channel":"AcentoTV.do","feed":"HD","in_use":true,"tags":[],"width":300,"height":269,"format":"WebP","url":"https://www.televisiondominicanaenvivo.com/wp-content/uploads/2025/04/DFD6518B-76B6-452B-BD15-76C104B12236-300x269.png.webp"}
 {"channel":"AcentoTV.do","feed":null,"in_use":true,"tags":[],"width":244,"height":404,"format":"PNG","url":"https://i.imgur.com/jhiZfHf.png"}
 {"channel":"AcequiaTV.ar","feed":null,"in_use":true,"tags":[],"width":122,"height":122,"format":"PNG","url":"https://i.imgur.com/RdGdMCj.png"}
 {"channel":"AcerfiTV.cm","feed":null,"in_use":true,"tags":[],"width":170,"height":120,"format":"PNG","url":"https://i.imgur.com/exX5djJ.png"}
@@ -2558,6 +2561,7 @@
 {"channel":"ATLTelevision.pe","feed":null,"in_use":true,"tags":[],"width":482,"height":414,"format":"JPEG","url":"https://i.imgur.com/24SCg8Q.jpeg"}
 {"channel":"AtmadarshanTV.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/Atmadarshan_TV.png"}
 {"channel":"AtmosferaTelevision.pe","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/lJw0zFQ.png"}
+{"channel":"ATMRozrywka.pl","feed":null,"in_use":true,"tags":[],"width":536,"height":373,"format":"JPEG","url":"https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg"}
 {"channel":"ATMRozrywkaREWORK.pl","feed":null,"in_use":true,"tags":[],"width":392,"height":374,"format":"JPEG","url":"https://i.ibb.co/B5BfmQNs/ATM.jpg"}
 {"channel":"ATMTelevision.pe","feed":null,"in_use":true,"tags":[],"width":320,"height":320,"format":"PNG","url":"https://i.imgur.com/pdmh1pT.png"}
 {"channel":"ATMTV.si","feed":null,"in_use":true,"tags":[],"width":89,"height":65,"format":"PNG","url":"https://i.imgur.com/QCuyELA.png"}
@@ -4028,6 +4032,8 @@
 {"channel":"Boston25Now.us","feed":null,"in_use":true,"tags":[],"width":487,"height":512,"format":"PNG","url":"https://i.imgur.com/YlsspLR.png"}
 {"channel":"BostonCityTV.us","feed":null,"in_use":true,"tags":[],"width":509,"height":510,"format":"PNG","url":"https://i.imgur.com/6UJWhTN.png"}
 {"channel":"BostraTV.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":85,"format":"JPEG","url":"https://i.imgur.com/MPtaSWd.jpg"}
+{"channel":"BotflixKids.us","feed":null,"in_use":true,"tags":[],"width":160,"height":160,"format":"WebP","url":"https://botflixkids.com/assets/img/bk-badge-160.webp"}
+{"channel":"BotflixNewsNetwork.us","feed":null,"in_use":true,"tags":[],"width":184,"height":192,"format":"WebP","url":"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"}
 {"channel":"BotflixRadioo.us","feed":null,"in_use":true,"tags":[],"width":184,"height":192,"format":"WebP","url":"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"}
 {"channel":"BotflixTV.us","feed":null,"in_use":true,"tags":[],"width":184,"height":192,"format":"WebP","url":"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"}
 {"channel":"BotswanaTelevision.bw","feed":null,"in_use":true,"tags":[],"width":290,"height":158,"format":"PNG","url":"https://i.imgur.com/kGFeWcI.png"}
@@ -6734,6 +6740,7 @@
 {"channel":"CityChannel.mx","feed":null,"in_use":true,"tags":[],"width":485,"height":511,"format":"JPEG","url":"https://i.imgur.com/nwyGKXz.jpeg"}
 {"channel":"CityChannel.us","feed":null,"in_use":true,"tags":[],"width":353,"height":353,"format":"PNG","url":"https://i.imgur.com/rxjyF81.png"}
 {"channel":"CityChannelDubuque.us","feed":null,"in_use":true,"tags":[],"width":185,"height":56,"format":"JPEG","url":"https://i.imgur.com/zoEzRgh.jpg"}
+{"channel":"CityChannelHD.in","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs"}
 {"channel":"CityChannelHD.in","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://play-lh.googleusercontent.com/jVbypmZKBHnQD2xcN_p_6CitA-oxAzm_iU5HePN8mmAppOwH5BJaV5taGNdbsIpUyqM"}
 {"channel":"CityChannelPittsburgh.us","feed":null,"in_use":true,"tags":[],"width":318,"height":63,"format":"PNG","url":"https://i.imgur.com/PtTcUp0.png"}
 {"channel":"CityEdenAutoGid.ru","feed":null,"in_use":true,"tags":[],"width":700,"height":440,"format":"PNG","url":"https://i.imgur.com/qpe8L27.png"}
@@ -8753,6 +8760,7 @@
 {"channel":"DisneyPlusCinema.uk","feed":null,"in_use":true,"tags":[],"width":250,"height":178,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Disney%2B_Cinema_2026.webp/250px-Disney%2B_Cinema_2026.webp.png"}
 {"channel":"DisneyStories.in","feed":null,"in_use":true,"tags":[],"width":219,"height":124,"format":"PNG","url":"https://i.imgur.com/nRvkGsv.png"}
 {"channel":"DisneyStories.in","feed":null,"in_use":true,"tags":[],"width":587,"height":416,"format":"PNG","url":"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_STORIES/images/LOGO_HD/LOGO_HD_image.png"}
+{"channel":"DisneyTV.de","feed":null,"in_use":true,"tags":[],"width":423,"height":129,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217"}
 {"channel":"DisneyXD.ca","feed":null,"in_use":true,"tags":[],"width":725,"height":472,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg"}
 {"channel":"DisneyXD.gr","feed":null,"in_use":true,"tags":[],"width":725,"height":472,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg"}
 {"channel":"DisneyXD.in","feed":null,"in_use":true,"tags":[],"width":1000,"height":567,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/f/f6/DisneyXD_2009.svg"}
@@ -9802,6 +9810,7 @@
 {"channel":"ERTMusic.gr","feed":null,"in_use":true,"tags":[],"width":512,"height":106,"format":"PNG","url":"https://i.imgur.com/VrKgtfY.png"}
 {"channel":"ERTNews.gr","feed":"HD","in_use":true,"tags":[],"width":105,"height":36,"format":"SVG","url":"https://www.ert.gr/wp-content/uploads/2025/09/ert-news-white-bg-menu-optimized.svg"}
 {"channel":"ERTNews.gr","feed":null,"in_use":true,"tags":["horizontal"],"width":512,"height":141,"format":"PNG","url":"https://i.imgur.com/HXbsPfB.png"}
+{"channel":"ERTNews2.gr","feed":null,"in_use":true,"tags":[],"width":800,"height":189,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/9/98/ERT_News_2_Logo.png/revision/latest?cb=20220423213529"}
 {"channel":"ErtSahTV.tr","feed":null,"in_use":true,"tags":[],"width":78,"height":96,"format":"PNG","url":"https://i.imgur.com/0cdpsdz.png"}
 {"channel":"ERTSports.gr","feed":null,"in_use":true,"tags":[],"width":161,"height":81,"format":"PNG","url":"https://i.imgur.com/7jYBbGN.png"}
 {"channel":"ERTSports1.gr","feed":null,"in_use":true,"tags":[],"width":469,"height":88,"format":"PNG","url":"https://i.imgur.com/EsczO2H.png"}
@@ -11211,6 +11220,7 @@
 {"channel":"Freenews.am","feed":null,"in_use":true,"tags":[],"width":295,"height":133,"format":"PNG","url":"https://i.imgur.com/N7obzaY.png"}
 {"channel":"FreeportTV3.us","feed":null,"in_use":true,"tags":[],"width":410,"height":76,"format":"PNG","url":"https://i.imgur.com/Q7iaXyh.png"}
 {"channel":"FreeSpeechTV.us","feed":null,"in_use":true,"tags":[],"width":190,"height":153,"format":"PNG","url":"https://i.imgur.com/Qq6heRq.png"}
+{"channel":"FreeStuff.us","feed":null,"in_use":true,"tags":[],"width":296,"height":242,"format":"PNG","url":"https://31u.duckdns.org/logo"}
 {"channel":"FreetownTelevisionNetwork.sl","feed":null,"in_use":true,"tags":[],"width":480,"height":360,"format":"JPEG","url":"https://i.imgur.com/wkAtQdd.jpeg"}
 {"channel":"FreeTV.eg","feed":null,"in_use":true,"tags":[],"width":462,"height":508,"format":"PNG","url":"https://i.imgur.com/9itQ025.png"}
 {"channel":"FreeTV.mg","feed":null,"in_use":true,"tags":[],"width":512,"height":288,"format":"JPEG","url":"https://i.imgur.com/RiLcFwU.jpeg"}
@@ -15386,6 +15396,7 @@
 {"channel":"KrishiPitaara.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/Krishi_Pitaara.png"}
 {"channel":"KrishiTV.np","feed":null,"in_use":true,"tags":[],"width":125,"height":91,"format":"PNG","url":"https://i.imgur.com/358d5b5.png"}
 {"channel":"KristalTV.si","feed":null,"in_use":true,"tags":[],"width":129,"height":111,"format":"PNG","url":"https://i.imgur.com/ReiIlUh.png"}
+{"channel":"Kriti1.gr","feed":null,"in_use":true,"tags":[],"width":1917,"height":1170,"format":"PNG","url":"https://www.kriti1.gr/wp-content/uploads/2024/01/KRHTH1_.png"}
 {"channel":"KritiTV.gr","feed":null,"in_use":true,"tags":[],"width":67,"height":19,"format":"PNG","url":"https://i.imgur.com/X7jKwYl.png"}
 {"channel":"KrolusTV.es","feed":null,"in_use":true,"tags":[],"width":240,"height":56,"format":"PNG","url":"https://i.imgur.com/VlqovOS.png"}
 {"channel":"Kronehit.at","feed":null,"in_use":true,"tags":[],"width":324,"height":235,"format":"PNG","url":"https://i.imgur.com/dQJQv1X.png"}
@@ -21943,6 +21954,7 @@
 {"channel":"PLAYYWellMadeMovie.kr","feed":null,"in_use":true,"tags":[],"width":178,"height":58,"format":"PNG","url":"https://i.imgur.com/9TwBqPd.png"}
 {"channel":"Plazacanal.uy","feed":null,"in_use":true,"tags":[],"width":400,"height":400,"format":"JPEG","url":"https://i.imgur.com/XMwX6qi.jpeg"}
 {"channel":"PlazaTV.cl","feed":null,"in_use":true,"tags":[],"width":404,"height":119,"format":"PNG","url":"https://i.imgur.com/a6fMBfl.png"}
+{"channel":"PleasantProgramming.us","feed":null,"in_use":true,"tags":[],"width":184,"height":192,"format":"WebP","url":"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"}
 {"channel":"PlenaTV.br","feed":null,"in_use":true,"tags":[],"width":200,"height":104,"format":"PNG","url":"https://i.imgur.com/lH4RT7b.png"}
 {"channel":"PlenitudTV.gt","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/BFJ7EGj.png"}
 {"channel":"PlexACTION.us","feed":null,"in_use":true,"tags":[],"width":509,"height":233,"format":"PNG","url":"https://i.imgur.com/UgsVv3Q.png"}
@@ -28522,6 +28534,7 @@
 {"channel":"SuperJTVTeramo.it","feed":null,"in_use":true,"tags":[],"width":446,"height":161,"format":"PNG","url":"https://i.imgur.com/H3uItqg.png"}
 {"channel":"SuperKaosTV.ar","feed":null,"in_use":true,"tags":[],"width":453,"height":465,"format":"PNG","url":"https://i.imgur.com/uOkAHVq.png"}
 {"channel":"Supermama.ua","feed":null,"in_use":true,"tags":[],"width":1538,"height":1014,"format":"JPEG","url":"https://iz.com.ua/wp-content/uploads/2025/11/screenshot_27-4.jpg"}
+{"channel":"SuperMarioBros.us","feed":null,"in_use":true,"tags":[],"width":250,"height":250,"format":"WebP","url":"https://static.wikia.nocookie.net/nintendo/images/9/94/SuperMarioBros.FASTChannel-SamsungTVPlusAustraliaIcon.png/revision/latest?cb=20241130184808&path-prefix=en"}
 {"channel":"SupermarketTV.ru","feed":null,"in_use":true,"tags":[],"width":150,"height":106,"format":"PNG","url":"https://i.imgur.com/ZxZ61Px.png"}
 {"channel":"SuperMix.br","feed":null,"in_use":true,"tags":[],"width":512,"height":351,"format":"PNG","url":"https://i.imgur.com/o9JZguh.png"}
 {"channel":"SuperMovie.mn","feed":null,"in_use":true,"tags":[],"width":2704,"height":366,"format":"PNG","url":"https://www.ddishtv.mn/images/super-movie.png"}
@@ -30378,6 +30391,7 @@
 {"channel":"TlnovelasMexico.mx","feed":null,"in_use":true,"tags":[],"width":150,"height":125,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png"}
 {"channel":"TLNTeleLazioNord.it","feed":null,"in_use":true,"tags":[],"width":498,"height":512,"format":"PNG","url":"https://i.imgur.com/6nos3T6.png"}
 {"channel":"TLPlus.sv","feed":null,"in_use":true,"tags":[],"width":936,"height":807,"format":"PNG","url":"https://tlmas.elektamedia.com/assets/imgs/logo.png"}
+{"channel":"TLPlusSantaAna.sv","feed":null,"in_use":true,"tags":[],"width":994,"height":832,"format":"PNG","url":"https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png"}
 {"channel":"TLSAfrica.tg","feed":null,"in_use":true,"tags":[],"width":225,"height":86,"format":"PNG","url":"https://i.imgur.com/5qlDTp5.png"}
 {"channel":"TLTMolise.it","feed":null,"in_use":true,"tags":[],"width":512,"height":376,"format":"PNG","url":"https://i.imgur.com/4G8fqtn.png"}
 {"channel":"TLUM.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":137,"format":"PNG","url":"https://i.imgur.com/jiQIlXz.png"}
@@ -32147,6 +32161,7 @@
 {"channel":"TVMChannel.ru","feed":null,"in_use":true,"tags":[],"width":198,"height":36,"format":"PNG","url":"https://i.imgur.com/ZX6crqH.png"}
 {"channel":"TVMCordoba.es","feed":null,"in_use":true,"tags":[],"width":290,"height":290,"format":"PNG","url":"https://i.imgur.com/jN5k8Ob.png"}
 {"channel":"TVMedvode.si","feed":null,"in_use":true,"tags":[],"width":512,"height":143,"format":"PNG","url":"https://i.imgur.com/qYKWArT.png"}
+{"channel":"TVMegaBrejo.br","feed":null,"in_use":true,"tags":[],"width":64,"height":64,"format":"JPEG","url":"https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg"}
 {"channel":"TVMEID.ga","feed":null,"in_use":true,"tags":[],"width":512,"height":155,"format":"JPEG","url":"https://i.imgur.com/HiQkSd0.jpeg"}
 {"channel":"TVMeio.br","feed":null,"in_use":true,"tags":[],"width":261,"height":246,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/pt/1/17/Logotipo_da_TV_Meio.png"}
 {"channel":"TVMelos.rs","feed":null,"in_use":true,"tags":[],"width":336,"height":332,"format":"PNG","url":"https://i.imgur.com/PV2jLnZ.png"}
@@ -33403,6 +33418,7 @@
 {"channel":"VantageDance.ee","feed":null,"in_use":true,"tags":[],"width":185,"height":90,"format":"PNG","url":"https://vantagetv.ee/vantage_dance.png"}
 {"channel":"VantageMusic.ee","feed":null,"in_use":true,"tags":[],"width":185,"height":90,"format":"PNG","url":"https://vantagetv.ee/vantage_music.png"}
 {"channel":"VantageRock.ee","feed":null,"in_use":true,"tags":[],"width":185,"height":90,"format":"PNG","url":"https://vantagetv.ee/vantage_rock.png"}
+{"channel":"VantageXmas.ee","feed":null,"in_use":true,"tags":[],"width":220,"height":132,"format":"PNG","url":"https://vantagetv.eu/vantage_christmas.png"}
 {"channel":"VAPATV.lk","feed":null,"in_use":true,"tags":[],"width":512,"height":323,"format":"JPEG","url":"https://i.imgur.com/qkWRBUK.jpeg"}
 {"channel":"VarendraTV.bd","feed":null,"in_use":true,"tags":[],"width":155,"height":158,"format":"JPEG","url":"https://www.jagobd.com/wp-content/uploads/2017/01/varendro-tv.jpg?x50681"}
 {"channel":"VariedTV.ar","feed":null,"in_use":true,"tags":[],"width":512,"height":115,"format":"PNG","url":"https://i.ibb.co/nDdGrQn/LOGO-ID-VARIEDTV-WEB.png"}
@@ -33569,6 +33585,7 @@
 {"channel":"VGNTV.us","feed":null,"in_use":true,"tags":[],"width":236,"height":60,"format":"PNG","url":"https://i.imgur.com/83VsJt2.png"}
 {"channel":"Vgostyakhuskazki.ru","feed":null,"in_use":true,"tags":[],"width":511,"height":201,"format":"PNG","url":"https://i.imgur.com/jNJkLHl.png"}
 {"channel":"VGTV.no","feed":null,"in_use":true,"tags":[],"width":95,"height":95,"format":"PNG","url":"https://i.imgur.com/47Au3bo.png"}
+{"channel":"VH010.us","feed":null,"in_use":true,"tags":[],"width":184,"height":192,"format":"WebP","url":"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"}
 {"channel":"VH1.br","feed":null,"in_use":true,"tags":[],"width":161,"height":81,"format":"PNG","url":"https://i.imgur.com/UdZLSnW.png"}
 {"channel":"VH1.dk","feed":null,"in_use":false,"tags":[],"width":1000,"height":391,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/9/93/VH1_2013.svg"}
 {"channel":"VH1.id","feed":null,"in_use":true,"tags":[],"width":255,"height":154,"format":"PNG","url":"https://i.postimg.cc/nV7t4mvP/255px-VH1-Logo-svg.png"}
