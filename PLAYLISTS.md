@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-11-30 17:32 UTC**.
+> Last updated **2026-12-02 02:44 UTC**.
 
-10,557 channels with a working stream, out of 31,209 indexed. 13,547 streams responded on the last scan.
+10,548 channels with a working stream, out of 31,223 indexed. 13,480 streams responded on the last scan.
 
 ## Main playlists
 
@@ -38,22 +38,22 @@ One playlist per country, best stream per channel.
 
 | Country | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| 🇺🇸 United States | 1,665 | 1,665 | `https://dearbulut.github.io/iptv/playlists/country/us.m3u` |
-| 🇮🇳 India | 814 | 814 | `https://dearbulut.github.io/iptv/playlists/country/in.m3u` |
+| 🇺🇸 United States | 1,667 | 1,667 | `https://dearbulut.github.io/iptv/playlists/country/us.m3u` |
+| 🇮🇳 India | 781 | 781 | `https://dearbulut.github.io/iptv/playlists/country/in.m3u` |
 | 🇷🇺 Russia | 482 | 482 | `https://dearbulut.github.io/iptv/playlists/country/ru.m3u` |
 | 🇩🇪 Germany | 377 | 377 | `https://dearbulut.github.io/iptv/playlists/country/de.m3u` |
 | 🇮🇹 Italy | 288 | 288 | `https://dearbulut.github.io/iptv/playlists/country/it.m3u` |
 | 🇧🇷 Brazil | 282 | 282 | `https://dearbulut.github.io/iptv/playlists/country/br.m3u` |
 | 🇩🇴 Dominican Republic | 244 | 244 | `https://dearbulut.github.io/iptv/playlists/country/do.m3u` |
 | 🇪🇸 Spain | 241 | 241 | `https://dearbulut.github.io/iptv/playlists/country/es.m3u` |
+| 🇷🇴 Romania | 216 | 216 | `https://dearbulut.github.io/iptv/playlists/country/ro.m3u` |
 | 🇬🇧 United Kingdom | 215 | 215 | `https://dearbulut.github.io/iptv/playlists/country/uk.m3u` |
-| 🇷🇴 Romania | 210 | 210 | `https://dearbulut.github.io/iptv/playlists/country/ro.m3u` |
 | 🇫🇷 France | 208 | 208 | `https://dearbulut.github.io/iptv/playlists/country/fr.m3u` |
 | 🇹🇷 Turkiye | 203 | 203 | `https://dearbulut.github.io/iptv/playlists/country/tr.m3u` |
 | 🇨🇱 Chile | 200 | 200 | `https://dearbulut.github.io/iptv/playlists/country/cl.m3u` |
 | 🇦🇷 Argentina | 187 | 187 | `https://dearbulut.github.io/iptv/playlists/country/ar.m3u` |
 | 🇵🇪 Peru | 182 | 182 | `https://dearbulut.github.io/iptv/playlists/country/pe.m3u` |
-| 🇺🇦 Ukraine | 181 | 181 | `https://dearbulut.github.io/iptv/playlists/country/ua.m3u` |
+| 🇺🇦 Ukraine | 182 | 182 | `https://dearbulut.github.io/iptv/playlists/country/ua.m3u` |
 | 🇲🇽 Mexico | 176 | 176 | `https://dearbulut.github.io/iptv/playlists/country/mx.m3u` |
 | 🇵🇱 Poland | 174 | 174 | `https://dearbulut.github.io/iptv/playlists/country/pl.m3u` |
 | 🇳🇱 Netherlands | 172 | 172 | `https://dearbulut.github.io/iptv/playlists/country/nl.m3u` |
@@ -71,11 +71,11 @@ One playlist per country, best stream per channel.
 | 🇻🇪 Venezuela | 80 | 80 | `https://dearbulut.github.io/iptv/playlists/country/ve.m3u` |
 | 🇧🇴 Bolivia | 79 | 79 | `https://dearbulut.github.io/iptv/playlists/country/bo.m3u` |
 | 🇭🇳 Honduras | 77 | 77 | `https://dearbulut.github.io/iptv/playlists/country/hn.m3u` |
+| 🇧🇬 Bulgaria | 74 | 74 | `https://dearbulut.github.io/iptv/playlists/country/bg.m3u` |
 | 🇰🇷 South Korea | 72 | 72 | `https://dearbulut.github.io/iptv/playlists/country/kr.m3u` |
-| 🇬🇷 Greece | 71 | 71 | `https://dearbulut.github.io/iptv/playlists/country/gr.m3u` |
+| 🇬🇷 Greece | 70 | 70 | `https://dearbulut.github.io/iptv/playlists/country/gr.m3u` |
 | 🇵🇾 Paraguay | 70 | 70 | `https://dearbulut.github.io/iptv/playlists/country/py.m3u` |
 | 🇹🇭 Thailand | 70 | 70 | `https://dearbulut.github.io/iptv/playlists/country/th.m3u` |
-| 🇧🇬 Bulgaria | 69 | 69 | `https://dearbulut.github.io/iptv/playlists/country/bg.m3u` |
 | 🇨🇷 Costa Rica | 67 | 67 | `https://dearbulut.github.io/iptv/playlists/country/cr.m3u` |
 | 🇬🇹 Guatemala | 66 | 66 | `https://dearbulut.github.io/iptv/playlists/country/gt.m3u` |
 | 🇸🇰 Slovakia | 63 | 63 | `https://dearbulut.github.io/iptv/playlists/country/sk.m3u` |
@@ -88,28 +88,28 @@ One playlist per country, best stream per channel.
 | 🇰🇿 Kazakhstan | 45 | 45 | `https://dearbulut.github.io/iptv/playlists/country/kz.m3u` |
 | 🇦🇪 United Arab Emirates | 42 | 42 | `https://dearbulut.github.io/iptv/playlists/country/ae.m3u` |
 | 🇧🇪 Belgium | 41 | 41 | `https://dearbulut.github.io/iptv/playlists/country/be.m3u` |
+| 🇸🇻 El Salvador | 39 | 39 | `https://dearbulut.github.io/iptv/playlists/country/sv.m3u` |
 | 🇰🇪 Kenya | 38 | 38 | `https://dearbulut.github.io/iptv/playlists/country/ke.m3u` |
-| 🇸🇻 El Salvador | 38 | 38 | `https://dearbulut.github.io/iptv/playlists/country/sv.m3u` |
 | 🇲🇳 Mongolia | 37 | 37 | `https://dearbulut.github.io/iptv/playlists/country/mn.m3u` |
+| 🇨🇭 Switzerland | 34 | 34 | `https://dearbulut.github.io/iptv/playlists/country/ch.m3u` |
 | 🇺🇿 Uzbekistan | 34 | 34 | `https://dearbulut.github.io/iptv/playlists/country/uz.m3u` |
 | 🇦🇹 Austria | 33 | 33 | `https://dearbulut.github.io/iptv/playlists/country/at.m3u` |
 | 🇷🇸 Serbia | 33 | 33 | `https://dearbulut.github.io/iptv/playlists/country/rs.m3u` |
 | 🇱🇧 Lebanon | 31 | 31 | `https://dearbulut.github.io/iptv/playlists/country/lb.m3u` |
 | 🇹🇼 Taiwan | 31 | 31 | `https://dearbulut.github.io/iptv/playlists/country/tw.m3u` |
-| 🇨🇭 Switzerland | 30 | 30 | `https://dearbulut.github.io/iptv/playlists/country/ch.m3u` |
 | 🇲🇰 North Macedonia | 29 | 29 | `https://dearbulut.github.io/iptv/playlists/country/mk.m3u` |
 | 🇧🇩 Bangladesh | 27 | 27 | `https://dearbulut.github.io/iptv/playlists/country/bd.m3u` |
 | 🇵🇷 Puerto Rico | 26 | 26 | `https://dearbulut.github.io/iptv/playlists/country/pr.m3u` |
+| 🇺🇬 Uganda | 26 | 26 | `https://dearbulut.github.io/iptv/playlists/country/ug.m3u` |
 | 🇰🇭 Cambodia | 25 | 25 | `https://dearbulut.github.io/iptv/playlists/country/kh.m3u` |
-| 🇺🇬 Uganda | 25 | 25 | `https://dearbulut.github.io/iptv/playlists/country/ug.m3u` |
 | 🇭🇷 Croatia | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/country/hr.m3u` |
 | 🇵🇦 Panama | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/country/pa.m3u` |
 | 🇸🇬 Singapore | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/country/sg.m3u` |
 | 🇿🇦 South Africa | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/country/za.m3u` |
 | 🇫🇮 Finland | 23 | 23 | `https://dearbulut.github.io/iptv/playlists/country/fi.m3u` |
 | 🇦🇱 Albania | 22 | 22 | `https://dearbulut.github.io/iptv/playlists/country/al.m3u` |
+| 🇪🇪 Estonia | 22 | 22 | `https://dearbulut.github.io/iptv/playlists/country/ee.m3u` |
 | 🇦🇿 Azerbaijan | 21 | 21 | `https://dearbulut.github.io/iptv/playlists/country/az.m3u` |
-| 🇪🇪 Estonia | 21 | 21 | `https://dearbulut.github.io/iptv/playlists/country/ee.m3u` |
 | 🇭🇰 Hong Kong | 21 | 21 | `https://dearbulut.github.io/iptv/playlists/country/hk.m3u` |
 | 🇱🇰 Sri Lanka | 21 | 21 | `https://dearbulut.github.io/iptv/playlists/country/lk.m3u` |
 | 🇵🇸 Palestine | 21 | 21 | `https://dearbulut.github.io/iptv/playlists/country/ps.m3u` |
@@ -117,6 +117,7 @@ One playlist per country, best stream per channel.
 | 🇳🇿 New Zealand | 20 | 20 | `https://dearbulut.github.io/iptv/playlists/country/nz.m3u` |
 | 🇨🇲 Cameroon | 19 | 19 | `https://dearbulut.github.io/iptv/playlists/country/cm.m3u` |
 | 🇯🇴 Jordan | 19 | 19 | `https://dearbulut.github.io/iptv/playlists/country/jo.m3u` |
+| 🇯🇵 Japan | 19 | 19 | `https://dearbulut.github.io/iptv/playlists/country/jp.m3u` |
 | 🇱🇹 Lithuania | 19 | 19 | `https://dearbulut.github.io/iptv/playlists/country/lt.m3u` |
 | 🇲🇩 Moldova | 19 | 19 | `https://dearbulut.github.io/iptv/playlists/country/md.m3u` |
 | 🇲🇲 Myanmar | 19 | 19 | `https://dearbulut.github.io/iptv/playlists/country/mm.m3u` |
@@ -124,14 +125,13 @@ One playlist per country, best stream per channel.
 | 🇨🇩 Democratic Republic of the Congo | 18 | 18 | `https://dearbulut.github.io/iptv/playlists/country/cd.m3u` |
 | 🇨🇮 Ivory Coast | 18 | 18 | `https://dearbulut.github.io/iptv/playlists/country/ci.m3u` |
 | 🇨🇾 Cyprus | 18 | 18 | `https://dearbulut.github.io/iptv/playlists/country/cy.m3u` |
-| 🇯🇵 Japan | 18 | 18 | `https://dearbulut.github.io/iptv/playlists/country/jp.m3u` |
 | 🇧🇾 Belarus | 17 | 17 | `https://dearbulut.github.io/iptv/playlists/country/by.m3u` |
 | 🇪🇬 Egypt | 17 | 17 | `https://dearbulut.github.io/iptv/playlists/country/eg.m3u` |
+| 🇶🇦 Qatar | 17 | 17 | `https://dearbulut.github.io/iptv/playlists/country/qa.m3u` |
 | 🇦🇫 Afghanistan | 16 | 16 | `https://dearbulut.github.io/iptv/playlists/country/af.m3u` |
 | 🇧🇦 Bosnia and Herzegovina | 16 | 16 | `https://dearbulut.github.io/iptv/playlists/country/ba.m3u` |
-| 🇶🇦 Qatar | 16 | 16 | `https://dearbulut.github.io/iptv/playlists/country/qa.m3u` |
+| 🇮🇪 Ireland | 15 | 15 | `https://dearbulut.github.io/iptv/playlists/country/ie.m3u` |
 | 🇬🇪 Georgia | 14 | 14 | `https://dearbulut.github.io/iptv/playlists/country/ge.m3u` |
-| 🇮🇪 Ireland | 14 | 14 | `https://dearbulut.github.io/iptv/playlists/country/ie.m3u` |
 | 🇸🇳 Senegal | 14 | 14 | `https://dearbulut.github.io/iptv/playlists/country/sn.m3u` |
 | 🇹🇯 Tajikistan | 14 | 14 | `https://dearbulut.github.io/iptv/playlists/country/tj.m3u` |
 | 🇧🇯 Benin | 13 | 13 | `https://dearbulut.github.io/iptv/playlists/country/bj.m3u` |
@@ -167,12 +167,12 @@ One playlist per country, best stream per channel.
 | 🇹🇿 Tanzania | 7 | 7 | `https://dearbulut.github.io/iptv/playlists/country/tz.m3u` |
 | 🇧🇫 Burkina Faso | 6 | 6 | `https://dearbulut.github.io/iptv/playlists/country/bf.m3u` |
 | 🇧🇶 Bonaire | 6 | 6 | `https://dearbulut.github.io/iptv/playlists/country/bq.m3u` |
+| 🇬🇳 Guinea | 6 | 6 | `https://dearbulut.github.io/iptv/playlists/country/gn.m3u` |
 | 🇲🇶 Martinique | 6 | 6 | `https://dearbulut.github.io/iptv/playlists/country/mq.m3u` |
 | 🇲🇾 Malaysia | 6 | 6 | `https://dearbulut.github.io/iptv/playlists/country/my.m3u` |
 | 🇸🇽 Sint Maarten | 6 | 6 | `https://dearbulut.github.io/iptv/playlists/country/sx.m3u` |
 | 🇧🇭 Bahrain | 5 | 5 | `https://dearbulut.github.io/iptv/playlists/country/bh.m3u` |
 | 🇨🇬 Republic of the Congo | 5 | 5 | `https://dearbulut.github.io/iptv/playlists/country/cg.m3u` |
-| 🇬🇳 Guinea | 5 | 5 | `https://dearbulut.github.io/iptv/playlists/country/gn.m3u` |
 | 🇬🇵 Guadeloupe | 5 | 5 | `https://dearbulut.github.io/iptv/playlists/country/gp.m3u` |
 | 🇴🇲 Oman | 5 | 5 | `https://dearbulut.github.io/iptv/playlists/country/om.m3u` |
 | 🇧🇸 Bahamas | 4 | 4 | `https://dearbulut.github.io/iptv/playlists/country/bs.m3u` |
@@ -231,31 +231,31 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,564 | 2,564 | `https://dearbulut.github.io/iptv/playlists/category/general.m3u` |
-| News | 1,031 | 1,031 | `https://dearbulut.github.io/iptv/playlists/category/news.m3u` |
-| Entertainment | 841 | 841 | `https://dearbulut.github.io/iptv/playlists/category/entertainment.m3u` |
-| Religious | 788 | 788 | `https://dearbulut.github.io/iptv/playlists/category/religious.m3u` |
+| General | 2,572 | 2,572 | `https://dearbulut.github.io/iptv/playlists/category/general.m3u` |
+| News | 1,027 | 1,027 | `https://dearbulut.github.io/iptv/playlists/category/news.m3u` |
+| Entertainment | 832 | 832 | `https://dearbulut.github.io/iptv/playlists/category/entertainment.m3u` |
+| Religious | 780 | 780 | `https://dearbulut.github.io/iptv/playlists/category/religious.m3u` |
 | Music | 763 | 763 | `https://dearbulut.github.io/iptv/playlists/category/music.m3u` |
-| Movies | 639 | 639 | `https://dearbulut.github.io/iptv/playlists/category/movies.m3u` |
-| Sports | 463 | 463 | `https://dearbulut.github.io/iptv/playlists/category/sports.m3u` |
+| Movies | 636 | 636 | `https://dearbulut.github.io/iptv/playlists/category/movies.m3u` |
+| Sports | 465 | 465 | `https://dearbulut.github.io/iptv/playlists/category/sports.m3u` |
 | Kids | 392 | 392 | `https://dearbulut.github.io/iptv/playlists/category/kids.m3u` |
-| Series | 391 | 391 | `https://dearbulut.github.io/iptv/playlists/category/series.m3u` |
-| Documentary | 221 | 221 | `https://dearbulut.github.io/iptv/playlists/category/documentary.m3u` |
-| Education | 196 | 196 | `https://dearbulut.github.io/iptv/playlists/category/education.m3u` |
+| Series | 392 | 392 | `https://dearbulut.github.io/iptv/playlists/category/series.m3u` |
+| Documentary | 223 | 223 | `https://dearbulut.github.io/iptv/playlists/category/documentary.m3u` |
+| Education | 195 | 195 | `https://dearbulut.github.io/iptv/playlists/category/education.m3u` |
 | Culture | 190 | 190 | `https://dearbulut.github.io/iptv/playlists/category/culture.m3u` |
 | Legislative | 177 | 177 | `https://dearbulut.github.io/iptv/playlists/category/legislative.m3u` |
 | Comedy | 152 | 152 | `https://dearbulut.github.io/iptv/playlists/category/comedy.m3u` |
 | Lifestyle | 150 | 150 | `https://dearbulut.github.io/iptv/playlists/category/lifestyle.m3u` |
-| Animation | 119 | 119 | `https://dearbulut.github.io/iptv/playlists/category/animation.m3u` |
+| Animation | 122 | 122 | `https://dearbulut.github.io/iptv/playlists/category/animation.m3u` |
 | Shop | 80 | 80 | `https://dearbulut.github.io/iptv/playlists/category/shop.m3u` |
 | Classic | 76 | 76 | `https://dearbulut.github.io/iptv/playlists/category/classic.m3u` |
 | Business | 72 | 72 | `https://dearbulut.github.io/iptv/playlists/category/business.m3u` |
 | Outdoor | 67 | 67 | `https://dearbulut.github.io/iptv/playlists/category/outdoor.m3u` |
 | Travel | 63 | 63 | `https://dearbulut.github.io/iptv/playlists/category/travel.m3u` |
-| Cooking | 56 | 56 | `https://dearbulut.github.io/iptv/playlists/category/cooking.m3u` |
+| Cooking | 57 | 57 | `https://dearbulut.github.io/iptv/playlists/category/cooking.m3u` |
 | Family | 49 | 49 | `https://dearbulut.github.io/iptv/playlists/category/family.m3u` |
 | Public | 35 | 35 | `https://dearbulut.github.io/iptv/playlists/category/public.m3u` |
-| Auto | 31 | 31 | `https://dearbulut.github.io/iptv/playlists/category/auto.m3u` |
+| Auto | 32 | 32 | `https://dearbulut.github.io/iptv/playlists/category/auto.m3u` |
 | Science | 23 | 23 | `https://dearbulut.github.io/iptv/playlists/category/science.m3u` |
 | Weather | 17 | 17 | `https://dearbulut.github.io/iptv/playlists/category/weather.m3u` |
 | Relax | 11 | 11 | `https://dearbulut.github.io/iptv/playlists/category/relax.m3u` |
@@ -272,41 +272,41 @@ One playlist per broadcast language.
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,562 | 2,562 | `https://dearbulut.github.io/iptv/playlists/language/eng.m3u` |
-| Spanish | 2,377 | 2,377 | `https://dearbulut.github.io/iptv/playlists/language/spa.m3u` |
+| English | 2,572 | 2,572 | `https://dearbulut.github.io/iptv/playlists/language/eng.m3u` |
+| Spanish | 2,379 | 2,379 | `https://dearbulut.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 614 | 614 | `https://dearbulut.github.io/iptv/playlists/language/rus.m3u` |
-| Portuguese | 514 | 514 | `https://dearbulut.github.io/iptv/playlists/language/por.m3u` |
-| French | 489 | 489 | `https://dearbulut.github.io/iptv/playlists/language/fra.m3u` |
-| Arabic | 352 | 352 | `https://dearbulut.github.io/iptv/playlists/language/ara.m3u` |
-| Italian | 349 | 349 | `https://dearbulut.github.io/iptv/playlists/language/ita.m3u` |
-| Hindi | 340 | 340 | `https://dearbulut.github.io/iptv/playlists/language/hin.m3u` |
-| German | 324 | 324 | `https://dearbulut.github.io/iptv/playlists/language/deu.m3u` |
-| Romanian | 244 | 244 | `https://dearbulut.github.io/iptv/playlists/language/ron.m3u` |
-| Chinese | 231 | 231 | `https://dearbulut.github.io/iptv/playlists/language/zho.m3u` |
+| Portuguese | 515 | 515 | `https://dearbulut.github.io/iptv/playlists/language/por.m3u` |
+| French | 492 | 492 | `https://dearbulut.github.io/iptv/playlists/language/fra.m3u` |
+| Arabic | 354 | 354 | `https://dearbulut.github.io/iptv/playlists/language/ara.m3u` |
+| Italian | 351 | 351 | `https://dearbulut.github.io/iptv/playlists/language/ita.m3u` |
+| Hindi | 326 | 326 | `https://dearbulut.github.io/iptv/playlists/language/hin.m3u` |
+| German | 326 | 326 | `https://dearbulut.github.io/iptv/playlists/language/deu.m3u` |
+| Romanian | 249 | 249 | `https://dearbulut.github.io/iptv/playlists/language/ron.m3u` |
+| Chinese | 232 | 232 | `https://dearbulut.github.io/iptv/playlists/language/zho.m3u` |
+| Dutch | 206 | 206 | `https://dearbulut.github.io/iptv/playlists/language/nld.m3u` |
 | Persian | 205 | 205 | `https://dearbulut.github.io/iptv/playlists/language/fas.m3u` |
-| Dutch | 205 | 205 | `https://dearbulut.github.io/iptv/playlists/language/nld.m3u` |
-| Turkish | 195 | 195 | `https://dearbulut.github.io/iptv/playlists/language/tur.m3u` |
-| Ukrainian | 181 | 181 | `https://dearbulut.github.io/iptv/playlists/language/ukr.m3u` |
+| Turkish | 196 | 196 | `https://dearbulut.github.io/iptv/playlists/language/tur.m3u` |
+| Ukrainian | 182 | 182 | `https://dearbulut.github.io/iptv/playlists/language/ukr.m3u` |
 | Polish | 177 | 177 | `https://dearbulut.github.io/iptv/playlists/language/pol.m3u` |
 | Hungarian | 169 | 169 | `https://dearbulut.github.io/iptv/playlists/language/hun.m3u` |
-| Indonesian | 141 | 141 | `https://dearbulut.github.io/iptv/playlists/language/ind.m3u` |
-| Vietnamese | 120 | 120 | `https://dearbulut.github.io/iptv/playlists/language/vie.m3u` |
-| Danish | 119 | 119 | `https://dearbulut.github.io/iptv/playlists/language/dan.m3u` |
-| Tamil | 108 | 108 | `https://dearbulut.github.io/iptv/playlists/language/tam.m3u` |
-| Swedish | 102 | 102 | `https://dearbulut.github.io/iptv/playlists/language/swe.m3u` |
-| Bengali | 97 | 97 | `https://dearbulut.github.io/iptv/playlists/language/ben.m3u` |
-| Greek | 93 | 93 | `https://dearbulut.github.io/iptv/playlists/language/ell.m3u` |
-| Bulgarian | 91 | 91 | `https://dearbulut.github.io/iptv/playlists/language/bul.m3u` |
+| Indonesian | 142 | 142 | `https://dearbulut.github.io/iptv/playlists/language/ind.m3u` |
+| Vietnamese | 121 | 121 | `https://dearbulut.github.io/iptv/playlists/language/vie.m3u` |
+| Danish | 120 | 120 | `https://dearbulut.github.io/iptv/playlists/language/dan.m3u` |
+| Tamil | 105 | 105 | `https://dearbulut.github.io/iptv/playlists/language/tam.m3u` |
+| Swedish | 103 | 103 | `https://dearbulut.github.io/iptv/playlists/language/swe.m3u` |
+| Bulgarian | 96 | 96 | `https://dearbulut.github.io/iptv/playlists/language/bul.m3u` |
+| Bengali | 94 | 94 | `https://dearbulut.github.io/iptv/playlists/language/ben.m3u` |
+| Greek | 92 | 92 | `https://dearbulut.github.io/iptv/playlists/language/ell.m3u` |
 | Czech | 88 | 88 | `https://dearbulut.github.io/iptv/playlists/language/ces.m3u` |
-| Malayalam | 88 | 88 | `https://dearbulut.github.io/iptv/playlists/language/mal.m3u` |
 | Urdu | 86 | 86 | `https://dearbulut.github.io/iptv/playlists/language/urd.m3u` |
-| Norwegian | 85 | 85 | `https://dearbulut.github.io/iptv/playlists/language/nor.m3u` |
+| Norwegian | 86 | 86 | `https://dearbulut.github.io/iptv/playlists/language/nor.m3u` |
+| Malayalam | 82 | 82 | `https://dearbulut.github.io/iptv/playlists/language/mal.m3u` |
 | Korean | 81 | 81 | `https://dearbulut.github.io/iptv/playlists/language/kor.m3u` |
-| Thai | 78 | 78 | `https://dearbulut.github.io/iptv/playlists/language/tha.m3u` |
-| Panjabi | 76 | 76 | `https://dearbulut.github.io/iptv/playlists/language/pan.m3u` |
-| Telugu | 72 | 72 | `https://dearbulut.github.io/iptv/playlists/language/tel.m3u` |
+| Thai | 79 | 79 | `https://dearbulut.github.io/iptv/playlists/language/tha.m3u` |
+| Panjabi | 72 | 72 | `https://dearbulut.github.io/iptv/playlists/language/pan.m3u` |
 | Slovak | 70 | 70 | `https://dearbulut.github.io/iptv/playlists/language/slk.m3u` |
-| Finnish | 58 | 58 | `https://dearbulut.github.io/iptv/playlists/language/fin.m3u` |
+| Telugu | 68 | 68 | `https://dearbulut.github.io/iptv/playlists/language/tel.m3u` |
+| Finnish | 59 | 59 | `https://dearbulut.github.io/iptv/playlists/language/fin.m3u` |
 | Hebrew | 47 | 47 | `https://dearbulut.github.io/iptv/playlists/language/heb.m3u` |
 | Kazakh | 46 | 46 | `https://dearbulut.github.io/iptv/playlists/language/kaz.m3u` |
 | Albanian | 45 | 45 | `https://dearbulut.github.io/iptv/playlists/language/sqi.m3u` |
@@ -315,17 +315,17 @@ One playlist per broadcast language.
 | Serbian | 39 | 39 | `https://dearbulut.github.io/iptv/playlists/language/srp.m3u` |
 | Kurdish | 35 | 35 | `https://dearbulut.github.io/iptv/playlists/language/kur.m3u` |
 | Uzbek | 34 | 34 | `https://dearbulut.github.io/iptv/playlists/language/uzb.m3u` |
-| Kannada | 33 | 33 | `https://dearbulut.github.io/iptv/playlists/language/kan.m3u` |
+| Kannada | 30 | 30 | `https://dearbulut.github.io/iptv/playlists/language/kan.m3u` |
 | Croatian | 28 | 28 | `https://dearbulut.github.io/iptv/playlists/language/hrv.m3u` |
 | Macedonian | 26 | 26 | `https://dearbulut.github.io/iptv/playlists/language/mkd.m3u` |
 | Slovenian | 25 | 25 | `https://dearbulut.github.io/iptv/playlists/language/slv.m3u` |
 | Swahili | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/language/swa.m3u` |
-| Marathi | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/language/mar.m3u` |
 | Gujarati | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/language/guj.m3u` |
 | Khmer | 24 | 24 | `https://dearbulut.github.io/iptv/playlists/language/khm.m3u` |
 | Pashto | 23 | 23 | `https://dearbulut.github.io/iptv/playlists/language/pus.m3u` |
 | Azerbaijani | 23 | 23 | `https://dearbulut.github.io/iptv/playlists/language/aze.m3u` |
 | Lithuanian | 23 | 23 | `https://dearbulut.github.io/iptv/playlists/language/lit.m3u` |
+| Marathi | 23 | 23 | `https://dearbulut.github.io/iptv/playlists/language/mar.m3u` |
 | Japanese | 23 | 23 | `https://dearbulut.github.io/iptv/playlists/language/jpn.m3u` |
 | Papiamento | 20 | 20 | `https://dearbulut.github.io/iptv/playlists/language/pap.m3u` |
 | Belarusian | 18 | 18 | `https://dearbulut.github.io/iptv/playlists/language/bel.m3u` |
@@ -339,11 +339,11 @@ One playlist per broadcast language.
 | Sinhala | 14 | 14 | `https://dearbulut.github.io/iptv/playlists/language/sin.m3u` |
 | Dari (Parsi) | 13 | 13 | `https://dearbulut.github.io/iptv/playlists/language/prd.m3u` |
 | Bosnian | 13 | 13 | `https://dearbulut.github.io/iptv/playlists/language/bos.m3u` |
+| Malay | 13 | 13 | `https://dearbulut.github.io/iptv/playlists/language/msa.m3u` |
 | Georgian | 13 | 13 | `https://dearbulut.github.io/iptv/playlists/language/kat.m3u` |
-| Oriya (macrolanguage) | 13 | 13 | `https://dearbulut.github.io/iptv/playlists/language/ori.m3u` |
+| Oriya (macrolanguage) | 12 | 12 | `https://dearbulut.github.io/iptv/playlists/language/ori.m3u` |
 | Nepali | 12 | 12 | `https://dearbulut.github.io/iptv/playlists/language/nep.m3u` |
 | Ganda | 12 | 12 | `https://dearbulut.github.io/iptv/playlists/language/lug.m3u` |
-| Malay | 11 | 11 | `https://dearbulut.github.io/iptv/playlists/language/msa.m3u` |
 | Yue Chinese | 11 | 11 | `https://dearbulut.github.io/iptv/playlists/language/yue.m3u` |
 | Bhojpuri | 11 | 11 | `https://dearbulut.github.io/iptv/playlists/language/bho.m3u` |
 | Kirghiz | 11 | 11 | `https://dearbulut.github.io/iptv/playlists/language/kir.m3u` |
