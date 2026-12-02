@@ -10370,13 +10370,13 @@
 {"channel":"CTVInternacional.hn","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/HN"],"timezones":["America/Tegucigalpa"],"languages":["spa"],"format":"480i"}
 {"channel":"CTVLifeChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTVNAKDPlus.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["ben"],"format":"576i"}
-{"channel":"CTVNatureChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
+{"channel":"CTVNatureChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTVNewsChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTVNewsChannel.tw","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TW"],"timezones":["Asia/Taipei"],"languages":["zho"],"format":"480i"}
 {"channel":"CTVQollasuyo.pe","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PE"],"timezones":["America/Lima"],"languages":["spa"],"format":"576i"}
 {"channel":"CTVSciFiChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
-{"channel":"CTVSpeedChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
-{"channel":"CTVWildChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
+{"channel":"CTVSpeedChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
+{"channel":"CTVWildChannel.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CuapacTV.co","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CO"],"timezones":["America/Bogota"],"languages":["spa"],"format":"576i"}
 {"channel":"Cuatro.es","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/ES"],"timezones":["Europe/Madrid"],"languages":["spa"],"format":"1080i"}
 {"channel":"Cuatro.es","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ES"],"timezones":["Europe/Madrid"],"languages":["spa"],"format":"576i"}
@@ -14016,7 +14016,7 @@
 {"channel":"FlashTV.rw","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RW"],"timezones":["Africa/Kigali"],"languages":["eng","kin"],"format":"576i"}
 {"channel":"FlashTV.tr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TR"],"timezones":["Europe/Istanbul"],"languages":["tur"],"format":"576i"}
 {"channel":"FlavaTV.zm","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ZM"],"timezones":["Africa/Lusaka"],"languages":["eng"],"format":"576i"}
-{"channel":"FlavourNetwork.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
+{"channel":"FlavourNetwork.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"FlexStudioRadioTV.bz","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BZ"],"timezones":["America/Belize"],"languages":["spa"],"format":"576i"}
 {"channel":"FlexxTV.jm","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/JM"],"timezones":["America/Jamaica"],"languages":["eng"],"format":"576i"}
 {"channel":"FlicksofFury.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
@@ -17205,7 +17205,7 @@
 {"channel":"HOMEHiroshimaNews.jp","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/JP"],"timezones":["Asia/Tokyo"],"languages":["jpn"],"format":"480i"}
 {"channel":"HomeMadeNation.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"HomeMallTV.bg","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BG"],"timezones":["Europe/Sofia"],"languages":["bul"],"format":"576i"}
-{"channel":"HomeNetwork.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
+{"channel":"HomeNetwork.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"HomeOneTV.bg","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BG"],"timezones":["Europe/Sofia"],"languages":["bul"],"format":"576i"}
 {"channel":"HomePlus.il","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IL"],"timezones":["Asia/Jerusalem"],"languages":["heb"],"format":"576i"}
 {"channel":"HomePlus.ir","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CN"],"timezones":["Asia/Tehran"],"languages":["fas"],"format":"720p"}
@@ -27744,7 +27744,7 @@
 {"channel":"OxygeneTV.pk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PK"],"timezones":["Asia/Karachi"],"languages":["urd"],"format":"720p"}
 {"channel":"OxygenHD.ss","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SS"],"timezones":["Africa/Juba"],"languages":["eng"],"format":"576i"}
 {"channel":"OxygenMusic.hu","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/HU"],"timezones":["Europe/Budapest"],"languages":["hun"],"format":"1080p"}
-{"channel":"OxygenTrueCrime.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
+{"channel":"OxygenTrueCrime.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"OxygenTrueCrime.us","id":"East","name":"East","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"OxygenTrueCrime.us","id":"K21OCD","name":"K21OC-D","alt_names":[],"is_main":false,"broadcast_area":["ct/USCRP"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"OxygenTrueCrime.us","id":"K25NGD","name":"K25NG-D","alt_names":[],"is_main":false,"broadcast_area":["s/US-MO"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
@@ -28035,6 +28035,7 @@
 {"channel":"PAT.bo","id":"SantaCruz","name":"Santa Cruz","alt_names":[],"is_main":true,"broadcast_area":["c/BO"],"timezones":["America/La_Paz"],"languages":["spa"],"format":"576i"}
 {"channel":"PatagoniaRadioTV.cl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CL"],"timezones":["America/Santiago"],"languages":["spa"],"format":"576i"}
 {"channel":"PatagoniaTV.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AR"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"576i"}
+{"channel":"PatefonaTV.il","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IL"],"timezones":["Asia/Jerusalem"],"languages":["eng","rus"],"format":"720p"}
 {"channel":"PateplumaTelevision.hn","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/HN"],"timezones":["America/Tegucigalpa"],"languages":["spa"],"format":"576i"}
 {"channel":"PathwayTV.ng","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NG"],"timezones":["Africa/Lagos"],"languages":["eng"],"format":"576i"}
 {"channel":"PatientChannel.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
@@ -30681,6 +30682,7 @@
 {"channel":"QuassarTV.pe","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["ct/PEHUZ"],"timezones":["America/Lima"],"languages":["spa"],"format":"480i"}
 {"channel":"QuatroTV.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AR"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"576i"}
 {"channel":"QuatroTV.pe","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PE"],"timezones":["America/Lima"],"languages":["spa"],"format":"480i"}
+{"channel":"QUB.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
 {"channel":"QUBEAdultFilms.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"QUBEBetterLiving.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"QUBECollegeatHome.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
@@ -38432,6 +38434,7 @@
 {"channel":"TemaTV.xk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/XK"],"timezones":["Europe/Belgrade"],"languages":["sqi"],"format":"576i"}
 {"channel":"TemeculaTV.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["ct/USTMC"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"TemkoTV.gh","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/GH"],"timezones":["Africa/Accra"],"languages":["eng"],"format":"576i"}
+{"channel":"Temoin.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
 {"channel":"Tempe11.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["s/US-AZ"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"TempleTV.ng","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NG"],"timezones":["Africa/Lagos"],"languages":["eng"],"format":"576i"}
 {"channel":"TempoAfricTV.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US","c/SN"],"timezones":["America/Chicago"],"languages":["fra"],"format":"480i"}
@@ -39854,6 +39857,7 @@
 {"channel":"TribecaChannel.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"TribunaTV.sv","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SV"],"timezones":["America/El_Salvador"],"languages":["spa"],"format":"480i"}
 {"channel":"Trident10TV.bb","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BB"],"timezones":["America/Barbados"],"languages":["eng"],"format":"576i"}
+{"channel":"TRIDITV.ug","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UG"],"timezones":["Africa/Kampala"],"languages":["eng"],"format":"576i"}
 {"channel":"Trigger.za","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ZA"],"timezones":["Africa/Johannesburg"],"languages":["eng"],"format":"576i"}
 {"channel":"TrikolorInfokanal.ru","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["rus"],"format":"576i"}
 {"channel":"TrimedioTV.hu","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/HU"],"timezones":["Europe/Budapest"],"languages":["hun"],"format":"576i"}
@@ -42735,7 +42739,7 @@
 {"channel":"Usadba.ru","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["rus"],"format":"1080i"}
 {"channel":"Usadba.ru","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["rus"],"format":"576i"}
 {"channel":"UsambaraMountainTV.tz","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TZ"],"timezones":["Africa/Dar_es_Salaam"],"languages":["swa"],"format":"576i"}
-{"channel":"USANetwork.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
+{"channel":"USANetwork.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"USANetwork.us","id":"East","name":"East","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"USANetwork.us","id":"EastHD","name":"East HD","alt_names":[],"is_main":false,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"USANetwork.us","id":"West","name":"West","alt_names":[],"is_main":false,"broadcast_area":["c/US"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"480i"}
@@ -42819,8 +42823,8 @@
 {"channel":"V1.cz","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CZ"],"timezones":["Europe/Prague"],"languages":["ces"],"format":"576i"}
 {"channel":"V24tv.cz","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CZ"],"timezones":["Europe/Prague"],"languages":["ces"],"format":"576i"}
 {"channel":"V2BeatTV.bg","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BG"],"timezones":["Europe/Sofia"],"languages":["bul"],"format":"576i"}
-{"channel":"V2BEATTV.it","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UK"],"timezones":["Europe/London"],"languages":["eng"],"format":"576i"}
-{"channel":"V2BEATTV.it","id":"VIIB","name":"VIIB","alt_names":[],"is_main":false,"broadcast_area":["r/WW"],"timezones":["Europe/Rome"],"languages":["eng"],"format":"1080p"}
+{"channel":"V2BEATTV.it","id":"SD","name":"SD","alt_names":[],"is_main":false,"broadcast_area":["c/UK"],"timezones":["Europe/London"],"languages":["eng"],"format":"576i"}
+{"channel":"V2BEATTV.it","id":"VIIB","name":"VIIB","alt_names":[],"is_main":true,"broadcast_area":["r/WW"],"timezones":["Europe/Rome"],"languages":["eng"],"format":"1080p"}
 {"channel":"V2H10.th","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TH"],"timezones":["Asia/Bangkok"],"languages":["tha"],"format":"576i"}
 {"channel":"V2H11.th","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TH"],"timezones":["Asia/Bangkok"],"languages":["tha"],"format":"576i"}
 {"channel":"V2H12.th","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TH"],"timezones":["Asia/Bangkok"],"languages":["tha"],"format":"576i"}

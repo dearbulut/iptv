@@ -7511,6 +7511,7 @@
 {"channel":"CortsValencianes.es","feed":null,"in_use":true,"tags":[],"width":360,"height":179,"format":"PNG","url":"https://i.imgur.com/bVkRBg5.png"}
 {"channel":"CorTV.mx","feed":null,"in_use":true,"tags":[],"width":385,"height":178,"format":"PNG","url":"https://i.imgur.com/NLO7HO4.png"}
 {"channel":"Cositel.pe","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/qYwHNr9.png"}
+{"channel":"COSMO.es","feed":"HD","in_use":true,"tags":[],"width":249,"height":118,"format":"SVG","url":"https://www.canalcosmo.es/img/svgs/logo2026.svg"}
 {"channel":"COSMO.es","feed":null,"in_use":true,"tags":[],"width":161,"height":81,"format":"PNG","url":"https://i.imgur.com/L2KKKuB.png"}
 {"channel":"COSMO.es","feed":"SD","in_use":true,"tags":[],"width":1920,"height":908,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/LOGO_COSMO.png/1920px-LOGO_COSMO.png"}
 {"channel":"CosmoEN.tr","feed":null,"in_use":true,"tags":[],"width":500,"height":281,"format":"PNG","url":"https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/CosmoEN_Logo_White-1-ri2q9ehpitjq0jmyrvz3htjkkkmjvwu7pxfsjppce2.png"}
@@ -21424,6 +21425,7 @@
 {"channel":"PAT.bo","feed":null,"in_use":true,"tags":[],"width":512,"height":282,"format":"PNG","url":"https://i.imgur.com/4A7R2Jt.png"}
 {"channel":"PatagoniaRadioTV.cl","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/oFuWBZO.png"}
 {"channel":"PatagoniaTV.ar","feed":null,"in_use":true,"tags":[],"width":260,"height":176,"format":"JPEG","url":"https://i.imgur.com/Qze7Z77.jpeg"}
+{"channel":"PatefonaTV.il","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://patefona.com/img/icon-512.png"}
 {"channel":"PateplumaTelevision.hn","feed":null,"in_use":true,"tags":[],"width":512,"height":188,"format":"JPEG","url":"https://i.imgur.com/xvT01Qm.jpeg"}
 {"channel":"PathwayTV.ng","feed":null,"in_use":true,"tags":[],"width":128,"height":87,"format":"PNG","url":"https://i.imgur.com/f5RBhS8.png"}
 {"channel":"PatientChannel.us","feed":null,"in_use":true,"tags":[],"width":123,"height":63,"format":"PNG","url":"https://i.imgur.com/l4mx7rE.png"}
@@ -30787,6 +30789,7 @@
 {"channel":"TribecaChannel.us","feed":null,"in_use":true,"tags":[],"width":512,"height":146,"format":"PNG","url":"https://i.imgur.com/JCpFAll.png"}
 {"channel":"TribunaTV.sv","feed":null,"in_use":true,"tags":[],"width":512,"height":423,"format":"PNG","url":"https://i.imgur.com/C5vHpd0.png"}
 {"channel":"Trident10TV.bb","feed":null,"in_use":true,"tags":[],"width":300,"height":300,"format":"PNG","url":"https://i.imgur.com/6DXs4PP.png"}
+{"channel":"TRIDITV.ug","feed":null,"in_use":true,"tags":["horizontal"],"width":1024,"height":223,"format":"JPEG","url":"https://stream.tridi.org/static/tridi-logo.jpg"}
 {"channel":"Trigger.za","feed":null,"in_use":true,"tags":[],"width":169,"height":52,"format":"PNG","url":"https://i.imgur.com/TrlrcWf.png"}
 {"channel":"TrikolorInfokanal.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":472,"format":"PNG","url":"https://i.imgur.com/9oIabmO.png"}
 {"channel":"TrimedioTV.hu","feed":null,"in_use":true,"tags":[],"width":217,"height":154,"format":"PNG","url":"https://i.imgur.com/P4hxWVZ.png"}
@@ -33336,7 +33339,7 @@
 {"channel":"UzReportWorld.uz","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/xuhXuSr.jpg"}
 {"channel":"V1.cz","feed":null,"in_use":true,"tags":[],"width":150,"height":75,"format":"PNG","url":"https://i.imgur.com/jVdiIag.png"}
 {"channel":"V24tv.cz","feed":null,"in_use":true,"tags":[],"width":512,"height":354,"format":"JPEG","url":"https://i.imgur.com/2JL155F.jpg"}
-{"channel":"V2BEATTV.it","feed":null,"in_use":true,"tags":[],"width":457,"height":414,"format":"PNG","url":"https://i.imgur.com/PXGqyLn.png"}
+{"channel":"V2BEATTV.it","feed":null,"in_use":false,"tags":[],"width":457,"height":414,"format":"PNG","url":"https://i.imgur.com/PXGqyLn.png"}
 {"channel":"V2BEATTV.it","feed":"VIIB","in_use":true,"tags":[],"width":300,"height":300,"format":"PNG","url":"https://www.vibee.tv/wp-content/uploads/2026/05/viib-v2beat-logo-white-300.png"}
 {"channel":"V4.no","feed":null,"in_use":true,"tags":[],"width":508,"height":508,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/7/70/V4_%28Norway%29_%282020%29.svg"}
 {"channel":"V5.rs","feed":null,"in_use":true,"tags":[],"width":204,"height":182,"format":"PNG","url":"https://i.imgur.com/pOFYQA0.png"}
