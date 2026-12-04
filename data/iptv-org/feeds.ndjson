@@ -229,6 +229,7 @@
 {"channel":"360News.ru","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["rus"],"format":"576i"}
 {"channel":"360RFTV.cr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CR"],"timezones":["America/Costa_Rica"],"languages":["spa"],"format":"576i"}
 {"channel":"360Tennis.vn","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/VN"],"timezones":["Asia/Ho_Chi_Minh"],"languages":["vie","eng"],"format":"576i"}
+{"channel":"360ThamTuConan.vn","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/VN"],"timezones":["Asia/Ho_Chi_Minh"],"languages":["vie","eng"],"format":"576i"}
 {"channel":"360TuneBox.nl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NL"],"timezones":["Europe/Amsterdam"],"languages":["eng"],"format":"576i"}
 {"channel":"360TV.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["ct/ARBUE"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"576i"}
 {"channel":"360TV.lv","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/LV"],"timezones":["Europe/Riga"],"languages":["lav"],"format":"576i"}
@@ -23151,7 +23152,7 @@
 {"channel":"MiMusicaRomantica.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/HISPAM"],"timezones":["America/New_York"],"languages":["spa"],"format":"576i"}
 {"channel":"MiMusicaSalsa.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/HISPAM"],"timezones":["America/New_York"],"languages":["spa"],"format":"576i"}
 {"channel":"MinberTV.et","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ET"],"timezones":["Africa/Addis_Ababa"],"languages":["amh","orm"],"format":"576i"}
-{"channel":"MindanowNetworkTV.ph","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/PH"],"timezones":["Asia/Manila"],"languages":["eng","tgl","ceb"],"format":"1080p"}
+{"channel":"MindanowNetwork.ph","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/PH"],"timezones":["Asia/Manila"],"languages":["eng","tgl","ceb"],"format":"1080p"}
 {"channel":"MindCastTV.mz","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MZ"],"timezones":["Africa/Maputo"],"languages":["por"],"format":"576i"}
 {"channel":"MinecrafTV.us","id":"Germany","name":"Germany","alt_names":[],"is_main":false,"broadcast_area":["c/DE"],"timezones":["Europe/Berlin"],"languages":["deu"],"format":"576i"}
 {"channel":"MinecrafTV.us","id":"UK","name":"UK","alt_names":[],"is_main":false,"broadcast_area":["c/UK"],"timezones":["Europe/London"],"languages":["eng"],"format":"576i"}
@@ -31408,7 +31409,6 @@
 {"channel":"RaizalTV.co","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CO"],"timezones":["America/Bogota"],"languages":["eng","icr"],"format":"480i"}
 {"channel":"RajAsia.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["tam"],"format":"576i"}
 {"channel":"RajdhaniTV.bd","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/BD"],"timezones":["Asia/Dhaka"],"languages":["ben"],"format":"1080p"}
-{"channel":"RajdhaniTV.bd","id":"SD","name":"SD","alt_names":[],"is_main":false,"broadcast_area":["c/BD"],"timezones":["Asia/Dhaka"],"languages":["ben"],"format":"576i"}
 {"channel":"RajDigitalPlus.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["tam"],"format":"576i"}
 {"channel":"RajeenTV.ps","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PS"],"timezones":["Asia/Gaza"],"languages":["ara"],"format":"576i"}
 {"channel":"RajMusixKannada.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["kan"],"format":"576i"}
@@ -41405,7 +41405,8 @@
 {"channel":"TVMChannel.ru","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["rus"],"format":"576i"}
 {"channel":"TVMCordoba.es","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ES"],"timezones":["Europe/Madrid"],"languages":["spa"],"format":"576i"}
 {"channel":"TVMedvode.si","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SI"],"timezones":["Europe/Ljubljana"],"languages":["slv"],"format":"576i"}
-{"channel":"TVMegaBrejo.br","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"1080i"}
+{"channel":"TVMegaBrejo.br","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"1080i"}
+{"channel":"TVMegaBrejo.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"720p"}
 {"channel":"TVMEID.ga","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/GA"],"timezones":["Africa/Libreville"],"languages":["fra"],"format":"576i"}
 {"channel":"TVMeio.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"576i"}
 {"channel":"TVMelos.rs","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RS"],"timezones":["Europe/Belgrade"],"languages":["srp"],"format":"576i"}

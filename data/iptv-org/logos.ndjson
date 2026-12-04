@@ -191,6 +191,7 @@
 {"channel":"360News.ru","feed":null,"in_use":true,"tags":[],"width":490,"height":282,"format":"PNG","url":"https://i.imgur.com/YXDeX8q.png"}
 {"channel":"360RFTV.cr","feed":null,"in_use":true,"tags":[],"width":512,"height":341,"format":"PNG","url":"https://i.imgur.com/EBtgnxR.png"}
 {"channel":"360Tennis.vn","feed":null,"in_use":true,"tags":[],"width":588,"height":330,"format":"PNG","url":"https://i.ibb.co/JRXXyTMJ/IMG-2894.png"}
+{"channel":"360ThamTuConan.vn","feed":null,"in_use":true,"tags":[],"width":441,"height":215,"format":"WebP","url":"https://static.wikia.nocookie.net/logos/images/7/7f/360_Th%C3%A1m_T%E1%BB%AD_Conan.png/revision/latest?cb=20261031105642&path-prefix=vi"}
 {"channel":"360TuneBox.nl","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/1Fyezng.png"}
 {"channel":"360TV.ar","feed":null,"in_use":true,"tags":[],"width":422,"height":156,"format":"PNG","url":"https://i.imgur.com/4V3NJBk.png"}
 {"channel":"360TV.lv","feed":null,"in_use":true,"tags":[],"width":512,"height":280,"format":"PNG","url":"https://i.imgur.com/bnSydaN.png"}
@@ -1719,7 +1720,6 @@
 {"channel":"AmericasVoiceNews.us","feed":null,"in_use":true,"tags":[],"width":476,"height":110,"format":"PNG","url":"https://i.imgur.com/C4w0eYC.png"}
 {"channel":"AmericaTelevision.pe","feed":"HD","in_use":false,"tags":[],"width":960,"height":523,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"}
 {"channel":"AmericaTelevision.pe","feed":null,"in_use":true,"tags":[],"width":960,"height":523,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"}
-{"channel":"AmericaTelevision.pe","feed":null,"in_use":true,"tags":[],"width":500,"height":638,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png"}
 {"channel":"AmericaTelevision.pe","feed":"SD","in_use":true,"tags":[],"width":1000,"height":1000,"format":"PNG","url":"https://i.imgur.com/vr0g3u1.png"}
 {"channel":"AmericaTeVe.pr","feed":null,"in_use":true,"tags":[],"width":463,"height":104,"format":"PNG","url":"https://i.imgur.com/K9o3mLP.png"}
 {"channel":"AmericaTeVe.us","feed":null,"in_use":true,"tags":[],"width":128,"height":48,"format":"PNG","url":"https://i.imgur.com/a2sgZvW.png"}
@@ -6516,6 +6516,7 @@
 {"channel":"CincoMas.es","feed":null,"in_use":true,"tags":[],"width":512,"height":299,"format":"PNG","url":"https://i.imgur.com/op7nGTH.png"}
 {"channel":"CincoTV.ar","feed":null,"in_use":true,"tags":[],"width":138,"height":138,"format":"PNG","url":"https://i.imgur.com/p9aaBKg.png"}
 {"channel":"CINDIETV.br","feed":null,"in_use":true,"tags":["horizontal"],"width":240,"height":68,"format":"PNG","url":"https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png"}
+{"channel":"Cine1.tr","feed":null,"in_use":true,"tags":[],"width":1100,"height":550,"format":"PNG","url":"https://www.cine1.com.tr/img/cine1loogo.png"}
 {"channel":"Cine21.in","feed":null,"in_use":true,"tags":[],"width":132,"height":40,"format":"PNG","url":"https://i.imgur.com/xMxuwqK.png"}
 {"channel":"Cine34.it","feed":null,"in_use":true,"tags":[],"width":960,"height":960,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png"}
 {"channel":"Cine35mm.co","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/CYLmLOI.jpeg"}
@@ -17652,7 +17653,7 @@
 {"channel":"MiMusicaRomantica.us","feed":null,"in_use":true,"tags":[],"width":512,"height":170,"format":"PNG","url":"https://i.imgur.com/eIaRv0U.png"}
 {"channel":"MiMusicaSalsa.us","feed":null,"in_use":true,"tags":[],"width":512,"height":170,"format":"PNG","url":"https://i.imgur.com/sT91t83.png"}
 {"channel":"MinberTV.et","feed":null,"in_use":true,"tags":[],"width":103,"height":98,"format":"PNG","url":"https://i.imgur.com/c6Gm5Wy.png"}
-{"channel":"MindanowNetworkTV.ph","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/xBlYirh.jpeg"}
+{"channel":"MindanowNetwork.ph","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/xBlYirh.jpeg"}
 {"channel":"MindCastTV.mz","feed":null,"in_use":true,"tags":[],"width":332,"height":332,"format":"JPEG","url":"https://i.imgur.com/okMyZ2L.jpeg"}
 {"channel":"MinecrafTV.us","feed":null,"in_use":true,"tags":[],"width":256,"height":190,"format":"PNG","url":"https://i.imgur.com/GbLcXjL.png"}
 {"channel":"MINEDUIPTV1.pe","feed":null,"in_use":true,"tags":[],"width":511,"height":511,"format":"PNG","url":"https://i.imgur.com/kSMo53C.png"}
@@ -32165,6 +32166,7 @@
 {"channel":"TVMCordoba.es","feed":null,"in_use":true,"tags":[],"width":290,"height":290,"format":"PNG","url":"https://i.imgur.com/jN5k8Ob.png"}
 {"channel":"TVMedvode.si","feed":null,"in_use":true,"tags":[],"width":512,"height":143,"format":"PNG","url":"https://i.imgur.com/qYKWArT.png"}
 {"channel":"TVMegaBrejo.br","feed":null,"in_use":true,"tags":[],"width":64,"height":64,"format":"JPEG","url":"https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg"}
+{"channel":"TVMegaBrejo.br","feed":"SD","in_use":true,"tags":[],"width":640,"height":349,"format":"JPEG","url":"https://i.postimg.cc/fLR3wrpJ/Whats-App-Image-2026-11-30-at-21-30-08.jpg"}
 {"channel":"TVMEID.ga","feed":null,"in_use":true,"tags":[],"width":512,"height":155,"format":"JPEG","url":"https://i.imgur.com/HiQkSd0.jpeg"}
 {"channel":"TVMeio.br","feed":null,"in_use":true,"tags":[],"width":261,"height":246,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/pt/1/17/Logotipo_da_TV_Meio.png"}
 {"channel":"TVMelos.rs","feed":null,"in_use":true,"tags":[],"width":336,"height":332,"format":"PNG","url":"https://i.imgur.com/PV2jLnZ.png"}
