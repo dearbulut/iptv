@@ -13074,6 +13074,7 @@
 {"channel":"ETMall60.tw","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TW"],"timezones":["Asia/Taipei"],"languages":["cmn"],"format":"480i"}
 {"channel":"EtnaEspressoChannel.it","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IT"],"timezones":["Europe/Rome"],"languages":["ita"],"format":"576i"}
 {"channel":"ETNOkanal.ua","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UA"],"timezones":["Europe/Kyiv"],"languages":["ukr"],"format":"576i"}
+{"channel":"EtnoTV.ro","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"1080i"}
 {"channel":"EtnoTV.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"576i"}
 {"channel":"ETNow.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["eng"],"format":"576i"}
 {"channel":"ETNowSwadesh.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["eng"],"format":"576i"}
@@ -13185,6 +13186,7 @@
 {"channel":"EuronewsItalian.fr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/EUR","r/MENA"],"timezones":["Europe/Paris"],"languages":["ita"],"format":"576i"}
 {"channel":"EuronewsMontenegro.me","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ME"],"timezones":["Europe/Podgorica"],"languages":["cnr"],"format":"576i"}
 {"channel":"EuronewsPortuguese.fr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PT"],"timezones":["Europe/Paris"],"languages":["por"],"format":"576i"}
+{"channel":"EuronewsRomania.ro","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"1080i"}
 {"channel":"EuronewsRomania.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Paris"],"languages":["ron"],"format":"576i"}
 {"channel":"EuronewsRussian.fr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Paris"],"languages":["rus"],"format":"576i"}
 {"channel":"EuronewsSerbia.rs","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RS"],"timezones":["Europe/Belgrade"],"languages":["srp"],"format":"576i"}
@@ -16892,6 +16894,7 @@
 {"channel":"HGTV.nl","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/NL"],"timezones":["Europe/Amsterdam"],"languages":["nld"],"format":"1080i"}
 {"channel":"HGTV.nz","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NZ"],"timezones":["Pacific/Auckland"],"languages":["eng"],"format":"576i"}
 {"channel":"HGTV.pl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PL"],"timezones":["America/New_York"],"languages":["pol"],"format":"576i"}
+{"channel":"HGTV.ro","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["eng","ron"],"format":"1080i"}
 {"channel":"HGTV.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["eng"],"format":"576i"}
 {"channel":"HGTV.ru","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["eng"],"format":"576i"}
 {"channel":"HGTV.tw","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TW"],"timezones":["Asia/Taipei"],"languages":["eng","cmn"],"format":"480i"}
@@ -20482,6 +20485,7 @@
 {"channel":"KTV.kr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/KR"],"timezones":["Asia/Seoul"],"languages":["kor"],"format":"480i"}
 {"channel":"KTV.mk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MK"],"timezones":["Europe/Skopje"],"languages":["mkd"],"format":"576i"}
 {"channel":"KTV.mz","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MZ"],"timezones":["Africa/Maputo"],"languages":["por"],"format":"576i"}
+{"channel":"KTV.rs","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RS"],"timezones":["Europe/Belgrade"],"languages":["ser"],"format":"576i"}
 {"channel":"KTV.ug","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UG"],"timezones":["Africa/Kampala"],"languages":["eng","lug"],"format":"576i"}
 {"channel":"KTV1.kw","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/KW"],"timezones":["Asia/Kuwait"],"languages":["ara"],"format":"576i"}
 {"channel":"KTV2.kw","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/KW"],"timezones":["Asia/Kuwait"],"languages":["eng"],"format":"576i"}
@@ -31902,6 +31906,7 @@
 {"channel":"RepublicKannada.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["kan"],"format":"1080p"}
 {"channel":"RepublicTV.in","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["eng"],"format":"1080i"}
 {"channel":"RepublicTV.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["eng"],"format":"576i"}
+{"channel":"RepublikaNewsTV.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"576i"}
 {"channel":"RequestTV.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"Rescue911.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"ResidenciaSaude.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
@@ -43157,6 +43162,7 @@
 {"channel":"ViasatExplore.fi","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/FI"],"timezones":["Europe/Helsinki"],"languages":["eng"],"format":"576i"}
 {"channel":"ViasatExplore.gr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/GR","c/CY"],"timezones":["Europe/Athens"],"languages":["ell"],"format":"576i"}
 {"channel":"ViasatExplore.hu","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/HU"],"timezones":["Europe/Budapest"],"languages":["hun"],"format":"576i"}
+{"channel":"ViasatExplore.ro","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron","eng"],"format":"1080i"}
 {"channel":"ViasatExplore.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"576i"}
 {"channel":"ViasatExplore.se","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/SE"],"timezones":["Europe/Stockholm"],"languages":["eng"],"format":"1080i"}
 {"channel":"ViasatExplore.se","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SE"],"timezones":["Europe/Stockholm"],"languages":["eng"],"format":"576i"}
@@ -43191,6 +43197,7 @@
 {"channel":"ViasatHistory.fi","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/FI"],"timezones":["Europe/Helsinki"],"languages":["eng"],"format":"576i"}
 {"channel":"ViasatHistory.gr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/GR","c/CY"],"timezones":["Europe/Athens"],"languages":["ell"],"format":"576i"}
 {"channel":"ViasatHistory.hu","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/HU"],"timezones":["Europe/Budapest"],"languages":["hun"],"format":"576i"}
+{"channel":"ViasatHistory.ro","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron","eng"],"format":"1080i"}
 {"channel":"ViasatHistory.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"576i"}
 {"channel":"ViasatHistory.se","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/SE"],"timezones":["Europe/Stockholm"],"languages":["eng"],"format":"1080i"}
 {"channel":"ViasatHistory.se","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SE"],"timezones":["Europe/Stockholm"],"languages":["eng"],"format":"576i"}
@@ -43225,6 +43232,7 @@
 {"channel":"ViasatNature.fi","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/FI"],"timezones":["Europe/Helsinki"],"languages":["eng"],"format":"576i"}
 {"channel":"ViasatNature.gr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/GR","c/CY"],"timezones":["Europe/Athens"],"languages":["ell"],"format":"576i"}
 {"channel":"ViasatNature.hu","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/HU"],"timezones":["Europe/Budapest"],"languages":["hun"],"format":"576i"}
+{"channel":"ViasatNature.ro","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron","eng"],"format":"1080i"}
 {"channel":"ViasatNature.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"576i"}
 {"channel":"ViasatNature.se","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/SE"],"timezones":["Europe/Stockholm"],"languages":["eng"],"format":"1080i"}
 {"channel":"ViasatNature.se","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SE"],"timezones":["Europe/Stockholm"],"languages":["eng"],"format":"576i"}
