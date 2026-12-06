@@ -304,6 +304,7 @@
 {"channel":"GLAMHD.si","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"GlobalNews.ca","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/6329"}
 {"channel":"GlobalNewsBC1.ca","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/6329"}
+{"channel":"GlobalTelevisionNetwork.ca","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/6329"}
 {"channel":"HappyChannel.tw","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"HiPlay.tw","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"HistoiredelaTelevision.fr","reason":"dmca","ref":"https://github.com/iptv-org/iptv/issues/38055"}
@@ -552,6 +553,7 @@
 {"channel":"SAT1.de","reason":"dmca","ref":"https://github.com/github/dmca/blob/master/2020/09/2020-09-16-dfl.md"}
 {"channel":"SatisfactionHD.lu","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"SCT.it","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
+{"channel":"SeriesPlus.ca","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/6329"}
 {"channel":"SexArt.cy","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"SexationTV.si","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"Sexprive.br","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
@@ -620,6 +622,7 @@
 {"channel":"SkyTG24.it","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/2294"}
 {"channel":"SkyTG24Eventi.it","reason":"dmca","ref":"https://github.com/github/dmca/blob/master/2020/09/2020-09-16-dfl.md"}
 {"channel":"SkyTG24PrimoPiano.it","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/2294"}
+{"channel":"Slice.ca","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/6329"}
 {"channel":"Soblazn.ru","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"SonseeTV1.tw","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"SonseeTV2.tw","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
@@ -736,6 +739,7 @@
 {"channel":"WeLiveTogether.us","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"WhiteBoxxx.ro","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"Wicked.us","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
+{"channel":"WNetwork.ca","reason":"dmca","ref":"https://github.com/iptv-org/iptv/pull/6329"}
 {"channel":"X1.al","reason":"nsfw","ref":"https://github.com/iptv-org/iptv/issues/15723"}
 {"channel":"Xee.dk","reason":"dmca","ref":"https://github.com/github/dmca/blob/master/2020/09/2020-09-16-dfl.md"}
 {"channel":"XITE.nl","reason":"dmca","ref":"https://github.com/iptv-org/iptv/issues/60157"}

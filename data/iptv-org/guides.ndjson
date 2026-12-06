@@ -135867,6 +135867,9 @@
 {"channel":"AndpriveHD.in","feed":"SD","site":"tataplay.com","site_id":"530","site_name":"&Prive HD","lang":"en","sources":[]}
 {"channel":"ManoranjanMovies.in","feed":"SD","site":"tataplay.com","site_id":"393","site_name":"Manoranjan Movies","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"tataplay.com","site_id":"738","site_name":"Smart Games","lang":"en","sources":[]}
+{"channel":"TCM.us","feed":"East","site":"tcm.com","site_id":"tcm","site_name":"TCM","lang":"en","sources":[]}
+{"channel":"TCM.us","feed":"West","site":"tcm.com","site_id":"tcm-west","site_name":"TCM West","lang":"en","sources":[]}
+{"channel":"TCM.ca","feed":"SD","site":"tcm.com","site_id":"tcm-canada","site_name":"TCM Canada","lang":"en","sources":[]}
 {"channel":"TeleBilbao.es","feed":"SD","site":"telebilbao.es","site_id":"#","site_name":"TeleBilbao","lang":"es","sources":[]}
 {"channel":"SRFinfo.ch","feed":"SD","site":"teleboy.ch","site_id":"5","site_name":"SRF info","lang":"de","sources":[]}
 {"channel":"StarTV.ch","feed":"SD","site":"teleboy.ch","site_id":"19","site_name":"Star TV","lang":"de","sources":[]}

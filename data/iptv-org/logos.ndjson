@@ -2000,7 +2000,35 @@
 {"channel":"AntenaTelevision.pe","feed":null,"in_use":true,"tags":[],"width":447,"height":447,"format":"JPEG","url":"https://i.imgur.com/QgWO4gk.jpeg"}
 {"channel":"AntenaTV.mx","feed":null,"in_use":true,"tags":[],"width":236,"height":103,"format":"PNG","url":"https://i.imgur.com/1sAgSME.png"}
 {"channel":"AntenaUnoRadiovideo.ec","feed":null,"in_use":true,"tags":[],"width":284,"height":512,"format":"PNG","url":"https://i.imgur.com/PCN6iZJ.png"}
+{"channel":"ANTENNA2000sMovies.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png"}
 {"channel":"Antenna2TV.it","feed":null,"in_use":true,"tags":[],"width":185,"height":250,"format":"PNG","url":"https://i.imgur.com/kNrzk3X.png"}
+{"channel":"ANTENNA70sMovies.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png"}
+{"channel":"ANTENNA80sMovies.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png"}
+{"channel":"ANTENNAActionComedy.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png"}
+{"channel":"ANTENNAAdventure.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png"}
+{"channel":"ANTENNAAmoral.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png"}
+{"channel":"ANTENNAAnime.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png"}
+{"channel":"ANTENNACartoons.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png"}
+{"channel":"ANTENNAChinaHongKong.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png"}
+{"channel":"ANTENNAComedy.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png"}
+{"channel":"ANTENNACrime.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png"}
+{"channel":"ANTENNADetective.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png"}
+{"channel":"ANTENNADisasterMovies.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png"}
+{"channel":"ANTENNAEpicsLegends.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png"}
+{"channel":"ANTENNAFamily.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png"}
+{"channel":"ANTENNAFantasy.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png"}
+{"channel":"ANTENNAGermanCinema.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png"}
+{"channel":"ANTENNAHistoryMovies.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png"}
+{"channel":"ANTENNAHollywoodClassics.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png"}
+{"channel":"ANTENNAHorror.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png"}
+{"channel":"ANTENNAHorrorComedy.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png"}
+{"channel":"ANTENNAKids.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png"}
+{"channel":"ANTENNAKoreanCinema.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png"}
+{"channel":"ANTENNAMafiaGangsters.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png"}
+{"channel":"ANTENNAMartialArts.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png"}
+{"channel":"ANTENNAMonstersZombies.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png"}
+{"channel":"ANTENNANewReleases.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png"}
+{"channel":"ANTENNANoir.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png"}
 {"channel":"AntennaSicilia.it","feed":null,"in_use":true,"tags":[],"width":256,"height":158,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png"}
 {"channel":"AntennaSud.it","feed":null,"in_use":true,"tags":[],"width":512,"height":82,"format":"PNG","url":"https://i.imgur.com/Sf0bA4P.png"}
 {"channel":"AntennaSudExtra.it","feed":null,"in_use":true,"tags":[],"width":346,"height":71,"format":"PNG","url":"https://i.imgur.com/kiCcHzc.png"}
@@ -2008,6 +2036,8 @@
 {"channel":"AntennaTV.us","feed":null,"in_use":true,"tags":[],"width":420,"height":512,"format":"PNG","url":"https://i.imgur.com/ocs2DeU.png"}
 {"channel":"AntennaTV.us","feed":null,"in_use":true,"tags":[],"width":354,"height":120,"format":"PNG","url":"https://i.imgur.com/pHk2E52.png"}
 {"channel":"AntennaTV.us","feed":null,"in_use":true,"tags":[],"width":360,"height":123,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/8/8a/Antenna_TV_2022_logo.png"}
+{"channel":"ANTENNAWar.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png"}
+{"channel":"ANTENNAWesterns.ru","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png"}
 {"channel":"AntenneA.cd","feed":null,"in_use":true,"tags":[],"width":112,"height":72,"format":"PNG","url":"https://i.imgur.com/tgxrcv7.png"}
 {"channel":"AntenneKaernten.at","feed":null,"in_use":true,"tags":[],"width":400,"height":400,"format":"JPEG","url":"https://i.imgur.com/nUKFDsb.jpeg"}
 {"channel":"AntenneReunion.fr","feed":null,"in_use":true,"tags":[],"width":150,"height":75,"format":"PNG","url":"https://i.imgur.com/EPIMMaB.png"}
@@ -2142,7 +2172,8 @@
 {"channel":"Arena.au","feed":null,"in_use":true,"tags":[],"width":512,"height":104,"format":"PNG","url":"https://i.imgur.com/hfNl2XS.png"}
 {"channel":"Arena.id","feed":null,"in_use":true,"tags":[],"width":300,"height":182,"format":"PNG","url":"https://hosting.renderforestsites.com/35126779/1657983/media/a6a7392cdcfff7c5324b503d0eb3b35b.png"}
 {"channel":"Arena.id","feed":null,"in_use":true,"tags":[],"width":0,"height":0,"format":"PNG","url":"https://wiki.edunitas.com/_sepakbola/_baca_image.php?td=21&kodegb=120px-Arena_Transvision.png"}
-{"channel":"Arena4.hu","feed":null,"in_use":true,"tags":[],"width":465,"height":512,"format":"PNG","url":"https://i.imgur.com/uAaQDr6.png"}
+{"channel":"Arena4.hu","feed":null,"in_use":false,"tags":[],"width":465,"height":512,"format":"PNG","url":"https://i.imgur.com/uAaQDr6.png"}
+{"channel":"Arena4.hu","feed":null,"in_use":true,"tags":[],"width":686,"height":284,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954"}
 {"channel":"ArenaEsport.rs","feed":null,"in_use":true,"tags":[],"width":512,"height":256,"format":"PNG","url":"https://i.imgur.com/9HEmhyQ.png"}
 {"channel":"ArenaEsport.si","feed":null,"in_use":true,"tags":[],"width":512,"height":256,"format":"PNG","url":"https://i.imgur.com/9HEmhyQ.png"}
 {"channel":"ArenaFight.rs","feed":null,"in_use":true,"tags":[],"width":512,"height":256,"format":"PNG","url":"https://i.imgur.com/5abTrJU.png"}
@@ -6239,6 +6270,7 @@
 {"channel":"Channel7TV.uk","feed":null,"in_use":true,"tags":[],"width":413,"height":474,"format":"PNG","url":"https://i.imgur.com/ArgIjyL.png"}
 {"channel":"Channel7Ukraine.ua","feed":null,"in_use":true,"tags":[],"width":81,"height":103,"format":"PNG","url":"https://i.imgur.com/9Ll0BIo.png"}
 {"channel":"Channel8.by","feed":null,"in_use":true,"tags":[],"width":90,"height":79,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/3/33/8channeltv.png"}
+{"channel":"Channel8.gr","feed":null,"in_use":true,"tags":[],"width":0,"height":0,"format":"SVG","url":"https://channel8.gr/assets/img/branding/Channel-8-Corporate-Identity-Default.svg"}
 {"channel":"Channel8.gr","feed":null,"in_use":true,"tags":[],"width":8550,"height":3000,"format":"PNG","url":"https://www.channel8.gr/img/channel8.png"}
 {"channel":"Channel8.iq","feed":null,"in_use":true,"tags":[],"width":960,"height":960,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png"}
 {"channel":"Channel8.ru","feed":null,"in_use":true,"tags":[],"width":448,"height":512,"format":"PNG","url":"https://i.imgur.com/nUSx1jF.png"}
@@ -8485,6 +8517,7 @@
 {"channel":"DidarGlobalTV.us","feed":null,"in_use":true,"tags":[],"width":252,"height":332,"format":"PNG","url":"https://i.imgur.com/cwDfszH.png"}
 {"channel":"DidgahTV.us","feed":null,"in_use":true,"tags":[],"width":70,"height":97,"format":"PNG","url":"https://i.imgur.com/3SeAyBS.png"}
 {"channel":"DidikTVKPM.my","feed":null,"in_use":true,"tags":[],"width":512,"height":402,"format":"PNG","url":"https://i.imgur.com/7qehib0.png"}
+{"channel":"Diema.bg","feed":null,"in_use":true,"tags":[],"width":491,"height":491,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656"}
 {"channel":"DiemaFamily.bg","feed":null,"in_use":true,"tags":[],"width":512,"height":513,"format":"PNG","url":"https://i.imgur.com/SgNVY4d.png"}
 {"channel":"DiemaSport.bg","feed":null,"in_use":true,"tags":[],"width":512,"height":209,"format":"PNG","url":"https://i.imgur.com/NFsWTVp.png"}
 {"channel":"DiemaSport2.bg","feed":null,"in_use":true,"tags":[],"width":512,"height":192,"format":"PNG","url":"https://i.imgur.com/Rtoc3ZX.png"}
@@ -8926,6 +8959,7 @@
 {"channel":"donauKanalTV.at","feed":null,"in_use":true,"tags":[],"width":512,"height":84,"format":"PNG","url":"https://i.imgur.com/jRtjbHM.png"}
 {"channel":"Donbass.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":92,"format":"PNG","url":"https://i.imgur.com/kyfB6Gi.png"}
 {"channel":"DonbassOnline.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":92,"format":"PNG","url":"https://i.imgur.com/8h3kOI1.png"}
+{"channel":"DondeDieuTV.ng","feed":null,"in_use":true,"tags":[],"width":1254,"height":1254,"format":"JPEG","url":"https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg"}
 {"channel":"DOne.kr","feed":null,"in_use":true,"tags":[],"width":512,"height":152,"format":"PNG","url":"https://i.imgur.com/c2qSWTH.png"}
 {"channel":"DonechchynaTV.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":53,"format":"PNG","url":"https://i.imgur.com/CuOzM8n.png"}
 {"channel":"DongaTV.kr","feed":null,"in_use":true,"tags":[],"width":126,"height":71,"format":"PNG","url":"https://i.imgur.com/Zz8tLp0.png"}
@@ -10683,7 +10717,8 @@
 {"channel":"Film1Family.nl","feed":null,"in_use":true,"tags":[],"width":512,"height":327,"format":"PNG","url":"https://i.imgur.com/8XRfXIa.png"}
 {"channel":"Film1Premiere.nl","feed":null,"in_use":true,"tags":[],"width":512,"height":327,"format":"PNG","url":"https://i.imgur.com/Kn9LX8i.png"}
 {"channel":"Film24h.us","feed":null,"in_use":true,"tags":[],"width":237,"height":60,"format":"PNG","url":"https://i.imgur.com/6HX5mwn.png"}
-{"channel":"Film4.hu","feed":null,"in_use":true,"tags":[],"width":452,"height":512,"format":"PNG","url":"https://i.imgur.com/X5N8CHf.png"}
+{"channel":"Film4.hu","feed":null,"in_use":false,"tags":[],"width":452,"height":512,"format":"PNG","url":"https://i.imgur.com/X5N8CHf.png"}
+{"channel":"Film4.hu","feed":null,"in_use":true,"tags":[],"width":547,"height":284,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958"}
 {"channel":"Film4.ie","feed":null,"in_use":true,"tags":[],"width":511,"height":483,"format":"PNG","url":"https://i.imgur.com/MTSgoGI.png"}
 {"channel":"Film4.uk","feed":null,"in_use":true,"tags":[],"width":511,"height":483,"format":"PNG","url":"https://i.imgur.com/MTSgoGI.png"}
 {"channel":"FilmAksion.al","feed":null,"in_use":true,"tags":[],"width":120,"height":30,"format":"PNG","url":"https://i.imgur.com/8r56J9U.png"}
@@ -11412,7 +11447,8 @@
 {"channel":"Galaxy.gr","feed":null,"in_use":true,"tags":[],"width":180,"height":156,"format":"PNG","url":"https://i.imgur.com/YgGSEeT.png"}
 {"channel":"Galaxy.id","feed":null,"in_use":true,"tags":[],"width":1200,"height":309,"format":"WebP","url":"https://i.ibb.co/PG69mfKm/IMG-2469.webp"}
 {"channel":"Galaxy.id","feed":null,"in_use":true,"tags":[],"width":129,"height":56,"format":"PNG","url":"https://i.imgur.com/205RLbh.png"}
-{"channel":"Galaxy4.hu","feed":null,"in_use":true,"tags":[],"width":451,"height":512,"format":"PNG","url":"https://i.imgur.com/fTG99xh.png"}
+{"channel":"Galaxy4.hu","feed":null,"in_use":false,"tags":[],"width":451,"height":512,"format":"PNG","url":"https://i.imgur.com/fTG99xh.png"}
+{"channel":"Galaxy4.hu","feed":null,"in_use":true,"tags":[],"width":741,"height":284,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/d/db/Galaxy4_2026.svg/revision/latest?cb=20260903131001"}
 {"channel":"Galaxy4K.np","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/ya0FRxU.png"}
 {"channel":"GalaxyPremium.id","feed":null,"in_use":true,"tags":[],"width":132,"height":37,"format":"PNG","url":"https://i.imgur.com/oGKtYYG.png"}
 {"channel":"GalaxyTV.ng","feed":null,"in_use":true,"tags":[],"width":268,"height":177,"format":"PNG","url":"https://i.imgur.com/BV0JuyX.png"}
@@ -11622,6 +11658,7 @@
 {"channel":"GermanyShore.de","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"SVG","url":"https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoSVG.svg"}
 {"channel":"GetembeTV.ke","feed":null,"in_use":true,"tags":[],"width":512,"height":161,"format":"PNG","url":"https://i.imgur.com/gwHNQGl.png"}
 {"channel":"Getfactual.us","feed":null,"in_use":true,"tags":[],"width":487,"height":104,"format":"PNG","url":"https://i.imgur.com/4oVcjLd.png"}
+{"channel":"geTV.br","feed":null,"in_use":true,"tags":["white"],"width":282,"height":264,"format":"PNG","url":"https://i.ibb.co/SDW5y2ZY/2025-4960-ge-tv-logo-canais.png"}
 {"channel":"geTV.br","feed":null,"in_use":true,"tags":[],"width":285,"height":285,"format":"PNG","url":"https://i.ibb.co/WGXHDnF/logo-ge-fast.png"}
 {"channel":"GETVEducationTelevision.us","feed":null,"in_use":true,"tags":[],"width":200,"height":194,"format":"PNG","url":"https://i.imgur.com/mNxYGFO.png"}
 {"channel":"GexTV.cr","feed":null,"in_use":true,"tags":[],"width":1027,"height":363,"format":"PNG","url":"https://gextv.com/LOGO-WHITE.png"}
@@ -12792,6 +12829,7 @@
 {"channel":"HistoriaYVida.es","feed":null,"in_use":true,"tags":["horizontal","white"],"width":1500,"height":1000,"format":"PNG","url":"https://i.imgur.com/3lbh2X6.png"}
 {"channel":"HistoriaYVida.es","feed":null,"in_use":true,"tags":[],"width":550,"height":250,"format":"PNG","url":"https://i.imgur.com/56ZtCA1.png"}
 {"channel":"History.au","feed":null,"in_use":true,"tags":[],"width":500,"height":524,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png"}
+{"channel":"History.bg","feed":null,"in_use":true,"tags":[],"width":873,"height":1000,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/9/9f/History_2021_%28Flat%29.svg/revision/latest?cb=20220530070539"}
 {"channel":"History.br","feed":null,"in_use":true,"tags":[],"width":500,"height":578,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"}
 {"channel":"History.ca","feed":null,"in_use":true,"tags":[],"width":500,"height":578,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"}
 {"channel":"History.cl","feed":null,"in_use":true,"tags":[],"width":500,"height":578,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"}
@@ -13490,6 +13528,7 @@
 {"channel":"ICTV.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":190,"format":"PNG","url":"https://i.imgur.com/97W1NOW.png"}
 {"channel":"ICTV.us","feed":null,"in_use":true,"tags":[],"width":112,"height":112,"format":"PNG","url":"https://i.imgur.com/2NM5HI0.png"}
 {"channel":"ICTV2.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":131,"format":"PNG","url":"https://i.imgur.com/J4zlRGv.png"}
+{"channel":"ID.bg","feed":null,"in_use":true,"tags":[],"width":740,"height":424,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003"}
 {"channel":"IdeaalTV.nl","feed":null,"in_use":true,"tags":[],"width":58,"height":28,"format":"PNG","url":"https://i.imgur.com/JLYQFoX.png"}
 {"channel":"IdealTV.br","feed":null,"in_use":true,"tags":[],"width":512,"height":398,"format":"PNG","url":"https://i.imgur.com/djoI9vz.png"}
 {"channel":"IdealWorldTV.uk","feed":null,"in_use":true,"tags":[],"width":448,"height":512,"format":"PNG","url":"https://i.imgur.com/su6GH7i.png"}
@@ -15325,6 +15364,7 @@
 {"channel":"Konniymir.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":379,"format":"PNG","url":"https://i.imgur.com/X6otbK0.png"}
 {"channel":"KontaktTV.nl","feed":null,"in_use":true,"tags":[],"width":57,"height":42,"format":"PNG","url":"https://i.imgur.com/IKxym5z.png"}
 {"channel":"KontraChannel.gr","feed":null,"in_use":true,"tags":[],"width":211,"height":65,"format":"PNG","url":"https://kontrachannel.gr/images/kontrachannel24.png"}
+{"channel":"KontraChannel.gr","feed":null,"in_use":true,"tags":[],"width":211,"height":65,"format":"PNG","url":"https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png"}
 {"channel":"KonTumTV.vn","feed":null,"in_use":true,"tags":[],"width":127,"height":54,"format":"PNG","url":"https://i.imgur.com/lLlu6ZA.png"}
 {"channel":"KonTV.tr","feed":null,"in_use":true,"tags":[],"width":495,"height":89,"format":"PNG","url":"https://i.imgur.com/ex67TP8.png"}
 {"channel":"KonyaOlayTV.tr","feed":null,"in_use":true,"tags":[],"width":438,"height":123,"format":"PNG","url":"https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg"}
@@ -16735,6 +16775,7 @@
 {"channel":"Magic1TV.ug","feed":null,"in_use":true,"tags":[],"width":320,"height":320,"format":"PNG","url":"https://i.imgur.com/P5HjSXI.png"}
 {"channel":"Magic899.ph","feed":null,"in_use":true,"tags":[],"width":1080,"height":1080,"format":"JPEG","url":"https://i1.sndcdn.com/artworks-26briZyv3GjlLrIe-xkElxA-t1080x1080.jpg"}
 {"channel":"MagicaTv.ec","feed":null,"in_use":true,"tags":[],"width":512,"height":402,"format":"JPEG","url":"https://i.imgur.com/h4FQuIz.jpg"}
+{"channel":"MagicaTv.ec","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://magicatv.com/magicatv-logo-512.png"}
 {"channel":"MagicKids.ar","feed":null,"in_use":true,"tags":[],"width":427,"height":403,"format":"PNG","url":"https://i.imgur.com/CMImqQY.png"}
 {"channel":"MagicoTV.sv","feed":null,"in_use":true,"tags":[],"width":447,"height":447,"format":"JPEG","url":"https://i.imgur.com/30hVsZI.jpeg"}
 {"channel":"MagicPowerRadio.nl","feed":null,"in_use":true,"tags":[],"width":431,"height":318,"format":"PNG","url":"https://i.imgur.com/sWcwIte.png"}
@@ -17015,6 +17056,7 @@
 {"channel":"MasMusicaTV.gt","feed":null,"in_use":true,"tags":[],"width":512,"height":152,"format":"JPEG","url":"https://i.imgur.com/8MGCq1H.jpg"}
 {"channel":"MASN.us","feed":null,"in_use":true,"tags":[],"width":512,"height":214,"format":"PNG","url":"https://i.imgur.com/ZF5HKKY.png"}
 {"channel":"MASN2.us","feed":null,"in_use":true,"tags":[],"width":512,"height":162,"format":"PNG","url":"https://i.imgur.com/JJpY7JK.png"}
+{"channel":"MasNetworkTelevision.ve","feed":null,"in_use":true,"tags":["big-blue-plus","big-yellow-letters","small-letters-in-bottom-corner-right"],"width":480,"height":360,"format":"JPEG","url":"https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg"}
 {"channel":"MasNorteTV.co","feed":null,"in_use":true,"tags":[],"width":447,"height":447,"format":"JPEG","url":"https://i.imgur.com/NmsWlj6.jpeg"}
 {"channel":"MasNoticiasTelevision.hn","feed":null,"in_use":true,"tags":[],"width":200,"height":101,"format":"JPEG","url":"https://i.imgur.com/FG4nfRX.jpg"}
 {"channel":"MasonCableNetwork.us","feed":null,"in_use":true,"tags":[],"width":199,"height":74,"format":"PNG","url":"https://i.imgur.com/wY6wNCS.png"}
@@ -17046,7 +17088,8 @@
 {"channel":"MataOTeRapaNui.cl","feed":null,"in_use":true,"tags":[],"width":250,"height":250,"format":"PNG","url":"https://i.imgur.com/8kXgiio.png"}
 {"channel":"MataroTelevisio.es","feed":null,"in_use":true,"tags":[],"width":396,"height":369,"format":"PNG","url":"https://i.imgur.com/FTGbu8A.png"}
 {"channel":"Match.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":139,"format":"PNG","url":"https://i.imgur.com/iKZvKyP.png"}
-{"channel":"Match4.hu","feed":null,"in_use":true,"tags":[],"width":331,"height":377,"format":"PNG","url":"https://i.imgur.com/hzexBLX.png"}
+{"channel":"Match4.hu","feed":null,"in_use":false,"tags":[],"width":331,"height":377,"format":"PNG","url":"https://i.imgur.com/hzexBLX.png"}
+{"channel":"Match4.hu","feed":null,"in_use":true,"tags":[],"width":697,"height":284,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006"}
 {"channel":"MatchArena.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":73,"format":"PNG","url":"https://i.imgur.com/udTzwzu.png"}
 {"channel":"MatchBoets.ru","feed":null,"in_use":true,"tags":[],"width":238,"height":247,"format":"PNG","url":"https://i.imgur.com/DogOkA4.png"}
 {"channel":"MatchFutbol1.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":61,"format":"PNG","url":"https://i.imgur.com/XS2BB02.png"}
@@ -17087,7 +17130,8 @@
 {"channel":"Max.ca","feed":null,"in_use":true,"tags":[],"width":117,"height":117,"format":"PNG","url":"https://i.imgur.com/0hSCERL.png"}
 {"channel":"MAX.no","feed":null,"in_use":true,"tags":[],"width":471,"height":232,"format":"PNG","url":"https://i.imgur.com/ASWU0FE.png"}
 {"channel":"Max2U.id","feed":null,"in_use":true,"tags":[],"width":104,"height":56,"format":"PNG","url":"https://i.imgur.com/eU4aqWy.png"}
-{"channel":"MAX4.hu","feed":null,"in_use":true,"tags":[],"width":960,"height":540,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png"}
+{"channel":"MAX4.hu","feed":null,"in_use":true,"tags":[],"width":550,"height":284,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009"}
+{"channel":"MAX4.hu","feed":null,"in_use":false,"tags":[],"width":960,"height":540,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png"}
 {"channel":"MAXAnime.ve","feed":null,"in_use":true,"tags":[],"width":512,"height":287,"format":"JPEG","url":"https://i.imgur.com/Oj3hEBh.jpg"}
 {"channel":"Maxcine.us","feed":null,"in_use":true,"tags":[],"width":160,"height":90,"format":"PNG","url":"https://gia.tv/streams/pptv/208138.png"}
 {"channel":"Maxcine2.us","feed":null,"in_use":true,"tags":[],"width":160,"height":90,"format":"PNG","url":"https://gia.tv/streams/pptv/209163.png"}
@@ -20964,6 +21008,7 @@
 {"channel":"OpenStageMediaArtsandMedia.us","feed":null,"in_use":true,"tags":[],"width":512,"height":93,"format":"PNG","url":"https://i.imgur.com/2D56QA2.png"}
 {"channel":"OpenStageMediaGovernment.us","feed":null,"in_use":true,"tags":[],"width":512,"height":93,"format":"PNG","url":"https://i.imgur.com/2D56QA2.png"}
 {"channel":"OpenStageMediaPublicAccess.us","feed":null,"in_use":true,"tags":[],"width":512,"height":93,"format":"PNG","url":"https://i.imgur.com/2D56QA2.png"}
+{"channel":"OpenTV.gr","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://opentv-static.siliconweb.com/images/Mac-512pt.png"}
 {"channel":"OpenTV.gr","feed":null,"in_use":true,"tags":[],"width":960,"height":206,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png"}
 {"channel":"OpiniaoPlayTV.br","feed":null,"in_use":true,"tags":[],"width":104,"height":97,"format":"PNG","url":"https://i.imgur.com/67jQYZ5.png"}
 {"channel":"Opinionsur.cl","feed":null,"in_use":true,"tags":[],"width":320,"height":320,"format":"PNG","url":"https://i.imgur.com/4IjhXKm.png"}
@@ -31247,7 +31292,8 @@
 {"channel":"TV3V.fr","feed":null,"in_use":true,"tags":[],"width":500,"height":385,"format":"JPEG","url":"https://i.ibb.co/X2yd0zL/logo-tv3v.jpg"}
 {"channel":"TV4.dz","feed":null,"in_use":true,"tags":[],"width":175,"height":232,"format":"PNG","url":"https://i.imgur.com/BZvdjBN.png"}
 {"channel":"TV4.es","feed":null,"in_use":true,"tags":[],"width":227,"height":211,"format":"JPEG","url":"https://i.imgur.com/pQ6JJAk.jpeg"}
-{"channel":"TV4.hu","feed":null,"in_use":true,"tags":[],"width":450,"height":512,"format":"PNG","url":"https://i.imgur.com/cjypCfu.png"}
+{"channel":"TV4.hu","feed":null,"in_use":false,"tags":[],"width":450,"height":512,"format":"PNG","url":"https://i.imgur.com/cjypCfu.png"}
+{"channel":"TV4.hu","feed":null,"in_use":true,"tags":[],"width":446,"height":284,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/7/71/TV4_2026.svg/revision/latest?cb=20260903131018"}
 {"channel":"TV4.lt","feed":null,"in_use":true,"tags":[],"width":178,"height":291,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/7/76/TV4_Lietuva_%282002-2004%29.svg"}
 {"channel":"TV4.lv","feed":null,"in_use":true,"tags":[],"width":110,"height":100,"format":"PNG","url":"https://i.ibb.co/kDRWrtw/tv4-logo-cetri-lv.png"}
 {"channel":"TV4.mn","feed":null,"in_use":true,"tags":[],"width":132,"height":71,"format":"PNG","url":"https://i.imgur.com/WSvUsxy.png"}
