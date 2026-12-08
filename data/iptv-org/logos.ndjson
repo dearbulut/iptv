@@ -146,7 +146,7 @@
 {"channel":"2MMENA.ma","feed":null,"in_use":true,"tags":[],"width":483,"height":255,"format":"PNG","url":"https://i.imgur.com/PJYTfHi.png"}
 {"channel":"2MMonde.ma","feed":null,"in_use":true,"tags":[],"width":511,"height":255,"format":"PNG","url":"https://i.imgur.com/MvpntzA.png"}
 {"channel":"2Plus2.ua","feed":null,"in_use":true,"tags":[],"width":510,"height":199,"format":"PNG","url":"https://i.imgur.com/v6KBgqk.png"}
-{"channel":"2Plus2Marathon.ua","feed":null,"in_use":true,"tags":[],"width":510,"height":199,"format":"PNG","url":"https://i.imgur.com/v6KBgqk.png"}
+{"channel":"2Plus2Marathon.ua","feed":null,"in_use":true,"tags":[],"width":192,"height":77,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/b/bb/2%2B2_Marathon.png"}
 {"channel":"2STV.sn","feed":null,"in_use":true,"tags":[],"width":485,"height":393,"format":"PNG","url":"https://i.imgur.com/WByVBZf.png"}
 {"channel":"2TV.ge","feed":null,"in_use":true,"tags":[],"width":124,"height":58,"format":"PNG","url":"https://i.imgur.com/FJBL6zI.png"}
 {"channel":"2TV.lt","feed":null,"in_use":true,"tags":[],"width":512,"height":220,"format":"PNG","url":"https://i.imgur.com/sZUIhGc.png"}
@@ -2926,6 +2926,7 @@
 {"channel":"AyenehTV.us","feed":null,"in_use":true,"tags":[],"width":130,"height":38,"format":"PNG","url":"https://i.imgur.com/F0AevIQ.png"}
 {"channel":"AyMSports.mx","feed":null,"in_use":true,"tags":[],"width":512,"height":465,"format":"PNG","url":"https://i.imgur.com/yu3Bpbd.png"}
 {"channel":"AynaTV.af","feed":null,"in_use":true,"tags":[],"width":132,"height":54,"format":"PNG","url":"https://i.imgur.com/2tHlT5Q.png"}
+{"channel":"AynaTV.bd","feed":null,"in_use":true,"tags":[],"width":526,"height":549,"format":"PNG","url":"https://aynatv.bd/images/1000109104.png"}
 {"channel":"AYNITV.bo","feed":null,"in_use":true,"tags":[],"width":132,"height":99,"format":"PNG","url":"https://i.ibb.co/SPCkBR8/ayni-tv-bo.png"}
 {"channel":"AyozatTV.uk","feed":null,"in_use":true,"tags":[],"width":117,"height":76,"format":"PNG","url":"https://i.imgur.com/JY4F36w.png"}
 {"channel":"AysenTV.cl","feed":null,"in_use":true,"tags":[],"width":388,"height":120,"format":"PNG","url":"https://i.imgur.com/DmdBf9S.png"}
@@ -6118,6 +6119,7 @@
 {"channel":"CelebritiesTV.id","feed":null,"in_use":true,"tags":[],"width":225,"height":282,"format":"PNG","url":"https://i.postimg.cc/bNmq98dK/225px-Celebrities-TV.png"}
 {"channel":"CelebrityNameGame.us","feed":null,"in_use":true,"tags":[],"width":1500,"height":1000,"format":"PNG","url":"https://provider-static.plex.tv/epg/cms/production/773232e1-5c36-490b-922e-e5be8ec12eb2/celebrityd5796a3e14bf45513f7b3071b90d030.png"}
 {"channel":"CelebritySceneTV.us","feed":null,"in_use":true,"tags":[],"width":291,"height":88,"format":"PNG","url":"https://i.imgur.com/n36jriB.png"}
+{"channel":"CelebTVUK.uk","feed":null,"in_use":true,"tags":[],"width":1460,"height":408,"format":"PNG","url":"https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png"}
 {"channel":"CelestialClassicMovies.hk","feed":null,"in_use":true,"tags":[],"width":386,"height":460,"format":"PNG","url":"https://i.imgur.com/1VhXilw.png"}
 {"channel":"CelestialMovies.hk","feed":null,"in_use":true,"tags":[],"width":465,"height":512,"format":"PNG","url":"https://i.imgur.com/Mb5ssnu.png"}
 {"channel":"CelestialMoviesPinoy.hk","feed":null,"in_use":true,"tags":[],"width":182,"height":81,"format":"PNG","url":"https://i.imgur.com/0JFXfx1.png"}
@@ -10258,7 +10260,6 @@
 {"channel":"EurosportGold.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":43,"format":"PNG","url":"https://i.imgur.com/XPYugNF.png"}
 {"channel":"EuroStar.tr","feed":null,"in_use":true,"tags":[],"width":56,"height":56,"format":"PNG","url":"https://i.imgur.com/kb165Ot.png"}
 {"channel":"EuroTV.gr","feed":null,"in_use":true,"tags":[],"width":200,"height":96,"format":"WebP","url":"https://www.eurotv.gr/assets/logo-dark-96.webp"}
-{"channel":"EuroTV.gr","feed":null,"in_use":true,"tags":[],"width":400,"height":192,"format":"PNG","url":"https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png"}
 {"channel":"EuroTV.it","feed":null,"in_use":true,"tags":[],"width":400,"height":179,"format":"PNG","url":"https://i.imgur.com/HFWWzKT.png"}
 {"channel":"EUROTVNEWS.ph","feed":null,"in_use":true,"tags":[],"width":408,"height":175,"format":"PNG","url":"https://i.imgur.com/MxK2f5g.png"}
 {"channel":"EurovisionSport.uk","feed":null,"in_use":true,"tags":[],"width":437,"height":98,"format":"PNG","url":"https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png"}
@@ -11525,6 +11526,7 @@
 {"channel":"GanjeHozourTV.us","feed":null,"in_use":true,"tags":[],"width":256,"height":177,"format":"PNG","url":"https://i.imgur.com/TnQYtKh.png"}
 {"channel":"GansuSatelliteTV.cn","feed":null,"in_use":true,"tags":[],"width":512,"height":139,"format":"PNG","url":"https://i.imgur.com/GEDcQuU.png"}
 {"channel":"GansuTV.cn","feed":null,"in_use":true,"tags":[],"width":512,"height":139,"format":"PNG","url":"https://i.imgur.com/dANSiug.png"}
+{"channel":"GanzaTV.rw","feed":null,"in_use":true,"tags":[],"width":512,"height":173,"format":"JPEG","url":"https://i.imgur.com/03QcWZa.jpeg"}
 {"channel":"GAORASPORTS.jp","feed":null,"in_use":true,"tags":[],"width":512,"height":182,"format":"PNG","url":"https://i.imgur.com/UgKRfuw.png"}
 {"channel":"GarabitoTV.cr","feed":null,"in_use":true,"tags":[],"width":254,"height":198,"format":"PNG","url":"https://i.imgur.com/sAYNKJ8.png"}
 {"channel":"GarageTV.es","feed":null,"in_use":true,"tags":[],"width":450,"height":450,"format":"PNG","url":"https://i.imgur.com/FqFxog1.png"}
@@ -11812,7 +11814,8 @@
 {"channel":"GlobalWorldTV.us","feed":null,"in_use":true,"tags":[],"width":92,"height":92,"format":"JPEG","url":"https://i.imgur.com/2u33Ayy.jpeg"}
 {"channel":"GlobeTV.gh","feed":null,"in_use":true,"tags":[],"width":132,"height":74,"format":"PNG","url":"https://i.imgur.com/1fQNxwI.png"}
 {"channel":"GlobeTV.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png"}
-{"channel":"Globo.pt","feed":null,"in_use":true,"tags":[],"width":960,"height":278,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Globo_2024.svg/960px-Globo_2024.svg.png"}
+{"channel":"Globo.pt","feed":null,"in_use":true,"tags":[],"width":1786,"height":414,"format":"PNG","url":"https://i.imgur.com/kd8ed6d.png"}
+{"channel":"Globo.pt","feed":null,"in_use":false,"tags":[],"width":960,"height":278,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Globo_2024.svg/960px-Globo_2024.svg.png"}
 {"channel":"GloboNews.br","feed":null,"in_use":true,"tags":[],"width":512,"height":124,"format":"PNG","url":"https://i.imgur.com/3yZyaCm.png"}
 {"channel":"GloboNow.pt","feed":null,"in_use":true,"tags":[],"width":505,"height":151,"format":"PNG","url":"https://i.imgur.com/PYTHMEm.png"}
 {"channel":"GloboOn.ao","feed":null,"in_use":true,"tags":[],"width":502,"height":502,"format":"PNG","url":"https://i.imgur.com/XmNpIcr.png"}
@@ -15102,6 +15105,7 @@
 {"channel":"KidsStation.jp","feed":null,"in_use":true,"tags":[],"width":468,"height":220,"format":"JPEG","url":"https://i.imgur.com/Z2HEh0A.jpeg"}
 {"channel":"KidsStreetFamilyCentralExplorer.us","feed":null,"in_use":true,"tags":[],"width":512,"height":276,"format":"PNG","url":"https://i.imgur.com/gUwRl6Q.png"}
 {"channel":"KidsTalkTalkPlus.kr","feed":null,"in_use":true,"tags":[],"width":504,"height":512,"format":"PNG","url":"https://i.imgur.com/UDWHj4M.png"}
+{"channel":"KidsToons.pe","feed":null,"in_use":true,"tags":["colorful-text","little-star-bottom-corner-right"],"width":640,"height":360,"format":"JPEG","url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaDtPFvg_5-EfZi_GC7S8liHzEGtLNn1ktNk1vwRTHjgMWFdNwDOp2sG1p&s=10"}
 {"channel":"KidsTV.gr","feed":null,"in_use":true,"tags":[],"width":512,"height":295,"format":"PNG","url":"https://i.imgur.com/p1bh08Z.png"}
 {"channel":"KidsTV.id","feed":null,"in_use":true,"tags":[],"width":278,"height":108,"format":"PNG","url":"https://i.imgur.com/B5YiUIP.png"}
 {"channel":"KidsTV.ru","feed":null,"in_use":true,"tags":[],"width":450,"height":285,"format":"PNG","url":"https://www.cableman.ru/sites/default/files/kidstv_logo.png"}
@@ -15390,7 +15394,6 @@
 {"channel":"KonkurentUkraine.ua","feed":null,"in_use":true,"tags":[],"width":1600,"height":340,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%9A%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D1%82_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0_%282025%29.png"}
 {"channel":"Konniymir.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":379,"format":"PNG","url":"https://i.imgur.com/X6otbK0.png"}
 {"channel":"KontaktTV.nl","feed":null,"in_use":true,"tags":[],"width":57,"height":42,"format":"PNG","url":"https://i.imgur.com/IKxym5z.png"}
-{"channel":"KontraChannel.gr","feed":null,"in_use":true,"tags":[],"width":211,"height":65,"format":"PNG","url":"https://kontrachannel.gr/images/kontrachannel24.png"}
 {"channel":"KontraChannel.gr","feed":null,"in_use":true,"tags":[],"width":211,"height":65,"format":"PNG","url":"https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png"}
 {"channel":"KonTumTV.vn","feed":null,"in_use":true,"tags":[],"width":127,"height":54,"format":"PNG","url":"https://i.imgur.com/lLlu6ZA.png"}
 {"channel":"KonTV.tr","feed":null,"in_use":true,"tags":[],"width":495,"height":89,"format":"PNG","url":"https://i.imgur.com/ex67TP8.png"}
@@ -24398,6 +24401,7 @@
 {"channel":"Record.br","feed":null,"in_use":true,"tags":[],"width":511,"height":509,"format":"PNG","url":"https://i.imgur.com/sz9gTTr.png"}
 {"channel":"RecordInteriorRJ.br","feed":null,"in_use":true,"tags":[],"width":411,"height":512,"format":"PNG","url":"https://i.imgur.com/5ae2rQr.png"}
 {"channel":"RecordNews.br","feed":null,"in_use":true,"tags":[],"width":294,"height":417,"format":"PNG","url":"https://i.imgur.com/HZDRG0K.png"}
+{"channel":"RecordNews.pt","feed":null,"in_use":true,"tags":["horizontal"],"width":576,"height":288,"format":"PNG","url":"https://i.imgur.com/wN2GZZS.png"}
 {"channel":"RecordRS.br","feed":null,"in_use":true,"tags":[],"width":407,"height":512,"format":"PNG","url":"https://i.imgur.com/JLQWoNc.png"}
 {"channel":"RecordTVAfrica.ao","feed":null,"in_use":true,"tags":[],"width":405,"height":512,"format":"PNG","url":"https://i.imgur.com/BboFPkZ.png"}
 {"channel":"RecordTVAmericas.br","feed":null,"in_use":true,"tags":[],"width":96,"height":120,"format":"PNG","url":"https://i.imgur.com/T2myIAG.png"}
@@ -24724,6 +24728,7 @@
 {"channel":"RhoneTV.ch","feed":null,"in_use":true,"tags":[],"width":500,"height":136,"format":"PNG","url":"https://i.imgur.com/YyXJaBN.png"}
 {"channel":"RHTGuadeloupe.gp","feed":null,"in_use":true,"tags":[],"width":512,"height":210,"format":"PNG","url":"https://i.imgur.com/hQ0Q6nE.png"}
 {"channel":"Rhymes.np","feed":null,"in_use":true,"tags":[],"width":130,"height":40,"format":"PNG","url":"https://i.imgur.com/g8eZb7W.png"}
+{"channel":"RiahTV.us","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://riahstudio.github.io/riah-tv/logo-512.png"}
 {"channel":"Rialto.nz","feed":null,"in_use":true,"tags":[],"width":234,"height":93,"format":"PNG","url":"https://i.imgur.com/wGw0sGu.png"}
 {"channel":"RialtoNetwork.us","feed":null,"in_use":true,"tags":[],"width":255,"height":126,"format":"PNG","url":"https://i.imgur.com/q5ewj3E.png"}
 {"channel":"RialTV.cl","feed":null,"in_use":true,"tags":[],"width":512,"height":238,"format":"PNG","url":"https://i.imgur.com/zcwQyPI.png"}
@@ -27581,6 +27586,7 @@
 {"channel":"SportLive.dk","feed":null,"in_use":true,"tags":[],"width":512,"height":57,"format":"PNG","url":"https://i.imgur.com/5NKk0dW.png"}
 {"channel":"SportOne.id","feed":null,"in_use":true,"tags":[],"width":289,"height":69,"format":"PNG","url":"https://i.imgur.com/QmYZnQA.png"}
 {"channel":"SportPlus.bg","feed":null,"in_use":true,"tags":[],"width":512,"height":147,"format":"PNG","url":"https://i.imgur.com/VynEcTQ.png"}
+{"channel":"SportPlus.fr","feed":null,"in_use":true,"tags":[],"width":1568,"height":403,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/3/35/Logo_Sport_%2B_%282026%29.svg/revision/latest?cb=20261008142358"}
 {"channel":"SportPlusHD.dz","feed":null,"in_use":true,"tags":[],"width":200,"height":150,"format":"PNG","url":"https://i.imgur.com/XiR1r58.png"}
 {"channel":"SportPlusQazaqstan.kz","feed":null,"in_use":true,"tags":[],"width":512,"height":176,"format":"PNG","url":"https://i.imgur.com/vIV7x6n.png"}
 {"channel":"SportPlusTV.gr","feed":null,"in_use":true,"tags":[],"width":245,"height":62,"format":"PNG","url":"https://i.imgur.com/cDt1Ayt.png"}

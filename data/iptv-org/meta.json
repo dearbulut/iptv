@@ -1,11 +1,11 @@
 {
   "source": "https://iptv-org.github.io/api",
-  "synced_at": "2026-12-07T09:59:40.825Z",
+  "synced_at": "2026-12-08T11:57:07.392Z",
   "counts": {
-    "channels": 32062,
-    "feeds": 45669,
-    "logos": 35919,
-    "streams": 19374,
+    "channels": 32069,
+    "feeds": 45676,
+    "logos": 35925,
+    "streams": 19052,
     "guides": 180666,
     "categories": 31,
     "languages": 7893,
