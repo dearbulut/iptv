@@ -7816,7 +7816,6 @@
 {"channel":"CTTV.us","feed":null,"in_use":true,"tags":[],"width":176,"height":112,"format":"PNG","url":"https://i.imgur.com/SX9PxCM.png"}
 {"channel":"CTV.bo","feed":null,"in_use":true,"tags":[],"width":1402,"height":555,"format":"PNG","url":"https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional.png"}
 {"channel":"CTV.bo","feed":null,"in_use":false,"tags":[],"width":100,"height":75,"format":"PNG","url":"https://i.imgur.com/ljKb0UX.png"}
-{"channel":"CTV.ca","feed":"CHWIDT","in_use":true,"tags":[],"width":960,"height":251,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png"}
 {"channel":"CTV.ca","feed":null,"in_use":true,"tags":[],"width":512,"height":162,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/1/17/CTV_logo_2018.svg"}
 {"channel":"CTV.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":304,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/CTV_logo_2018.svg/960px-CTV_logo_2018.svg.png"}
 {"channel":"CTV.gh","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/SktjoVL.jpg"}
@@ -13533,7 +13532,6 @@
 {"channel":"IciRadioCanadaTele.ca","feed":"CBOFTDT","in_use":true,"tags":[],"width":510,"height":176,"format":"PNG","url":"https://i.imgur.com/373Y8Py.png"}
 {"channel":"IciRadioCanadaTele.ca","feed":"CBWFTDT","in_use":true,"tags":[],"width":960,"height":216,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/960px-ICI_Manitoba_logo_2018.svg.png"}
 {"channel":"IciRadioCanadaTele.ca","feed":"CBXFTDT","in_use":true,"tags":[],"width":499,"height":115,"format":"PNG","url":"https://i.imgur.com/xN4Valg.png"}
-{"channel":"IciRadioCanadaTele.ca","feed":"CFHDDT","in_use":true,"tags":[],"width":496,"height":479,"format":"PNG","url":"https://i.imgur.com/x0vLIWr.png"}
 {"channel":"IciRadioCanadaTele.ca","feed":"CJBRDT","in_use":true,"tags":[],"width":512,"height":426,"format":"PNG","url":"https://i.imgur.com/1B3d8Jc.png"}
 {"channel":"IciRadioCanadaTele.ca","feed":"CKRNDT","in_use":true,"tags":[],"width":512,"height":426,"format":"PNG","url":"https://i.imgur.com/UjGZi8C.png"}
 {"channel":"IciRadioCanadaTele.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":803,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png"}
@@ -17945,7 +17943,6 @@
 {"channel":"MNT.us","feed":null,"in_use":true,"tags":[],"width":325,"height":183,"format":"JPEG","url":"https://upload.wikimedia.org/wikipedia/en/6/65/MNTVHDIdent.jpg"}
 {"channel":"MNT.us","feed":"WADL","in_use":true,"tags":[],"width":573,"height":474,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/c/cc/WADL_My_Network_TV.png"}
 {"channel":"MNT.us","feed":"WBKI","in_use":true,"tags":[],"width":256,"height":177,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/b/be/WMYO.png"}
-{"channel":"MNT.us","feed":"WSBKHD","in_use":true,"tags":[],"width":960,"height":739,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/WSBK-TV_2015_logo.svg/960px-WSBK-TV_2015_logo.svg.png"}
 {"channel":"MNT.us","feed":"WYCI","in_use":true,"tags":[],"width":0,"height":0,"format":"JPEG","url":"https://logodix.com/logo/1729779.jpg"}
 {"channel":"MNTV.mm","feed":null,"in_use":true,"tags":[],"width":131,"height":48,"format":"PNG","url":"https://i.imgur.com/nssm7QK.png"}
 {"channel":"MNTV.mz","feed":null,"in_use":true,"tags":[],"width":1025,"height":299,"format":"PNG","url":"https://mntv.co.mz/wp-content/uploads/2025/11/Prancheta-4_1-1.png"}

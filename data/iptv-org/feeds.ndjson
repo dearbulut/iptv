@@ -873,6 +873,8 @@
 {"channel":"ABC.us","id":"KODETV","name":"KODE-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USJLN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"ABC.us","id":"KOHD","name":"KOHD","alt_names":[],"is_main":false,"broadcast_area":["ct/USBZO"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
 {"channel":"ABC.us","id":"KOLOTV","name":"KOLO-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USRNO"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
+{"channel":"ABC.us","id":"KOMOTV","name":"KOMO-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSEA"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
+{"channel":"ABC.us","id":"KOTATV","name":"KOTA-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USRAP"],"timezones":["America/Denver"],"languages":["eng"],"format":"720p"}
 {"channel":"ABC.us","id":"KPOBTV","name":"KPOB-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPOF"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"ABC.us","id":"KPXJ","name":"KPXJ","alt_names":[],"is_main":false,"broadcast_area":["ct/USMYX"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080p"}
 {"channel":"ABC.us","id":"KQTV","name":"KQTV","alt_names":[],"is_main":false,"broadcast_area":["s/US-MO"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
@@ -7516,7 +7518,6 @@
 {"channel":"CBS.us","id":"KRII","name":"KRII","alt_names":[],"is_main":false,"broadcast_area":["ct/USQCI"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KRQE","name":"KRQE","alt_names":[],"is_main":false,"broadcast_area":["ct/USABQ"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KRTV","name":"KRTV","alt_names":[],"is_main":false,"broadcast_area":["ct/USGTF"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
-{"channel":"CBS.us","id":"KSCWDT","name":"KSCW-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USICT"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"CBS.us","id":"KSIXTV","name":"KSIX-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USITO"],"timezones":["Pacific/Honolulu"],"languages":["eng"],"format":"720p"}
 {"channel":"CBS.us","id":"KSLA","name":"KSLA","alt_names":[],"is_main":false,"broadcast_area":["ct/USSHV"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KSTF","name":"KSTF","alt_names":[],"is_main":false,"broadcast_area":["ct/USBFF"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
@@ -7524,7 +7525,6 @@
 {"channel":"CBS.us","id":"KTHV","name":"KTHV","alt_names":[],"is_main":false,"broadcast_area":["ct/USLIT"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KTNLTV","name":"KTNL-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSIT"],"timezones":["America/Sitka"],"languages":["eng"],"format":"480i"}
 {"channel":"CBS.us","id":"KTVL","name":"KTVL","alt_names":[],"is_main":false,"broadcast_area":["ct/USMFR"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
-{"channel":"CBS.us","id":"KTVMTV","name":"KTVM-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USWYS"],"timezones":["America/Denver"],"languages":["eng"],"format":"480i"}
 {"channel":"CBS.us","id":"KTVN","name":"KTVN","alt_names":[],"is_main":false,"broadcast_area":["ct/USRNO"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KTVO","name":"KTVO","alt_names":[],"is_main":false,"broadcast_area":["ct/USIRK"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KTVQ","name":"KTVQ","alt_names":[],"is_main":false,"broadcast_area":["ct/USBIL"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
@@ -7536,6 +7536,7 @@
 {"channel":"CBS.us","id":"KVEOTV","name":"KVEO-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBRO"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KVIQLD","name":"KVIQ-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USEKA"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KVLYTV","name":"KVLY-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USFAR"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
+{"channel":"CBS.us","id":"KWCHDT","name":"KWCH-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USHTK"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KWTVDT","name":"KWTV-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USOKC"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KWTXTV","name":"KWTX-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USACT"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"KXDFCD","name":"KXDF-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USFAI"],"timezones":["America/Anchorage"],"languages":["eng"],"format":"1080i"}
@@ -7646,7 +7647,6 @@
 {"channel":"CBS.us","id":"WSAWTV","name":"WSAW-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USAUW"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WSEETV","name":"WSEE-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USERI"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WSHMLD","name":"WSHM-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USSFY"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
-{"channel":"CBS.us","id":"WSPATV","name":"WSPA-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSPA"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WSWG","name":"WSWG","alt_names":[],"is_main":false,"broadcast_area":["ct/USVLD"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080p"}
 {"channel":"CBS.us","id":"WTAJTV","name":"WTAJ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USAOO"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WTAPTV","name":"WTAP-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPKB"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
@@ -7657,6 +7657,7 @@
 {"channel":"CBS.us","id":"WTRFTV","name":"WTRF-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USHLG"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WTSP","name":"WTSP","alt_names":[],"is_main":false,"broadcast_area":["s/US-FL"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WTTV","name":"WTTV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBMG"],"timezones":["America/Indiana/Indianapolis"],"languages":["eng"],"format":"1080i"}
+{"channel":"CBS.us","id":"WTVF","name":"WTVF","alt_names":[],"is_main":false,"broadcast_area":["ct/USBNA"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WTVRTV","name":"WTVR-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USRIC"],"timezones":["Australia/Brisbane"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WTVY","name":"WTVY","alt_names":[],"is_main":false,"broadcast_area":["ct/USDHN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WUHF","name":"WUHF","alt_names":[],"is_main":false,"broadcast_area":["ct/USROC"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080p"}
@@ -7676,7 +7677,7 @@
 {"channel":"CBS.us","id":"WWUPTV","name":"WWUP-TV","alt_names":[],"is_main":false,"broadcast_area":["s/US-MI"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WXBU","name":"WXBU","alt_names":[],"is_main":false,"broadcast_area":["ct/USLNS"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WXVTLD","name":"WXVT-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USCVD"],"timezones":["Africa/Monrovia"],"languages":["eng"],"format":"1080i"}
-{"channel":"CBS.us","id":"WYCW","name":"WYCW","alt_names":[],"is_main":false,"broadcast_area":["ct/USAEV"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
+{"channel":"CBS.us","id":"WYFF","name":"WYFF","alt_names":[],"is_main":false,"broadcast_area":["ct/USGV9"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"CBS.us","id":"WYMTTV","name":"WYMT-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USUJL"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WYOU","name":"WYOU","alt_names":[],"is_main":false,"broadcast_area":["ct/USSCR"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"CBS.us","id":"WZMQ","name":"WZMQ","alt_names":[],"is_main":false,"broadcast_area":["ct/USMQT"],"timezones":["America/Detroit"],"languages":["eng"],"format":"1080i"}
@@ -10350,7 +10351,6 @@
 {"channel":"CTV.ca","id":"CFTODT","name":"CFTO-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CATOR"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV.ca","id":"CFTOTV","name":"CFTO-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/CAORI"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV.ca","id":"CHBXTV","name":"CHBX-TV","alt_names":[],"is_main":false,"broadcast_area":["s/CA-ON"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
-{"channel":"CTV.ca","id":"CHWIDT","name":"CHWI-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAWHE"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV.ca","id":"CICCTV","name":"CICC-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/CAYQV"],"timezones":["America/Regina"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV.ca","id":"CICITV","name":"CICI-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/CASUD"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV.ca","id":"CIPATV","name":"CIPA-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/CAPRA"],"timezones":["America/Regina"],"languages":["eng"],"format":"480i"}
@@ -10397,6 +10397,7 @@
 {"channel":"CTV2.ca","id":"CHCJDT","name":"CHCJ-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CATOR"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV2.ca","id":"CHRODT","name":"CHRO-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAOTT"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV2.ca","id":"CHROTV","name":"CHRO-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/CAPEM"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
+{"channel":"CTV2.ca","id":"CHWIDT","name":"CHWI-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAWHE"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV2.ca","id":"CIVIDT","name":"CIVI-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAVIC"],"timezones":["America/Vancouver"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV2.ca","id":"CJDCTV","name":"CJDC-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/CAYDQ"],"timezones":["America/Dawson_Creek"],"languages":["eng"],"format":"480i"}
 {"channel":"CTV2.ca","id":"CKVPDT","name":"CKVP-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CATOR"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
@@ -14322,6 +14323,7 @@
 {"channel":"Fox.us","id":"KDFW","name":"KDFW","alt_names":[],"is_main":false,"broadcast_area":["ct/USDAL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KDFXCD","name":"KDFX-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USIOC","ct/USPSP"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KDLTTV","name":"KDLT-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USFSD"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
+{"channel":"Fox.us","id":"KDSMTV","name":"KDSM-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USDSM"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KDVR","name":"KDVR","alt_names":[],"is_main":false,"broadcast_area":["ct/USDEN"],"timezones":["America/Denver"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KECYTV","name":"KECY-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USECO"],"timezones":["America/Phoenix"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KESQTV","name":"KESQ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPSP"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"480i"}
@@ -14359,6 +14361,7 @@
 {"channel":"Fox.us","id":"KJUD","name":"KJUD","alt_names":[],"is_main":false,"broadcast_area":["ct/USJNU"],"timezones":["America/Juneau"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KKFXCD","name":"KKFX-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USCSL"],"timezones":["America/Santiago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KKRPLD","name":"KKRP-LD","alt_names":[],"is_main":false,"broadcast_area":["s/US-UT"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
+{"channel":"Fox.us","id":"KLJB","name":"KLJB","alt_names":[],"is_main":false,"broadcast_area":["ct/USDVN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KLSRTV","name":"KLSR-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USEUG"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KLWY","name":"KLWY","alt_names":[],"is_main":false,"broadcast_area":["ct/USCYS"],"timezones":["America/Denver"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KMBHLD","name":"KMBH-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USTXC"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
@@ -14406,6 +14409,7 @@
 {"channel":"Fox.us","id":"KTUL","name":"KTUL","alt_names":[],"is_main":false,"broadcast_area":["ct/USTUL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KTVE","name":"KTVE","alt_names":[],"is_main":false,"broadcast_area":["ct/USELD"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"Fox.us","id":"KTVI","name":"KTVI","alt_names":[],"is_main":false,"broadcast_area":["s/US-MO"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
+{"channel":"Fox.us","id":"KTVU","name":"KTVU","alt_names":[],"is_main":false,"broadcast_area":["ct/USOAK"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KTXL","name":"KTXL","alt_names":[],"is_main":false,"broadcast_area":["ct/USSAC"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KUMVTV","name":"KUMV-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USISN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"KUSITV","name":"KUSI-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSAN"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
@@ -14493,6 +14497,7 @@
 {"channel":"Fox.us","id":"WJBK","name":"WJBK","alt_names":[],"is_main":false,"broadcast_area":["ct/USDET"],"timezones":["America/Detroit"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WJKT","name":"WJKT","alt_names":[],"is_main":false,"broadcast_area":["ct/USMKL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WJW","name":"WJW","alt_names":[],"is_main":false,"broadcast_area":["ct/USCLE"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
+{"channel":"Fox.us","id":"WJZY","name":"WJZY","alt_names":[],"is_main":false,"broadcast_area":["ct/USBMQ"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WLAX","name":"WLAX","alt_names":[],"is_main":false,"broadcast_area":["ct/USLSE"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WLIO","name":"WLIO","alt_names":[],"is_main":false,"broadcast_area":["ct/USLIA"],"timezones":["America/Lima"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WLUCTV","name":"WLUC-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USMQT"],"timezones":["America/Detroit"],"languages":["eng"],"format":"720p"}
@@ -14502,6 +14507,7 @@
 {"channel":"Fox.us","id":"WNTZTV","name":"WNTZ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USHEZ"],"timezones":["Africa/Cairo"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WNYFCD","name":"WNYF-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USART"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WNYW","name":"WNYW","alt_names":[],"is_main":false,"broadcast_area":["ct/USNYC"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
+{"channel":"Fox.us","id":"WOFL","name":"WOFL","alt_names":[],"is_main":false,"broadcast_area":["ct/USORL"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WOGX","name":"WOGX","alt_names":[],"is_main":false,"broadcast_area":["ct/USOCF"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WOLFTV","name":"WOLF-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USHZL"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WPBICD","name":"WPBI-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USLAF"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
@@ -14540,6 +14546,7 @@
 {"channel":"Fox.us","id":"WTWCTV","name":"WTWC-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USTLH"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WTXFTV","name":"WTXF-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPHL"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WUCW","name":"WUCW","alt_names":[],"is_main":false,"broadcast_area":["ct/USMES"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080p"}
+{"channel":"Fox.us","id":"WUHF","name":"WUHF","alt_names":[],"is_main":false,"broadcast_area":["ct/USROC"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WUPL","name":"WUPL","alt_names":[],"is_main":false,"broadcast_area":["ct/USUYN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080p"}
 {"channel":"Fox.us","id":"WUPW","name":"WUPW","alt_names":[],"is_main":false,"broadcast_area":["ct/USTOL"],"timezones":["Europe/Madrid"],"languages":["eng"],"format":"720p"}
 {"channel":"Fox.us","id":"WUTB","name":"WUTB","alt_names":[],"is_main":false,"broadcast_area":["ct/USBAL"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
@@ -17849,7 +17856,6 @@
 {"channel":"IciRadioCanadaTele.ca","id":"CBVTDT","name":"CBVT-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAQUE"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
 {"channel":"IciRadioCanadaTele.ca","id":"CBWFTDT","name":"CBWFT-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAWNP"],"timezones":["America/Winnipeg"],"languages":["fra"],"format":"480i"}
 {"channel":"IciRadioCanadaTele.ca","id":"CBXFTDT","name":"CBXFT-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAEDM"],"timezones":["America/Edmonton"],"languages":["eng"],"format":"480i"}
-{"channel":"IciRadioCanadaTele.ca","id":"CFHDDT","name":"CFHD-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAMTR"],"timezones":["America/Toronto"],"languages":["eng"],"format":"480i"}
 {"channel":"IciRadioCanadaTele.ca","id":"CJBRDT","name":"CJBR-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CARIM"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
 {"channel":"IciRadioCanadaTele.ca","id":"CJDGDT","name":"CJDG-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAYVO"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
 {"channel":"IciRadioCanadaTele.ca","id":"CJDGTV","name":"CJDG-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/CAYLS"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
@@ -17861,6 +17867,7 @@
 {"channel":"IciRadioCanadaTele.ca","id":"CKTVDT","name":"CKTV-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CASAG"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
 {"channel":"IciRadioCanadaTele.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["fra"],"format":"720p"}
 {"channel":"IciRDI.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
+{"channel":"ICITelevision.ca","id":"CFHDDT","name":"CFHD-DT","alt_names":[],"is_main":true,"broadcast_area":["ct/CAMTR"],"timezones":["America/Toronto"],"languages":["fra","eng"],"format":"1080i"}
 {"channel":"ICitiTV.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["zho"],"format":"480i"}
 {"channel":"ICMtv.uy","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UY"],"timezones":["America/Montevideo"],"languages":["spa"],"format":"576i"}
 {"channel":"ICNDigital.hn","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/HN"],"timezones":["America/Tegucigalpa"],"languages":["spa"],"format":"576i"}
@@ -23653,11 +23660,11 @@
 {"channel":"MNT.us","id":"WPWRTV","name":"WPWR-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USGYY"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WQADTV","name":"WQAD-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USMLI"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WQMY","name":"WQMY","alt_names":[],"is_main":false,"broadcast_area":["ct/USIPT"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
+{"channel":"MNT.us","id":"WRBW","name":"WRBW","alt_names":[],"is_main":false,"broadcast_area":["ct/USORL"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WRDWTV","name":"WRDW-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USAGS"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WRLHTV","name":"WRLH-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USRIC"],"timezones":["Australia/Brisbane"],"languages":["eng"],"format":"480i"}
 {"channel":"MNT.us","id":"WRNNTV","name":"WRNN-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USUXO"],"timezones":["Australia/Hobart"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WSAZTV","name":"WSAZ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USHNU"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
-{"channel":"MNT.us","id":"WSBKHD","name":"WSBK-HD","alt_names":[],"is_main":false,"broadcast_area":["ct/USBOS"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"MNT.us","id":"WSETTV","name":"WSET-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USLYH"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"MNT.us","id":"WSSTTV","name":"WSST-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USADF"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"MNT.us","id":"WSWG","name":"WSWG","alt_names":[],"is_main":false,"broadcast_area":["ct/USVLD"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
@@ -23674,6 +23681,7 @@
 {"channel":"MNT.us","id":"WUTB","name":"WUTB","alt_names":[],"is_main":false,"broadcast_area":["ct/USBAL"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WUTR","name":"WUTR","alt_names":[],"is_main":false,"broadcast_area":["ct/USUCA"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WUTV","name":"WUTV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBUF"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
+{"channel":"MNT.us","id":"WUXPTV","name":"WUXP-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBNA"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WVLTTV","name":"WVLT-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USTYS"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WVTV","name":"WVTV","alt_names":[],"is_main":false,"broadcast_area":["ct/USMKE"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"MNT.us","id":"WWORTV","name":"WWOR-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USUYK"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
@@ -25269,6 +25277,7 @@
 {"channel":"NBC.us","id":"KTVE","name":"KTVE","alt_names":[],"is_main":false,"broadcast_area":["ct/USELD"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"KTVF","name":"KTVF","alt_names":[],"is_main":false,"broadcast_area":["ct/USFAI"],"timezones":["America/Anchorage"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"KTVHDT","name":"KTVH-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USHLN"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
+{"channel":"NBC.us","id":"KTVMTV","name":"KTVM-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBTM"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"KTVZ","name":"KTVZ","alt_names":[],"is_main":false,"broadcast_area":["ct/USBZO"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"KULRTV","name":"KULR-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBIL"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"KUMVTV","name":"KUMV-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USISN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
@@ -25367,7 +25376,6 @@
 {"channel":"NBC.us","id":"WNBJLD","name":"WNBJ-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USMKL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WNDUTV","name":"WNDU-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSBN"],"timezones":["America/Indiana/Indianapolis"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WNKY","name":"WNKY","alt_names":[],"is_main":false,"broadcast_area":["ct/USBWG"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
-{"channel":"NBC.us","id":"WNNE","name":"WNNE","alt_names":[],"is_main":false,"broadcast_area":["ct/USMPI"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WNWOTV","name":"WNWO-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USTOL"],"timezones":["Europe/Madrid"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WNYT","name":"WNYT","alt_names":[],"is_main":false,"broadcast_area":["ct/USALB"],"timezones":["Australia/Perth"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WOAITV","name":"WOAI-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSAT"],"timezones":["America/Santiago"],"languages":["eng"],"format":"1080i"}
@@ -25387,12 +25395,12 @@
 {"channel":"NBC.us","id":"WREX","name":"WREX","alt_names":[],"is_main":false,"broadcast_area":["ct/USRFD"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WRGXLD","name":"WRGX-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USDHN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WSAVTV","name":"WSAV-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSAV"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
+{"channel":"NBC.us","id":"WSAZTV","name":"WSAZ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USHNU"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WSCV","name":"WSCV","alt_names":[],"is_main":false,"broadcast_area":["ct/USFLL"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WSFA","name":"WSFA","alt_names":[],"is_main":false,"broadcast_area":["ct/USMGM"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WSLSTV","name":"WSLS-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USROA"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WSMH","name":"WSMH","alt_names":[],"is_main":false,"broadcast_area":["ct/USFNT"],"timezones":["America/Detroit"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WSMVTV","name":"WSMV-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBNA"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
-{"channel":"NBC.us","id":"WSNSTV","name":"WSNS-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USCHI"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WTAPTV","name":"WTAP-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPKB"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WTHR","name":"WTHR","alt_names":[],"is_main":false,"broadcast_area":["ct/USIND"],"timezones":["America/Indiana/Indianapolis"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WTLV","name":"WTLV","alt_names":[],"is_main":false,"broadcast_area":["ct/USJAX"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
@@ -25416,6 +25424,7 @@
 {"channel":"NBC.us","id":"WXIATV","name":"WXIA-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USATL"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC.us","id":"WXSPCD","name":"WXSP-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USGRR"],"timezones":["America/Detroit"],"languages":["eng"],"format":"1080p"}
 {"channel":"NBC.us","id":"WXXVTV","name":"WXXV-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USGPT"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
+{"channel":"NBC.us","id":"WYFF","name":"WYFF","alt_names":[],"is_main":false,"broadcast_area":["ct/USGV9"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"NBC1.na","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NA"],"timezones":["Africa/Windhoek"],"languages":["eng","afr","deu"],"format":"576i"}
 {"channel":"NBC2.na","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NA"],"timezones":["Africa/Windhoek"],"languages":["eng","afr","deu"],"format":"576i"}
 {"channel":"NBC24News.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["hin"],"format":"576i"}
@@ -37998,6 +38007,7 @@
 {"channel":"Telemundo.us","id":"KGKCLD","name":"KGKC-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USMKC"],"timezones":["America/Chicago"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KGLADT","name":"KGLA-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USHLO"],"timezones":["America/New_York"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KGNSTV","name":"KGNS-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USLRD"],"timezones":["America/Chicago"],"languages":["spa"],"format":"720p"}
+{"channel":"Telemundo.us","id":"KHRR","name":"KHRR","alt_names":[],"is_main":false,"broadcast_area":["ct/USTUZ"],"timezones":["America/Phoenix"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KIFITV","name":"KIFI-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USIDA"],"timezones":["America/Boise"],"languages":["spa"],"format":"480i"}
 {"channel":"Telemundo.us","id":"KKCO","name":"KKCO","alt_names":[],"is_main":false,"broadcast_area":["ct/USGJT"],"timezones":["America/Denver"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KKEYLP","name":"KKEY-LP","alt_names":[],"is_main":false,"broadcast_area":["ct/USBFL"],"timezones":["America/Los_Angeles"],"languages":["spa"],"format":"1080i"}
@@ -38037,6 +38047,7 @@
 {"channel":"Telemundo.us","id":"KTMD","name":"KTMD","alt_names":[],"is_main":false,"broadcast_area":["ct/USGLS"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KTMW","name":"KTMW","alt_names":[],"is_main":false,"broadcast_area":["ct/USSLC"],"timezones":["America/Denver"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KTRE","name":"KTRE","alt_names":[],"is_main":false,"broadcast_area":["ct/USLFK"],"timezones":["America/Chicago"],"languages":["spa"],"format":"480i"}
+{"channel":"Telemundo.us","id":"KTUZTV","name":"KTUZ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSNL"],"timezones":["America/Chicago"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KTVZ","name":"KTVZ","alt_names":[],"is_main":false,"broadcast_area":["ct/USBZO"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"480i"}
 {"channel":"Telemundo.us","id":"KUANLD","name":"KUAN-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USQPW"],"timezones":["America/New_York"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"KUASTV","name":"KUAS-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USTUZ"],"timezones":["America/Phoenix"],"languages":["eng"],"format":"1080i"}
@@ -38067,6 +38078,7 @@
 {"channel":"Telemundo.us","id":"WMVJCD","name":"WMVJ-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USMLB"],"timezones":["Australia/Melbourne"],"languages":["eng"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"WMYSLD","name":"WMYS-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USSBN"],"timezones":["America/Indiana/Indianapolis"],"languages":["eng"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"WNBC","name":"WNBC","alt_names":[],"is_main":false,"broadcast_area":["ct/USNYC"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
+{"channel":"Telemundo.us","id":"WNEU","name":"WNEU","alt_names":[],"is_main":false,"broadcast_area":["ct/USMRM"],"timezones":["America/New_York"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"WNJU","name":"WNJU","alt_names":[],"is_main":false,"broadcast_area":["ct/USLDJ"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"WODKLD","name":"WODK-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USSPI"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"WRAZ","name":"WRAZ","alt_names":[],"is_main":false,"broadcast_area":["ct/USRAG"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
@@ -38078,6 +38090,7 @@
 {"channel":"Telemundo.us","id":"WRTDCD","name":"WRTD-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USTCL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"Telemundo.us","id":"WSBETV","name":"WSBE-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPVD"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"Telemundo.us","id":"WSCV","name":"WSCV","alt_names":[],"is_main":false,"broadcast_area":["ct/USFLL"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
+{"channel":"Telemundo.us","id":"WSNSTV","name":"WSNS-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USCHI"],"timezones":["America/Chicago"],"languages":["spa"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"WSOCTV","name":"WSOC-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USCLT"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"Telemundo.us","id":"WTMHLD","name":"WTMH-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USMCN"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080p"}
 {"channel":"Telemundo.us","id":"WTMOCD","name":"WTMO-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USORL"],"timezones":["America/New_York"],"languages":["spa"],"format":"1080i"}
@@ -38768,7 +38781,6 @@
 {"channel":"TheCW.us","id":"KLJB","name":"KLJB","alt_names":[],"is_main":false,"broadcast_area":["ct/USDVN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"KNCT","name":"KNCT","alt_names":[],"is_main":false,"broadcast_area":["ct/USXCZ"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"KNVA","name":"KNVA","alt_names":[],"is_main":false,"broadcast_area":["ct/USAUS"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
-{"channel":"TheCW.us","id":"KOMOTV","name":"KOMO-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSEA"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KOTVDT","name":"KOTV-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USTUL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"TheCW.us","id":"KPRCTV","name":"KPRC-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USHOU"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KPTM","name":"KPTM","alt_names":[],"is_main":false,"broadcast_area":["ct/USOMA"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
@@ -38776,14 +38788,15 @@
 {"channel":"TheCW.us","id":"KQCWDT","name":"KQCW-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USMKO"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KRWBTV","name":"KRWB-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USROW"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KSCC","name":"KSCC","alt_names":[],"is_main":false,"broadcast_area":["ct/USCRP"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
+{"channel":"TheCW.us","id":"KSCWDT","name":"KSCW-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USICT"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KSKN","name":"KSKN","alt_names":[],"is_main":false,"broadcast_area":["ct/USGEG"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"KTLA","name":"KTLA","alt_names":[],"is_main":false,"broadcast_area":["ct/USLAX"],"timezones":["America/Santiago"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"KTNVTV","name":"KTNV-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USLAS"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KTTUTV","name":"KTTU-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USTUZ"],"timezones":["America/Phoenix"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KTVU","name":"KTVU","alt_names":[],"is_main":false,"broadcast_area":["ct/USOAK"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"KUCW","name":"KUCW","alt_names":[],"is_main":false,"broadcast_area":["ct/USOGD"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
+{"channel":"TheCW.us","id":"KUNSTV","name":"KUNS-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBVE"],"timezones":["America/Los_Angeles"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KVIATV","name":"KVIA-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USELP"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
-{"channel":"TheCW.us","id":"KWCHDT","name":"KWCH-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USHTK"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KWCLTV","name":"KWCL-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USMLU"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"TheCW.us","id":"KXRMTV","name":"KXRM-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USCOS"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"KXTULD","name":"KXTU-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USCOS"],"timezones":["America/Denver"],"languages":["eng"],"format":"1080i"}
@@ -38817,7 +38830,6 @@
 {"channel":"TheCW.us","id":"WISTV","name":"WIS-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USCAE"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"TheCW.us","id":"WJBF","name":"WJBF","alt_names":[],"is_main":false,"broadcast_area":["ct/USAGS"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"WJTV","name":"WJTV","alt_names":[],"is_main":false,"broadcast_area":["ct/USJAN"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
-{"channel":"TheCW.us","id":"WJZY","name":"WJZY","alt_names":[],"is_main":false,"broadcast_area":["ct/USBMQ"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"WKBDTV","name":"WKBD-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USDET"],"timezones":["America/Detroit"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"WKRGTV","name":"WKRG-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USMOB"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"WKYTTV","name":"WKYT-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USLEX"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
@@ -38832,10 +38844,12 @@
 {"channel":"TheCW.us","id":"WOAITV","name":"WOAI-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSAT"],"timezones":["America/Santiago"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"WOLFTV","name":"WOLF-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USHZL"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
 {"channel":"TheCW.us","id":"WOTV","name":"WOTV","alt_names":[],"is_main":false,"broadcast_area":["ct/USBTL"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
-{"channel":"TheCW.us","id":"WPKD","name":"WPKD","alt_names":[],"is_main":false,"broadcast_area":["ct/USPIT"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
+{"channel":"TheCW.us","id":"WPIX","name":"WPIX","alt_names":[],"is_main":false,"broadcast_area":["ct/USNYC"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
+{"channel":"TheCW.us","id":"WPNT","name":"WPNT","alt_names":[],"is_main":false,"broadcast_area":["ct/USPIT"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCW.us","id":"WPXT","name":"WPXT","alt_names":[],"is_main":false,"broadcast_area":["ct/USPWM"],"timezones":["Australia/Melbourne"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"WQCW","name":"WQCW","alt_names":[],"is_main":false,"broadcast_area":["ct/USPMH"],"timezones":["Europe/London"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"WQMY","name":"WQMY","alt_names":[],"is_main":false,"broadcast_area":["ct/USIPT"],"timezones":["America/New_York"],"languages":["eng"],"format":"480i"}
+{"channel":"TheCW.us","id":"WSPATV","name":"WSPA-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSPA"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"WSWB","name":"WSWB","alt_names":[],"is_main":false,"broadcast_area":["ct/USSCR"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"WTEN","name":"WTEN","alt_names":[],"is_main":false,"broadcast_area":["ct/USALB"],"timezones":["Australia/Perth"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCW.us","id":"WTTE","name":"WTTE","alt_names":[],"is_main":false,"broadcast_area":["ct/USCMH"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
@@ -38943,6 +38957,7 @@
 {"channel":"TheCWPlus.us","id":"WNBJLD","name":"WNBJ-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USMKL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCWPlus.us","id":"WNCF","name":"WNCF","alt_names":[],"is_main":false,"broadcast_area":["ct/USMGM"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"TheCWPlus.us","id":"WNCTTV","name":"WNCT-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPGV"],"timezones":["Africa/Monrovia"],"languages":["eng"],"format":"720p"}
+{"channel":"TheCWPlus.us","id":"WNNE","name":"WNNE","alt_names":[],"is_main":false,"broadcast_area":["ct/USMPI"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
 {"channel":"TheCWPlus.us","id":"WSAVTV","name":"WSAV-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSAV"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"TheCWPlus.us","id":"WSAWTV","name":"WSAW-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USAUW"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"TheCWPlus.us","id":"WTLF","name":"WTLF","alt_names":[],"is_main":false,"broadcast_area":["ct/USTLH"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080i"}
@@ -42519,7 +42534,6 @@
 {"channel":"UniMas.us","id":"KTFQTV","name":"KTFQ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USABQ"],"timezones":["America/Denver"],"languages":["spa"],"format":"1080i"}
 {"channel":"UniMas.us","id":"KTFVCD","name":"KTFV-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USTXC"],"timezones":["America/Chicago"],"languages":["spa"],"format":"1080i"}
 {"channel":"UniMas.us","id":"KTSBCD","name":"KTSB-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USSMX"],"timezones":["America/Santiago"],"languages":["spa"],"format":"1080i"}
-{"channel":"UniMas.us","id":"KTUZTV","name":"KTUZ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSNL"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080i"}
 {"channel":"UniMas.us","id":"KTVWDT","name":"KTVW-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USPHX"],"timezones":["America/Phoenix"],"languages":["spa"],"format":"720p"}
 {"channel":"UniMas.us","id":"KTXH","name":"KTXH","alt_names":[],"is_main":false,"broadcast_area":["ct/USHOU"],"timezones":["America/Chicago"],"languages":["eng"],"format":"1080p"}
 {"channel":"UniMas.us","id":"KUOK","name":"KUOK","alt_names":[],"is_main":false,"broadcast_area":["ct/USWWR"],"timezones":["America/Chicago"],"languages":["spa"],"format":"480i"}
@@ -42683,7 +42697,6 @@
 {"channel":"Univision.us","id":"KTFFDT","name":"KTFF-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USPTV"],"timezones":["America/New_York"],"languages":["spa"],"format":"720p"}
 {"channel":"Univision.us","id":"KTFKDT","name":"KTFK-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USSCK"],"timezones":["America/Los_Angeles"],"languages":["spa"],"format":"720p"}
 {"channel":"Univision.us","id":"KTFOCD","name":"KTFO-CD","alt_names":[],"is_main":false,"broadcast_area":["ct/USAUS"],"timezones":["America/Chicago"],"languages":["spa"],"format":"720p"}
-{"channel":"Univision.us","id":"KTUZTV","name":"KTUZ-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USSNL"],"timezones":["America/Chicago"],"languages":["spa"],"format":"1080i"}
 {"channel":"Univision.us","id":"KUCOLD","name":"KUCO-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USCIC"],"timezones":["America/Los_Angeles"],"languages":["spa"],"format":"480i"}
 {"channel":"Univision.us","id":"KUKCLD","name":"KUKC-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USMKC"],"timezones":["America/Chicago"],"languages":["spa"],"format":"1080i"}
 {"channel":"Univision.us","id":"KUNULD","name":"KUNU-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USVCT"],"timezones":["America/Argentina/Cordoba"],"languages":["spa"],"format":"1080i"}
@@ -42715,7 +42728,6 @@
 {"channel":"Univision.us","id":"WLLCLD","name":"WLLC-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USBNA"],"timezones":["America/Chicago"],"languages":["eng"],"format":"480i"}
 {"channel":"Univision.us","id":"WLTVDT","name":"WLTV-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USMIA"],"timezones":["America/New_York"],"languages":["spa"],"format":"720p"}
 {"channel":"Univision.us","id":"WLZELD","name":"WLZE-LD","alt_names":[],"is_main":false,"broadcast_area":["ct/USFMY"],"timezones":["America/New_York"],"languages":["spa"],"format":"1080i"}
-{"channel":"Univision.us","id":"WNEU","name":"WNEU","alt_names":[],"is_main":false,"broadcast_area":["ct/USMRM"],"timezones":["Europe/London"],"languages":["eng"],"format":"1080i"}
 {"channel":"Univision.us","id":"WPHLTV","name":"WPHL-TV","alt_names":[],"is_main":false,"broadcast_area":["ct/USPHL"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
 {"channel":"Univision.us","id":"WPSG","name":"WPSG","alt_names":[],"is_main":false,"broadcast_area":["ct/USPHL"],"timezones":["America/New_York"],"languages":["eng"],"format":"1080p"}
 {"channel":"Univision.us","id":"WQHSDT","name":"WQHS-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/USCLE"],"timezones":["America/New_York"],"languages":["eng"],"format":"720p"}
