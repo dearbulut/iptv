@@ -8792,6 +8792,7 @@
 {"channel":"DisneyInternationalHD.in","feed":null,"in_use":false,"tags":[],"width":720,"height":540,"format":"PNG","url":"https://dtil.tmsimg.com/assets/s142989_ld_h15_aa.png?lock=720x540"}
 {"channel":"DisneyInternationalHD.in","feed":null,"in_use":true,"tags":[],"width":294,"height":121,"format":"PNG","url":"https://i.imgur.com/JkGvrc6.png"}
 {"channel":"DisneyInternationalHD.in","feed":null,"in_use":true,"tags":[],"width":576,"height":416,"format":"PNG","url":"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png"}
+{"channel":"DisneyJr.be","feed":null,"in_use":true,"tags":[],"width":487,"height":147,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"}
 {"channel":"DisneyJr.fr","feed":null,"in_use":false,"tags":[],"width":1000,"height":355,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/3/36/2019_Disney_Junior_logo.svg"}
 {"channel":"DisneyJr.fr","feed":null,"in_use":true,"tags":[],"width":487,"height":147,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"}
 {"channel":"DisneyJr.tr","feed":null,"in_use":true,"tags":[],"width":487,"height":147,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"}
@@ -31743,7 +31744,7 @@
 {"channel":"TVCaboBranco.br","feed":null,"in_use":true,"tags":[],"width":256,"height":248,"format":"PNG","url":"https://i.imgur.com/wcU9doO.png"}
 {"channel":"TVCachi.cr","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/uR7wKbI.jpeg"}
 {"channel":"TVCachoeira.br","feed":null,"in_use":true,"tags":[],"width":131,"height":83,"format":"PNG","url":"https://i.imgur.com/BxSjI7X.png"}
-{"channel":"TVCAJUIWEB.br","feed":null,"in_use":true,"tags":[],"width":1600,"height":900,"format":"JPEG","url":"https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891"}
+{"channel":"TVCajuiPiaui.br","feed":null,"in_use":true,"tags":[],"width":1600,"height":900,"format":"JPEG","url":"https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891"}
 {"channel":"TVCamara.br","feed":null,"in_use":true,"tags":[],"width":235,"height":235,"format":"PNG","url":"https://i.imgur.com/Sdou1Ab.png"}
 {"channel":"TVCamara.py","feed":null,"in_use":true,"tags":[],"width":400,"height":400,"format":"JPEG","url":"https://i.imgur.com/8Jl0h8F.jpeg"}
 {"channel":"TVCamara.py","feed":null,"in_use":false,"tags":[],"width":101,"height":98,"format":"PNG","url":"https://i.imgur.com/Mfypr0t.png"}
