@@ -52523,7 +52523,6 @@
 {"channel":"SkySportUno.it","feed":"SD","site":"guida.tv","site_id":"83838085/sky-sport-uno","site_name":"Sky Sport Uno","lang":"it","sources":[]}
 {"channel":"SuperTennis.it","feed":"HD","site":"guida.tv","site_id":"83847273/super-tennis-hd","site_name":"Super Tennis HD","lang":"it","sources":[]}
 {"channel":"TopCalcio24.it","feed":"SD","site":"guida.tv","site_id":"84675052/top-calcio-24","site_name":"Top Calcio 24","lang":"it","sources":[]}
-{"channel":"History.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#123","site_name":"History +1","lang":"it","sources":[]}
 {"channel":"ClassCNBC.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#308","site_name":"Class CNBC","lang":"it","sources":[]}
 {"channel":"CNNInternational.us","feed":"MENA","site":"guidatv.sky.it","site_id":"DTH#312","site_name":"CNN Intl.","lang":"en","sources":[]}
 {"channel":"ComedyCentral.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#318","site_name":"Comedy Central","lang":"it","sources":[]}
@@ -52531,23 +52530,16 @@
 {"channel":"Nickelodeon.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#320","site_name":"Nickelodeon","lang":"it","sources":[]}
 {"channel":"SkyMeteo24.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#321","site_name":"Sky Meteo24","lang":"it","sources":[]}
 {"channel":"BloombergTV.us","feed":"Europe","site":"guidatv.sky.it","site_id":"DTH#349","site_name":"Bloomberg","lang":"en","sources":[]}
-{"channel":"DeAKids.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#364","site_name":"DeAKids +1","lang":"it","sources":[]}
 {"channel":"SkyNews.uk","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#445","site_name":"Sky News","lang":"it","sources":[]}
 {"channel":"FoxNewsChannel.us","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#446","site_name":"Fox News","lang":"en","sources":[]}
 {"channel":"DeAKids.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#460","site_name":"DeAKids","lang":"it","sources":[]}
 {"channel":"NickJr.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#461","site_name":"Nick Jr","lang":"it","sources":[]}
 {"channel":"DeejayTV.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#462","site_name":"Deejay TV","lang":"it","sources":[]}
 {"channel":"Boomerang.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#472","site_name":"Boomerang","lang":"it","sources":[]}
-{"channel":"CartoonNetwork.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#476","site_name":"Cartoon Network +1","lang":"it","sources":[]}
-{"channel":"Boomerang.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#479","site_name":"Boomerang +1","lang":"it","sources":[]}
 {"channel":"CacciaePesca.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#520","site_name":"CACCIA e Pesca","lang":"it","sources":[]}
 {"channel":"MTVMusic.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#528","site_name":"MTV Music","lang":"it","sources":[]}
-{"channel":"SkyCalcio10.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#615","site_name":"Sky Calcio 10","lang":"it","sources":[]}
-{"channel":"SkyCalcio11.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#617","site_name":"Sky Calcio 11","lang":"it","sources":[]}
 {"channel":"EuronewsEnglish.fr","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#801","site_name":"Euronews","lang":"en","sources":[]}
 {"channel":"RaiSport.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#807","site_name":"RAI Sport","lang":"it","sources":[]}
-{"channel":"FashionTVEurope.fr","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#810","site_name":"Fashion TV","lang":"it","sources":[]}
-{"channel":"BBCNews.uk","feed":"Europe","site":"guidatv.sky.it","site_id":"DTH#891","site_name":"BBC World News","lang":"it","sources":[]}
 {"channel":"RaiNews24.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#895","site_name":"Rai News 24","lang":"it","sources":[]}
 {"channel":"Rai3.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#897","site_name":"Rai 3 HD","lang":"it","sources":[]}
 {"channel":"Rai2.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#898","site_name":"Rai 2 HD","lang":"it","sources":[]}
@@ -52555,10 +52547,8 @@
 {"channel":"AlJazeera.qa","feed":"EnglishHD","site":"guidatv.sky.it","site_id":"DTH#5113","site_name":"Al Jazeera Intl. HD","lang":"en","sources":[]}
 {"channel":"France24.fr","feed":"FrenchHD","site":"guidatv.sky.it","site_id":"DTH#5119","site_name":"France 24 Francais HD","lang":"fr","sources":[]}
 {"channel":"SuperTennis.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#6000","site_name":"SuperTennis HD","lang":"it","sources":[]}
-{"channel":"Nickelodeon.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#6140","site_name":"Nickelodeon +1","lang":"it","sources":[]}
 {"channel":"PescaeCaccia.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6220","site_name":"Caccia e PESCA","lang":"it","sources":[]}
 {"channel":"Super.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6460","site_name":"Super!","lang":"it","sources":[]}
-{"channel":"TGNorba24.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6481","site_name":"TG NORBA 24","lang":"it","sources":[]}
 {"channel":"SkyTG24PrimoPiano.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6510","site_name":"TG24PrimoPiano","lang":"it","sources":[]}
 {"channel":"Rai5.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6607","site_name":"Rai 5","lang":"it","sources":[]}
 {"channel":"RaiMovie.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6608","site_name":"Rai Movie","lang":"it","sources":[]}
@@ -52567,17 +52557,14 @@
 {"channel":"Rai4.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6622","site_name":"Rai 4","lang":"it","sources":[]}
 {"channel":"RaiPremium.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6623","site_name":"Rai Premium","lang":"it","sources":[]}
 {"channel":"LA7d.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6624","site_name":"LA7D","lang":"it","sources":[]}
-{"channel":"QVC.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6626","site_name":"QVC","lang":"it","sources":[]}
 {"channel":"Boing.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6628","site_name":"Boing","lang":"it","sources":[]}
 {"channel":"RaiGulp.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6629","site_name":"Rai Gulp","lang":"it","sources":[]}
 {"channel":"RaiStoria.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6630","site_name":"Rai Storia","lang":"it","sources":[]}
-{"channel":"NickJr.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#6701","site_name":"Nick Jr. +1","lang":"it","sources":[]}
 {"channel":"FoxBusinessNetwork.us","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6741","site_name":"Fox Business","lang":"en","sources":[]}
 {"channel":"SanMarinoRTV.sm","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6861","site_name":"San Marino RTV","lang":"it","sources":[]}
 {"channel":"NHKWorldJapan.jp","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#6862","site_name":"NHK World TV HD","lang":"it","sources":[]}
 {"channel":"RTL1025TV.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#6885","site_name":"RTL 102.5 HD","lang":"it","sources":[]}
 {"channel":"DeAJunior.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#7427","site_name":"DeAJunior","lang":"it","sources":[]}
-{"channel":"SkySportArena.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#7507","site_name":"Sky Sport Arena","lang":"it","sources":[]}
 {"channel":"ACISportTV.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#7587","site_name":"ACI Sport TV","lang":"it","sources":[]}
 {"channel":"TV2000.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#7588","site_name":"TV2000 HD","lang":"it","sources":[]}
 {"channel":"SkyArte.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#7767","site_name":"Sky Arte","lang":"it","sources":[]}
@@ -52588,11 +52575,8 @@
 {"channel":"RadioNorbaTV.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#8213","site_name":"RADIONORBA TV","lang":"it","sources":[]}
 {"channel":"EQUtv.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#8293","site_name":"EQUtv","lang":"it","sources":[]}
 {"channel":"SkyCrime.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#8336","site_name":"Sky Crime","lang":"it","sources":[]}
-{"channel":"ComedyCentral.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#8353","site_name":"Comedy +1","lang":"it","sources":[]}
-{"channel":"SkyAtlantic.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#8453","site_name":"Sky Atlantic HD +1","lang":"it","sources":[]}
 {"channel":"SkyArte.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#8473","site_name":"Sky Arte","lang":"it","sources":[]}
 {"channel":"SkySport259.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#8613","site_name":"Sky Sport","lang":"it","sources":[]}
-{"channel":"SkySportBasket.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#8753","site_name":"Sky Sport Basket","lang":"it","sources":[]}
 {"channel":"TRMh24.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9013","site_name":"TRM h24","lang":"it","sources":[]}
 {"channel":"SkyCinemaDue.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9034","site_name":"Sky Cinema Due","lang":"it","sources":[]}
 {"channel":"SkyCinemaUno.it","feed":"Plus24","site":"guidatv.sky.it","site_id":"DTH#9037","site_name":"Sky Cinema Uno +24","lang":"it","sources":[]}
@@ -52612,7 +52596,6 @@
 {"channel":"SkySportMotoGP.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9102","site_name":"Sky Sport MotoGP","lang":"it","sources":[]}
 {"channel":"SkySportMax.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9103","site_name":"Sky Sport Max","lang":"it","sources":[]}
 {"channel":"SkySportCalcio.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9113","site_name":"Sky Sport Calcio","lang":"it","sources":[]}
-{"channel":"SkyUno.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#9114","site_name":"Sky Uno +1","lang":"it","sources":[]}
 {"channel":"SkyUno.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9115","site_name":"Sky Uno","lang":"it","sources":[]}
 {"channel":"SkySportBasket.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9116","site_name":"Sky Sport Basket","lang":"it","sources":[]}
 {"channel":"SkyTG24.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9117","site_name":"Sky TG24","lang":"it","sources":[]}
@@ -52621,7 +52604,7 @@
 {"channel":"CartoonNetwork.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#9693","site_name":"Cartoon Network","lang":"it","sources":[]}
 {"channel":"RadioItaliaTV.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#9833","site_name":"Radio Italia TV HD","lang":"it","sources":[]}
 {"channel":"InterTV.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9893","site_name":"Inter TV","lang":"it","sources":[]}
-{"channel":"SkySport4K.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#10013","site_name":"Sky Sport 4K","lang":"it","sources":[]}
+{"channel":"SkySport4K.it","feed":"UHD","site":"guidatv.sky.it","site_id":"DTH#10013","site_name":"Sky Sport 4K","lang":"it","sources":[]}
 {"channel":"RadioItaliaTrendTV.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#10033","site_name":"Radio Italia Trend Tv HD","lang":"it","sources":[]}
 {"channel":"SkySportGolf.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#10254","site_name":"Sky Sport Golf","lang":"it","sources":[]}
 {"channel":"Canale5.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#10354","site_name":"Canale 5 HD","lang":"it","sources":[]}
@@ -52636,7 +52619,6 @@
 {"channel":"Focus.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#10470","site_name":"Focus HD","lang":"it","sources":[]}
 {"channel":"TGCom24.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#10473","site_name":"TgCom24 HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaSuspense.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#10515","site_name":"Sky Cinema Suspense","lang":"it","sources":[]}
-{"channel":"SkyCinemaDue.it","feed":"Plus24","site":"guidatv.sky.it","site_id":"DTH#10517","site_name":"Sky Cinema Due +24","lang":"it","sources":[]}
 {"channel":"SkyCinemaDrama.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#10518","site_name":"Sky Cinema Drama","lang":"it","sources":[]}
 {"channel":"Radiofreccia.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#10616","site_name":"RADIOFRECCIA HD","lang":"it","sources":[]}
 {"channel":"CNBCEurope.uk","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#10713","site_name":"CNBC HD","lang":"it","sources":[]}
@@ -52646,7 +52628,6 @@
 {"channel":"GamberoRossoChannel.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#11055","site_name":"Gambero Rosso HD","lang":"it","sources":[]}
 {"channel":"SkyCrime.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#11216","site_name":"Sky Crime","lang":"it","sources":[]}
 {"channel":"SkySportTennis.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11237","site_name":"Sky Sport Tennis","lang":"it","sources":[]}
-{"channel":"SkyInvestigation.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#11238","site_name":"Sky Investigation +1 HD","lang":"it","sources":[]}
 {"channel":"SkyDocumentaries.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11239","site_name":"Sky Documentaries","lang":"it","sources":[]}
 {"channel":"SkyDocumentaries.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#11240","site_name":"Sky Documentaries +1 HD","lang":"it","sources":[]}
 {"channel":"SkyDocumentaries.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11241","site_name":"Sky Documentaries","lang":"it","sources":[]}
@@ -52655,11 +52636,8 @@
 {"channel":"SkySerie.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11244","site_name":"Sky Serie","lang":"it","sources":[]}
 {"channel":"SkyNature.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11245","site_name":"Sky Nature","lang":"it","sources":[]}
 {"channel":"SkyInvestigation.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11246","site_name":"Sky Investigation","lang":"it","sources":[]}
-{"channel":"SkySerie.it","feed":"Plus1","site":"guidatv.sky.it","site_id":"DTH#11247","site_name":"Sky Serie +1","lang":"it","sources":[]}
-{"channel":"BikeChannel.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11278","site_name":"BIKE","lang":"it","sources":[]}
 {"channel":"Twentyseven.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#11342","site_name":"27Twentyseven HD","lang":"it","sources":[]}
 {"channel":"VirginRadioTV.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11344","site_name":"Virgin Radio","lang":"it","sources":[]}
-{"channel":"SkySportUno.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11346","site_name":"Sky Sport Uno","lang":"it","sources":[]}
 {"channel":"SkySport257.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11386","site_name":"Sky Sport","lang":"it","sources":[]}
 {"channel":"ZonaDAZN2.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11401","site_name":"DAZN 2","lang":"it","sources":[]}
 {"channel":"ZonaDAZN.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11402","site_name":"DAZN 1","lang":"it","sources":[]}
@@ -52677,6 +52655,17 @@
 {"channel":"SkyAdventure.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11890","site_name":"Sky Adventure","lang":"it","sources":[]}
 {"channel":"SkySportMix.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11909","site_name":"Sky Sport Mix","lang":"it","sources":[]}
 {"channel":"SkySportLegend.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#11910","site_name":"Sky Sport Legend","lang":"it","sources":[]}
+{"channel":"SkyVoices.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#12255","site_name":"Sky Voices","lang":"it","sources":[]}
+{"channel":"Nove.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#12116","site_name":"NOVE HD","lang":"it","sources":[]}
+{"channel":"RealTime.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#12117","site_name":"Real Time HD","lang":"it","sources":[]}
+{"channel":"La7Cinema.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#11430","site_name":"LA7CINEMA","lang":"it","sources":[]}
+{"channel":"Giallo.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#12126","site_name":"GIALLO","lang":"it","sources":[]}
+{"channel":"DMAX.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#12120","site_name":"DMAX HD","lang":"it","sources":[]}
+{"channel":"DiscoveryTurbo.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#12131","site_name":"Discovery Turbo","lang":"it","sources":[]}
+{"channel":"FoodNetwork.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#12123","site_name":"Food Network HD","lang":"it","sources":[]}
+{"channel":"HGTV.it","feed":"HD","site":"guidatv.sky.it","site_id":"DTH#12127","site_name":"HGTV HD","lang":"it","sources":[]}
+{"channel":"SkySportUno.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#9097","site_name":"Sky Sport Uno","lang":"it","sources":[]}
+{"channel":"DiscoveryChannel.it","feed":"SD","site":"guidatv.sky.it","site_id":"DTH#12124","site_name":"Discovery","lang":"it","sources":[]}
 {"channel":"6ter.fr","feed":"SD","site":"guidetnt.com","site_id":"6ter","site_name":"6ter","lang":"fr","sources":[]}
 {"channel":"13emeRue.fr","feed":"SD","site":"guidetnt.com","site_id":"13eme-rue","site_name":"13ème RUE","lang":"fr","sources":[]}
 {"channel":"AB1.fr","feed":"SD","site":"guidetnt.com","site_id":"ab1","site_name":"AB1","lang":"fr","sources":[]}
@@ -98210,6 +98199,7 @@
 {"channel":"DirecTVSportsPlus.us","feed":"Panregional","site":"reportv.com.ar","site_id":"7000","site_name":"DIRECTV SPORTS +","lang":"es","sources":[]}
 {"channel":null,"feed":null,"site":"reportv.com.ar","site_id":"7001","site_name":"DIRECTV SPORTS + HD","lang":"es","sources":[]}
 {"channel":null,"feed":null,"site":"reportv.com.ar","site_id":"7263","site_name":"BYM SPORTS HD","lang":"es","sources":[]}
+{"channel":"RiahTV.us","feed":"HD","site":"riahstudio.github.io","site_id":"RiahTV.us","site_name":"Riah TV","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"rikstv.no","site_id":"12","site_name":"BBC News","lang":"no","sources":[]}
 {"channel":null,"feed":null,"site":"rikstv.no","site_id":"21","site_name":"Discovery","lang":"no","sources":[]}
 {"channel":null,"feed":null,"site":"rikstv.no","site_id":"22","site_name":"TLC","lang":"no","sources":[]}
@@ -134710,11 +134700,9 @@
 {"channel":null,"feed":null,"site":"streamingtvguides.com","site_id":"ZOOMUSA","site_name":"Zoom","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"streamingtvguides.com","site_id":"ZSMILE","site_name":"Zee Smile","lang":"en","sources":[]}
 {"channel":"20.it","feed":"SD","site":"superguidatv.it","site_id":"20/443","site_name":"20","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"20/sky-intrattenimento/443","site_name":"20","lang":"it","sources":[]}
 {"channel":"ACISportTV.it","feed":"SD","site":"superguidatv.it","site_id":"aci-sport-tv/sky-sport/599","site_name":"ACI Sport Tv","lang":"it","sources":[]}
 {"channel":"AlmaTV.it","feed":"SD","site":"superguidatv.it","site_id":"alma-tv/583","site_name":"Alma TV","lang":"it","sources":[]}
 {"channel":"BabyTV.uk","feed":"UK","site":"superguidatv.it","site_id":"baby-tv/sky-bambini/151","site_name":"Baby TV","lang":"it","sources":[]}
-{"channel":"Blaze.it","feed":"SD","site":"superguidatv.it","site_id":"blaze/sky-intrattenimento/429","site_name":"Blaze","lang":"it","sources":[]}
 {"channel":"BloombergTV.us","feed":"Europe","site":"superguidatv.it","site_id":"bloomberg-/sky-news/123","site_name":"Bloomberg","lang":"it","sources":[]}
 {"channel":"BoingPlus.it","feed":"SD","site":"superguidatv.it","site_id":"boing-plus/577","site_name":"Boing Plus","lang":"it","sources":[]}
 {"channel":"Boing.it","feed":"SD","site":"superguidatv.it","site_id":"boing/195","site_name":"Boing","lang":"it","sources":[]}
@@ -134724,7 +134712,6 @@
 {"channel":"Canale5.it","feed":"SD","site":"superguidatv.it","site_id":"canale-5/187","site_name":"Canale 5","lang":"it","sources":[]}
 {"channel":"CartoonNetwork.it","feed":"SD","site":"superguidatv.it","site_id":"cartoon-network/sky-bambini/212","site_name":"Cartoon Network","lang":"it","sources":[]}
 {"channel":"Cartoonito.it","feed":"SD","site":"superguidatv.it","site_id":"cartoonito/196","site_name":"Cartoonito","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"cielo-hd/sky-intrattenimento/17","site_name":"Cielo HD","lang":"it","sources":[]}
 {"channel":"Cielo.it","feed":"SD","site":"superguidatv.it","site_id":"cielo/239","site_name":"Cielo","lang":"it","sources":[]}
 {"channel":"Cine34.it","feed":"SD","site":"superguidatv.it","site_id":"cine34/574","site_name":"Cine34","lang":"it","sources":[]}
 {"channel":"ClassCNBC.it","feed":"SD","site":"superguidatv.it","site_id":"class-cnbc/sky-news/113","site_name":"Class-Cnbc","lang":"it","sources":[]}
@@ -134733,15 +134720,12 @@
 {"channel":"CNBCEurope.uk","feed":"SD","site":"superguidatv.it","site_id":"cnbc/sky-news/122","site_name":"CNBC","lang":"it","sources":[]}
 {"channel":"CNNInternational.us","feed":"MENA","site":"superguidatv.it","site_id":"cnn-intl/sky-news/120","site_name":"CNN Intl","lang":"it","sources":[]}
 {"channel":"ComedyCentral.it","feed":"SD","site":"superguidatv.it","site_id":"comedy-central/sky-intrattenimento/15","site_name":"Comedy Central","lang":"it","sources":[]}
-{"channel":"CrimePlusInvestigation.it","feed":"SD","site":"superguidatv.it","site_id":"crime-inv/sky-intrattenimento/10","site_name":"Crime+ Inv.","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"dazn/dazn/459","site_name":"DAZN","lang":"it","sources":[]}
 {"channel":"DeAJunior.it","feed":"SD","site":"superguidatv.it","site_id":"dea-junior/sky-bambini/150","site_name":"DeA Junior","lang":"it","sources":[]}
 {"channel":"DeAKids.it","feed":"Plus1","site":"superguidatv.it","site_id":"deakids1/sky-bambini/130","site_name":"DeAKids+1","lang":"it","sources":[]}
 {"channel":"DeAKids.it","feed":"SD","site":"superguidatv.it","site_id":"deakids/sky-bambini/129","site_name":"DeAKids","lang":"it","sources":[]}
 {"channel":"DeejayTV.it","feed":"SD","site":"superguidatv.it","site_id":"deejay-tv/162","site_name":"Deejay TV","lang":"it","sources":[]}
 {"channel":"DiscoveryChannel.it","feed":"Plus1","site":"superguidatv.it","site_id":"discovery-ch-1/sky-doc-e-lifestyle/90","site_name":"Discovery Ch +1","lang":"it","sources":[]}
-{"channel":"DiscoveryChannel.it","feed":"SD","site":"superguidatv.it","site_id":"discovery-channel-hd/sky-doc-e-lifestyle/89","site_name":"Discovery Channel HD","lang":"it","sources":[]}
-{"channel":"DiscoveryScienceEurope.uk","feed":"Italy","site":"superguidatv.it","site_id":"discovery-science-hd/sky-doc-e-lifestyle/93","site_name":"Discovery Science HD","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"dmax-hd/sky-intrattenimento/27","site_name":"DMAX HD","lang":"it","sources":[]}
 {"channel":"DMAX.it","feed":"SD","site":"superguidatv.it","site_id":"dmax/256","site_name":"DMAX","lang":"it","sources":[]}
 {"channel":"DonnaTV.it","feed":"SD","site":"superguidatv.it","site_id":"donnatv/464","site_name":"DonnaTv","lang":"it","sources":[]}
@@ -134750,70 +134734,40 @@
 {"channel":"Eurosport1.fr","feed":"Italy","site":"superguidatv.it","site_id":"eurosport-hd/sky-sport/45","site_name":"Eurosport HD","lang":"it","sources":[]}
 {"channel":"Focus.it","feed":"SD","site":"superguidatv.it","site_id":"focus/249","site_name":"Focus","lang":"it","sources":[]}
 {"channel":"FoodNetwork.it","feed":"SD","site":"superguidatv.it","site_id":"foodnetwork/431","site_name":"FoodNetwork","lang":"it","sources":[]}
-{"channel":"Fox.it","feed":"Plus1","site":"superguidatv.it","site_id":"fox-1/sky-intrattenimento/5","site_name":"Fox +1","lang":"it","sources":[]}
 {"channel":"FoxBusinessNetwork.us","feed":"SD","site":"superguidatv.it","site_id":"fox-business/sky-news/121","site_name":"Fox Business","lang":"it","sources":[]}
-{"channel":"Fox.it","feed":"SD","site":"superguidatv.it","site_id":"fox-hd/sky-intrattenimento/4","site_name":"Fox HD","lang":"it","sources":[]}
 {"channel":"FoxNewsChannel.us","feed":"SD","site":"superguidatv.it","site_id":"fox-news/sky-news/119","site_name":"Fox News","lang":"en","sources":[]}
 {"channel":"France24.fr","feed":"English","site":"superguidatv.it","site_id":"france-24-english-/sky-news/124","site_name":"France 24 English","lang":"en","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"france-24/252","site_name":"France 24","lang":"it","sources":[]}
-{"channel":"France24.fr","feed":"French","site":"superguidatv.it","site_id":"france-24/sky-news/252","site_name":"France 24","lang":"fr","sources":[]}
+{"channel":"France24.fr","feed":"French","site":"superguidatv.it","site_id":"france-24/252","site_name":"France 24","lang":"fr","sources":[]}
 {"channel":"Frisbee.it","feed":"SD","site":"superguidatv.it","site_id":"frisbee/246","site_name":"Frisbee","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"frisbee/sky-bambini/246","site_name":"Frisbee","lang":"it","sources":[]}
-{"channel":"GamberoRossoChannel.it","feed":"SD","site":"superguidatv.it","site_id":"gambero-rosso-hd/sky-doc-e-lifestyle/100","site_name":"Gambero Rosso HD","lang":"it","sources":[]}
+{"channel":"GamberoRossoChannel.it","feed":"SD","site":"superguidatv.it","site_id":"gambero-rosso-hd/sky-intrattenimento/100","site_name":"Gambero Rosso HD","lang":"it","sources":[]}
 {"channel":"Giallo.it","feed":"SD","site":"superguidatv.it","site_id":"giallo/244","site_name":"Giallo","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"giallo/sky-intrattenimento/244","site_name":"Giallo","lang":"it","sources":[]}
-{"channel":"GM24.it","feed":"SD","site":"superguidatv.it","site_id":"gm24/576","site_name":"GM24","lang":"it","sources":[]}
 {"channel":"HGTV.it","feed":"SD","site":"superguidatv.it","site_id":"hgtv-homegarden/575","site_name":"HGTV - Home&Garden","lang":"it","sources":[]}
-{"channel":"History.it","feed":"Plus1","site":"superguidatv.it","site_id":"history-1/sky-doc-e-lifestyle/96","site_name":"History 1","lang":"it","sources":[]}
-{"channel":"History.it","feed":"SD","site":"superguidatv.it","site_id":"history-hd/sky-doc-e-lifestyle/95","site_name":"History HD","lang":"it","sources":[]}
+{"channel":"History.it","feed":"SD","site":"superguidatv.it","site_id":"history-hd/sky-intrattenimento/95","site_name":"History HD","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"horse-tv-hd/sky-sport/51","site_name":"Horse TV HD","lang":"it","sources":[]}
 {"channel":"i24NEWSEnglishWorld.il","feed":"SD","site":"superguidatv.it","site_id":"i24news/sky-news/126","site_name":"I24news","lang":"en","sources":[]}
 {"channel":"InterTV.it","feed":"SD","site":"superguidatv.it","site_id":"inter-tv-hd/sky-sport/57","site_name":"Inter TV HD","lang":"it","sources":[]}
 {"channel":"Iris.it","feed":"SD","site":"superguidatv.it","site_id":"iris/192","site_name":"Iris","lang":"it","sources":[]}
 {"channel":"Italia1.it","feed":"SD","site":"superguidatv.it","site_id":"italia-1/188","site_name":"Italia 1","lang":"it","sources":[]}
 {"channel":"Italia2.it","feed":"SD","site":"superguidatv.it","site_id":"italia-2/191","site_name":"Italia 2","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"italia-2/sky-intrattenimento/191","site_name":"Italia 2","lang":"it","sources":[]}
 {"channel":"7Gold.it","feed":"SD","site":"superguidatv.it","site_id":"italia-7-gold/310","site_name":"Italia 7 Gold","lang":"it","sources":[]}
 {"channel":"K2.it","feed":"SD","site":"superguidatv.it","site_id":"k2/245","site_name":"K2","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"k2/sky-bambini/245","site_name":"K2","lang":"it","sources":[]}
 {"channel":"LA7.it","feed":"SD","site":"superguidatv.it","site_id":"la7/253","site_name":"La7","lang":"it","sources":[]}
-{"channel":"LA7d.it","feed":"SD","site":"superguidatv.it","site_id":"la7d/254","site_name":"La7d","lang":"it","sources":[]}
+{"channel":"LA7d.it","feed":"SD","site":"superguidatv.it","site_id":"la7-cinema/254","site_name":"La7d","lang":"it","sources":[]}
 {"channel":"RSILa1.ch","feed":"SD","site":"superguidatv.it","site_id":"la-1/rsi/231","site_name":"La 1","lang":"it","sources":[]}
 {"channel":"RSILa2.ch","feed":"SD","site":"superguidatv.it","site_id":"la-2/rsi/232","site_name":"La 2","lang":"it","sources":[]}
 {"channel":"La5.it","feed":"SD","site":"superguidatv.it","site_id":"la-5/190","site_name":"La 5","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"la-5/sky-intrattenimento/190","site_name":"La 5","lang":"it","sources":[]}
 {"channel":"LazioStyleChannel.it","feed":"SD","site":"superguidatv.it","site_id":"lazio-style-channel/sky-sport/58","site_name":"Lazio Style Channel","lang":"it","sources":[]}
 {"channel":"MediasetExtra.it","feed":"SD","site":"superguidatv.it","site_id":"mediaset-extra/194","site_name":"Mediaset Extra","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"mediaset-extra/sky-intrattenimento/194","site_name":"Mediaset Extra","lang":"it","sources":[]}
 {"channel":"MilanTV.it","feed":"SD","site":"superguidatv.it","site_id":"milan-tv/sky-sport/55","site_name":"Milan TV","lang":"it","sources":[]}
-{"channel":"MotorTrend.it","feed":"SD","site":"superguidatv.it","site_id":"motor-trend-hd/444","site_name":"Motor Trend HD","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"motor-trend-hd/sky-doc-e-lifestyle/444","site_name":"Motor Trend HD","lang":"it","sources":[]}
-{"channel":"MTVMusic.it","feed":"SD","site":"superguidatv.it","site_id":"mtv-music/sky-musica/251","site_name":"Mtv Music","lang":"it","sources":[]}
+{"channel":"DiscoveryTurbo.it","feed":"SD","site":"superguidatv.it","site_id":"discovery-turbo/444","site_name":"Discovery Turbo","lang":"it","sources":[]}
+{"channel":"MTVMusic.it","feed":"SD","site":"superguidatv.it","site_id":"mtv-music/sky-intrattenimento/251","site_name":"Mtv Music","lang":"it","sources":[]}
 {"channel":"MTV.it","feed":"SD","site":"superguidatv.it","site_id":"mtv/sky-intrattenimento/298","site_name":"MTV","lang":"it","sources":[]}
-{"channel":"NationalGeographicWild.it","feed":"Plus1","site":"superguidatv.it","site_id":"nat-geo-wild-1/sky-doc-e-lifestyle/98","site_name":"Nat Geo Wild +1","lang":"it","sources":[]}
-{"channel":"NationalGeographic.it","feed":"SD","site":"superguidatv.it","site_id":"national-geo-hd/sky-doc-e-lifestyle/91","site_name":"National Geo HD","lang":"it","sources":[]}
-{"channel":"NationalGeographicWild.it","feed":"SD","site":"superguidatv.it","site_id":"national-geographic-wild/sky-doc-e-lifestyle/97","site_name":"National Geographic Wild","lang":"it","sources":[]}
-{"channel":"NationalGeographic.it","feed":"Plus1","site":"superguidatv.it","site_id":"nationalgeo-1/sky-doc-e-lifestyle/92","site_name":"NationalGeo +1","lang":"it","sources":[]}
-{"channel":"NickJr.it","feed":"Plus1","site":"superguidatv.it","site_id":"nick-jr1/sky-bambini/132","site_name":"Nick Jr+1","lang":"it","sources":[]}
 {"channel":"NickJr.it","feed":"SD","site":"superguidatv.it","site_id":"nick-junior/sky-bambini/131","site_name":"Nick Junior","lang":"it","sources":[]}
 {"channel":"Nickelodeon.it","feed":"Plus1","site":"superguidatv.it","site_id":"nickelodeon-1/sky-bambini/134","site_name":"Nickelodeon + 1","lang":"it","sources":[]}
 {"channel":"Nickelodeon.it","feed":"SD","site":"superguidatv.it","site_id":"nickelodeon/sky-bambini/133","site_name":"Nickelodeon","lang":"it","sources":[]}
 {"channel":"Nove.it","feed":"SD","site":"superguidatv.it","site_id":"nove/238","site_name":"Nove","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"nove/sky-intrattenimento/238","site_name":"Nove","lang":"it","sources":[]}
 {"channel":"PescaeCaccia.it","feed":"SD","site":"superguidatv.it","site_id":"pesca-e-caccia/sky-sport/61","site_name":"Pesca e Caccia","lang":"it","sources":[]}
-{"channel":"PremiumAction.it","feed":"SD","site":"superguidatv.it","site_id":"premium-action/premium/205","site_name":"Premium Action","lang":"it","sources":[]}
-{"channel":"PremiumCinema1.it","feed":"SD","site":"superguidatv.it","site_id":"premium-cinema-1/premium/445","site_name":"Premium Cinema 1","lang":"it","sources":[]}
-{"channel":"PremiumCinema2.it","feed":"SD","site":"superguidatv.it","site_id":"premium-cinema-2/premium/447","site_name":"Premium Cinema 2","lang":"it","sources":[]}
-{"channel":"PremiumCinema3.it","feed":"SD","site":"superguidatv.it","site_id":"premium-cinema-3/premium/448","site_name":"Premium Cinema 3","lang":"it","sources":[]}
-{"channel":"PremiumCrime.it","feed":"SD","site":"superguidatv.it","site_id":"premium-crime/premium/202","site_name":"Premium Crime","lang":"it","sources":[]}
-{"channel":"PremiumStories.it","feed":"SD","site":"superguidatv.it","site_id":"premium-stories/premium/204","site_name":"Premium Stories","lang":"it","sources":[]}
-{"channel":"SkyPrimafila1.it","feed":"SD","site":"superguidatv.it","site_id":"primafila-1/sky-primafila/168","site_name":"Primafila 1","lang":"it","sources":[]}
-{"channel":"SkyPrimafila2.it","feed":"SD","site":"superguidatv.it","site_id":"primafila-2/sky-primafila/169","site_name":"Primafila 2","lang":"it","sources":[]}
-{"channel":"SkyPrimafila3.it","feed":"SD","site":"superguidatv.it","site_id":"primafila-3/sky-primafila/170","site_name":"Primafila 3","lang":"it","sources":[]}
-{"channel":"SkyPrimafila4.it","feed":"SD","site":"superguidatv.it","site_id":"primafila-4/sky-primafila/171","site_name":"Primafila 4","lang":"it","sources":[]}
-{"channel":"SkyPrimafila5.it","feed":"SD","site":"superguidatv.it","site_id":"primafila-5/sky-primafila/172","site_name":"Primafila 5","lang":"it","sources":[]}
 {"channel":"QVC.it","feed":"SD","site":"superguidatv.it","site_id":"qvc/242","site_name":"QVC","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"qvc/sky-doc-e-lifestyle/242","site_name":"QVC","lang":"it","sources":[]}
 {"channel":"R101TV.it","feed":"SD","site":"superguidatv.it","site_id":"r101/463","site_name":"R101","lang":"it","sources":[]}
 {"channel":"Radio105TV.it","feed":"SD","site":"superguidatv.it","site_id":"radio-105/460","site_name":"Radio 105","lang":"it","sources":[]}
 {"channel":"Radiofreccia.it","feed":"HD","site":"superguidatv.it","site_id":"radio-freccia/sky-musica/590","site_name":"Radio Freccia","lang":"it","sources":[]}
@@ -134828,45 +134782,35 @@
 {"channel":"RaiGulp.it","feed":"SD","site":"superguidatv.it","site_id":"rai-gulp/228","site_name":"Rai Gulp","lang":"it","sources":[]}
 {"channel":"RaiMovie.it","feed":"SD","site":"superguidatv.it","site_id":"rai-movie/229","site_name":"Rai Movie","lang":"it","sources":[]}
 {"channel":"RaiPremium.it","feed":"SD","site":"superguidatv.it","site_id":"rai-premium/225","site_name":"Rai Premium","lang":"it","sources":[]}
-{"channel":"RaiScuola.it","feed":"SD","site":"superguidatv.it","site_id":"rai-scuola/230","site_name":"Rai Scuola","lang":"it","sources":[]}
+{"channel":"RaiScuola.it","feed":"SD","site":"superguidatv.it","site_id":"italiana/230","site_name":"Rai Scuola","lang":"it","sources":[]}
 {"channel":"RaiSport.it","feed":"HD","site":"superguidatv.it","site_id":"rai-sport-hd/223","site_name":"Rai Sport + HD","lang":"it","sources":[]}
 {"channel":"RaiStoria.it","feed":"SD","site":"superguidatv.it","site_id":"rai-storia/226","site_name":"Rai Storia","lang":"it","sources":[]}
 {"channel":"RaiYoyo.it","feed":"SD","site":"superguidatv.it","site_id":"rai-yoyo/227","site_name":"Rai Yoyo","lang":"it","sources":[]}
 {"channel":"RaiNews24.it","feed":"SD","site":"superguidatv.it","site_id":"rainews24/222","site_name":"RaiNews24","lang":"it","sources":[]}
 {"channel":"RaiSport.it","feed":"SD","site":"superguidatv.it","site_id":"raisport/sky-sport/600","site_name":"RaiSport","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"real-time-hd/sky-intrattenimento/22","site_name":"Real Time HD","lang":"it","sources":[]}
 {"channel":"RealTime.it","feed":"SD","site":"superguidatv.it","site_id":"real-time/255","site_name":"Real Time","lang":"it","sources":[]}
 {"channel":"Rete4.it","feed":"SD","site":"superguidatv.it","site_id":"rete-4/189","site_name":"Rete 4","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"rt-doc-hd/sky-news/128","site_name":"RT Doc HD","lang":"it","sources":[]}
 {"channel":"RTL1025TV.it","feed":"SD","site":"superguidatv.it","site_id":"rtl-1025-tv/243","site_name":"RTL 102.5 TV","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"rtl-1025-tv/sky-musica/243","site_name":"RTL 102.5 TV","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"russia-today/sky-news/125","site_name":"Russia Today","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-arte-hd-400/sky-doc-e-lifestyle/88","site_name":"Sky Arte HD-400","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-arte-hd/sky-intrattenimento/11","site_name":"Sky Arte HD","lang":"it","sources":[]}
-{"channel":"SkyAtlanticMaratone.it","feed":"SD","site":"superguidatv.it","site_id":"sky-atlantic-1/sky-intrattenimento/287","site_name":"Sky Atlantic +1","lang":"it","sources":[]}
 {"channel":"SkyAtlantic.it","feed":"SD","site":"superguidatv.it","site_id":"sky-atlantic-hd/sky-intrattenimento/3","site_name":"Sky Atlantic HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaAction.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-action-hd/sky-cinema/467","site_name":"Sky Cinema Action HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaCollection.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-collection-hd/sky-cinema/466","site_name":"Sky Cinema Collection HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaComedy.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-comedy-hd/sky-cinema/82","site_name":"Sky Cinema Comedy HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaDrama.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-drama-hd/sky-cinema/470","site_name":"Sky Cinema Drama HD","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-cinema-due-24/sky-cinema/582","site_name":"Sky Cinema Due +24","lang":"it","sources":[]}
 {"channel":"SkyCinemaDue.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-due-hd/sky-cinema/465","site_name":"Sky Cinema Due HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaFamily.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-family-hd/sky-cinema/79","site_name":"Sky Cinema Family HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaRomance.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-romance-hd/sky-cinema/469","site_name":"Sky Cinema Romance HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaSuspense.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-suspense-hd/sky-cinema/468","site_name":"Sky Cinema Suspense HD","lang":"it","sources":[]}
 {"channel":"SkyCinemaUno.it","feed":"Plus24","site":"superguidatv.it","site_id":"sky-cinema-uno-24/sky-cinema/578","site_name":"Sky Cinema Uno +24","lang":"it","sources":[]}
-{"channel":"SkyCinemaUno.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-uno-hd/sky-cinema/75","site_name":"Sky Cinema Uno HD","lang":"it","sources":[]}
-{"channel":"SkyDocumentaries.it","feed":"Plus1","site":"superguidatv.it","site_id":"sky-documentaries-1-hd/sky-doc-e-lifestyle/596","site_name":"Sky Documentaries +1 HD","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-documentaries-1-hd/sky-intrattenimento/596","site_name":"Sky Documentaries +1 HD","lang":"it","sources":[]}
-{"channel":"SkyDocumentaries.it","feed":"SD","site":"superguidatv.it","site_id":"sky-documentaries-hd/sky-doc-e-lifestyle/595","site_name":"Sky Documentaries HD","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-documentaries-hd/sky-intrattenimento/595","site_name":"Sky Documentaries HD","lang":"it","sources":[]}
-{"channel":"SkyInvestigation.it","feed":"Plus1","site":"superguidatv.it","site_id":"sky-investigation-1-hd/sky-intrattenimento/594","site_name":"Sky Investigation +1 HD","lang":"it","sources":[]}
+{"channel":"SkyCinemaUno.it","feed":"SD","site":"superguidatv.it","site_id":"sky-cinema-uno-hd/sky-intrattenimento/75","site_name":"Sky Cinema Uno HD","lang":"it","sources":[]}
+{"channel":"SkyDocumentaries.it","feed":"SD","site":"superguidatv.it","site_id":"sky-documentaries-hd/sky-intrattenimento/595","site_name":"Sky Documentaries HD","lang":"it","sources":[]}
 {"channel":"SkyInvestigation.it","feed":"SD","site":"superguidatv.it","site_id":"sky-investigation-hd/sky-intrattenimento/593","site_name":"Sky Investigation HD","lang":"it","sources":[]}
 {"channel":"SkyMeteo24.it","feed":"SD","site":"superguidatv.it","site_id":"sky-meteo24/sky-news/109","site_name":"Sky Meteo24","lang":"it","sources":[]}
-{"channel":"SkyNature.it","feed":"SD","site":"superguidatv.it","site_id":"sky-nature-hd/sky-doc-e-lifestyle/597","site_name":"Sky Nature HD","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-nature-hd/sky-intrattenimento/597","site_name":"Sky Nature HD","lang":"it","sources":[]}
+{"channel":"SkyNature.it","feed":"SD","site":"superguidatv.it","site_id":"sky-nature-hd/sky-intrattenimento/597","site_name":"Sky Nature HD","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-news/sky-news/118","site_name":"Sky News","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-serie-1-hd/sky-intrattenimento/592","site_name":"Sky Serie +1 HD","lang":"it","sources":[]}
 {"channel":"SkySerie.it","feed":"SD","site":"superguidatv.it","site_id":"sky-serie-hd/sky-intrattenimento/591","site_name":"Sky Serie HD","lang":"it","sources":[]}
 {"channel":"SkySport24.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport24/sky-sport/36","site_name":"Sky Sport24","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-sport-251/sky-sport/584","site_name":"Sky Sport 251","lang":"it","sources":[]}
@@ -134880,39 +134824,32 @@
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-sport-259/sky-sport/65","site_name":"Sky Sport 259","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-sport-260/sky-sport/67","site_name":"Sky Sport 260","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-sport-261/sky-sport/62","site_name":"Sky Sport 261","lang":"it","sources":[]}
-{"channel":"SkySportAction.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-action-hd/sky-sport/573","site_name":"Sky Sport Action HD","lang":"it","sources":[]}
+{"channel":"SkySportAction.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-golf/sky-sport/573","site_name":"Sky Sport Action HD","lang":"it","sources":[]}
 {"channel":"SkySportArena.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-arena/sky-sport/38","site_name":"Sky Sport Arena","lang":"it","sources":[]}
 {"channel":"SkySportCalcio.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-calcio/sky-sport/572","site_name":"Sky Sport Calcio","lang":"it","sources":[]}
 {"channel":"SkySportF1.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-f1-hd/sky-sport/43","site_name":"Sky Sport F1 HD","lang":"it","sources":[]}
-{"channel":"SkySportFootball.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-football-hd/sky-sport/39","site_name":"Sky Sport Football HD","lang":"it","sources":[]}
 {"channel":"SkySportMotoGP.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-motogp/sky-sport/44","site_name":"Sky Sport MotoGP","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-sport-nba/sky-sport/40","site_name":"Sky Sport NBA","lang":"it","sources":[]}
+{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-sport-basket/sky-sport/40","site_name":"Sky Sport NBA","lang":"it","sources":[]}
 {"channel":"SkySportTennis.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-tennis-hd/sky-sport/598","site_name":"Sky Sport Tennis HD","lang":"it","sources":[]}
 {"channel":"SkySportUno.it","feed":"SD","site":"superguidatv.it","site_id":"sky-sport-uno/sky-sport/37","site_name":"Sky Sport Uno","lang":"it","sources":[]}
 {"channel":"SkyTG24.it","feed":"SD","site":"superguidatv.it","site_id":"sky-tg24/240","site_name":"Sky Tg24","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"sky-tg24/sky-news/240","site_name":"Sky Tg24","lang":"it","sources":[]}
-{"channel":"SkyUno.it","feed":"Plus1","site":"superguidatv.it","site_id":"sky-uno-1hd/sky-intrattenimento/2","site_name":"Sky Uno +1HD","lang":"it","sources":[]}
+{"channel":"SkyUno.it","feed":"Plus1","site":"superguidatv.it","site_id":"sky-uno-/sky-intrattenimento/2","site_name":"Sky Uno +1HD","lang":"it","sources":[]}
 {"channel":"SkyUno.it","feed":"SD","site":"superguidatv.it","site_id":"sky-uno-hd/sky-intrattenimento/1","site_name":"Sky Uno HD","lang":"it","sources":[]}
 {"channel":"SanMarinoRTV.sm","feed":"SD","site":"superguidatv.it","site_id":"smtv-san-marino/sky-news/116","site_name":"SMtv San Marino","lang":"it","sources":[]}
 {"channel":"Sportitalia.it","feed":"SD","site":"superguidatv.it","site_id":"sportitalia/54","site_name":"Sportitalia","lang":"it","sources":[]}
 {"channel":"Super.it","feed":"SD","site":"superguidatv.it","site_id":"super/247","site_name":"Super!","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"super/sky-bambini/247","site_name":"Super!","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"superguidatv.it","site_id":"supertennis-hd/sky-sport/53","site_name":"SuperTennis HD","lang":"it","sources":[]}
 {"channel":"SuperTennis.it","feed":"SD","site":"superguidatv.it","site_id":"supertennis/250","site_name":"SuperTennis","lang":"it","sources":[]}
 {"channel":"TGNorba24.it","feed":"SD","site":"superguidatv.it","site_id":"tg-norba24/sky-news/114","site_name":"TG Norba24","lang":"it","sources":[]}
 {"channel":"TGCom24.it","feed":"SD","site":"superguidatv.it","site_id":"tgcom24/197","site_name":"Tgcom24","lang":"it","sources":[]}
 {"channel":"TopCalcio24.it","feed":"SD","site":"superguidatv.it","site_id":"top-calcio-24/304","site_name":"Top Calcio 24","lang":"it","sources":[]}
 {"channel":"TopCrime.it","feed":"SD","site":"superguidatv.it","site_id":"top-crime/193","site_name":"Top Crime","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"top-crime/sky-intrattenimento/193","site_name":"Top Crime","lang":"it","sources":[]}
 {"channel":"TRMh24.it","feed":"SD","site":"superguidatv.it","site_id":"trm-h24/sky-news/296","site_name":"TRM h24","lang":"it","sources":[]}
 {"channel":"TV8.it","feed":"SD","site":"superguidatv.it","site_id":"tv8/237","site_name":"TV8","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"tv8/sky-intrattenimento/237","site_name":"TV8","lang":"it","sources":[]}
 {"channel":"TV2000.it","feed":"SD","site":"superguidatv.it","site_id":"tv2000/241","site_name":"TV2000","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"superguidatv.it","site_id":"tv2000/sky-intrattenimento/241","site_name":"TV2000","lang":"it","sources":[]}
 {"channel":"Twentyseven.it","feed":"SD","site":"superguidatv.it","site_id":"twenty-seven/601","site_name":"Twenty Seven","lang":"it","sources":[]}
-{"channel":"VH1.it","feed":"SD","site":"superguidatv.it","site_id":"vh1/317","site_name":"VH1","lang":"it","sources":[]}
 {"channel":"VirginRadioTV.it","feed":"SD","site":"superguidatv.it","site_id":"virgin-radio/461","site_name":"Virgin Radio","lang":"it","sources":[]}
-{"channel":"WarnerTV.it","feed":"SD","site":"superguidatv.it","site_id":"warner-tv/1344181813","site_name":"Warner TV","lang":"it","sources":[]}
+{"channel":"WarnerTV.it","feed":"SD","site":"superguidatv.it","site_id":"discovery/1344181813","site_name":"Warner TV","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"syn.is","site_id":"syn","site_name":"Sýn","lang":"is","sources":[]}
 {"channel":null,"feed":null,"site":"syn.is","site_id":"synsport","site_name":"Sýn Sport","lang":"is","sources":[]}
 {"channel":null,"feed":null,"site":"syn.is","site_id":"synsport2","site_name":"Sýn Sport2","lang":"is","sources":[]}
