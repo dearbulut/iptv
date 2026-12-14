@@ -12856,6 +12856,7 @@
 {"channel":"ErdelyTV.ro","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["hun","ron"],"format":"576i"}
 {"channel":"eReality.za","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ZA"],"timezones":["Africa/Johannesburg"],"languages":["eng"],"format":"576i"}
 {"channel":"EreTV.fr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/FR"],"timezones":["Europe/Paris"],"languages":["fra","ara"],"format":"576i"}
+{"channel":"EretzNehederet.il","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IL"],"timezones":["Asia/Jerusalem"],"languages":["heb"],"format":"576i"}
 {"channel":"eRewind.za","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ZA"],"timezones":["Africa/Johannesburg"],"languages":["afr"],"format":"576i"}
 {"channel":"ERF1.de","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/DE"],"timezones":["Europe/Berlin"],"languages":["deu"],"format":"576i"}
 {"channel":"ErfanHalghehTV.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA","c/IR"],"timezones":["America/Toronto"],"languages":["fas"],"format":"480i"}
@@ -14822,6 +14823,7 @@
 {"channel":"FreeTV.mg","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MG"],"timezones":["Indian/Antananarivo"],"languages":["mlg"],"format":"576i"}
 {"channel":"FreeTV.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
 {"channel":"FreeTV82.mx","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MX"],"timezones":["America/Mexico_City"],"languages":["spa"],"format":"576i"}
+{"channel":"FreeTVMovies10Stars.il","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IL"],"timezones":["Asia/Jerusalem"],"languages":["eng","heb"],"format":"576i"}
 {"channel":"FreeTVMoviesFeelGood.il","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IL"],"timezones":["Asia/Jerusalem"],"languages":["eng","fra","heb"],"format":"1080p"}
 {"channel":"FrenchLover.ru","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["eng","fra"],"format":"576i"}
 {"channel":"FrenchLoverTV.fr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/EUR"],"timezones":["Europe/Paris"],"languages":["eng"],"format":"576i"}
@@ -31325,6 +31327,7 @@
 {"channel":"RadioRAM.pl","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/PL"],"timezones":["Europe/Warsaw"],"languages":["pol"],"format":"1080p"}
 {"channel":"RadioRancaguaFM.cl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CL"],"timezones":["America/Santiago"],"languages":["spa"],"format":"480i"}
 {"channel":"RadioRealpolitik.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["ct/ARLPG"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"576i"}
+{"channel":"RADIOREBUENA.cl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CL"],"timezones":["America/Santiago"],"languages":["spa"],"format":"1080p"}
 {"channel":"RadioReformaSeOye.pa","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PA"],"timezones":["America/Panama"],"languages":["spa"],"format":"480i"}
 {"channel":"RadioRitmoFM.cl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CL"],"timezones":["America/El_Salvador"],"languages":["spa"],"format":"480i"}
 {"channel":"RadioRivadaviaAM630.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AR"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"576i"}
@@ -33640,6 +33643,7 @@
 {"channel":"SavinjskaTV.si","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SI"],"timezones":["Europe/Ljubljana"],"languages":["slv"],"format":"576i"}
 {"channel":"Savoirmedia.ca","id":"CFTUDT","name":"CFTU-DT","alt_names":[],"is_main":false,"broadcast_area":["ct/CAMTR"],"timezones":["America/Toronto"],"languages":["fra"],"format":"480i"}
 {"channel":"Savoirmedia.ca","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CA"],"timezones":["America/Toronto"],"languages":["fra"],"format":"720p"}
+{"channel":"SavriMaranan.il","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IL"],"timezones":["Asia/Jerusalem"],"languages":["heb"],"format":"576i"}
 {"channel":"SawtAlitraTV.uk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UK"],"timezones":["Europe/London"],"languages":["ara"],"format":"576i"}
 {"channel":"SawtElMada.lb","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/LB"],"timezones":["Asia/Beirut"],"languages":["ara"],"format":"576i"}
 {"channel":"SayareTV.ke","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/KE"],"timezones":["Africa/Nairobi"],"languages":["eng"],"format":"576i"}
@@ -43047,6 +43051,7 @@
 {"channel":"ValTV.ch","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CH"],"timezones":["Europe/Zurich"],"languages":["fra"],"format":"576i"}
 {"channel":"Value24TV.it","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IT"],"timezones":["Europe/Rome"],"languages":["ita"],"format":"576i"}
 {"channel":"VamisaTV.pe","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PE"],"timezones":["America/Lima"],"languages":["spa"],"format":"480i"}
+{"channel":"Vamos.il","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IL"],"timezones":["Asia/Jerusalem"],"languages":["heb"],"format":"576i"}
 {"channel":"VamosBarporMovistarPlusPlus.es","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ES"],"timezones":["Europe/Madrid"],"languages":["spa"],"format":"576i"}
 {"channel":"VamosporMovistarPlusPlus.es","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ES"],"timezones":["Europe/Madrid"],"languages":["spa"],"format":"576i"}
 {"channel":"VAMTV.cw","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CW"],"timezones":["America/Curacao"],"languages":["nld","pap","eng"],"format":"480i"}
