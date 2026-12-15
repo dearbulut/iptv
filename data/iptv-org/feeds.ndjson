@@ -3834,6 +3834,7 @@
 {"channel":"BabyTV.uk","id":"Israel","name":"Israel","alt_names":[],"is_main":false,"broadcast_area":["c/IL"],"timezones":["America/Toronto"],"languages":["heb"],"format":"576i"}
 {"channel":"BabyTV.uk","id":"Italy","name":"Italy","alt_names":[],"is_main":false,"broadcast_area":["c/IT"],"timezones":["America/Toronto"],"languages":["ita"],"format":"576i"}
 {"channel":"BabyTV.uk","id":"LatinAmerica","name":"Latin America","alt_names":[],"is_main":false,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["spa"],"format":"576i"}
+{"channel":"BabyTV.uk","id":"MENA","name":"MENA","alt_names":[],"is_main":false,"broadcast_area":["r/MENA"],"timezones":["Europe/London"],"languages":["eng","ara"],"format":"576i"}
 {"channel":"BabyTV.uk","id":"Netherlands","name":"Netherlands","alt_names":[],"is_main":false,"broadcast_area":["c/NL"],"timezones":["Europe/Amsterdam"],"languages":["eng"],"format":"576i"}
 {"channel":"BabyTV.uk","id":"NetherlandsHD","name":"Netherlands HD","alt_names":[],"is_main":false,"broadcast_area":["c/NL"],"timezones":["Europe/Amsterdam"],"languages":["eng"],"format":"1080i"}
 {"channel":"BabyTV.uk","id":"Poland","name":"Poland","alt_names":[],"is_main":false,"broadcast_area":["c/PL"],"timezones":["Europe/Warsaw"],"languages":["pol"],"format":"576i"}
@@ -37667,10 +37668,12 @@
 {"channel":"TCM10HD.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["s/BR-RN"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
 {"channel":"TCMCinema.fr","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/FR"],"timezones":["Europe/Paris"],"languages":["fra","eng"],"format":"1080i"}
 {"channel":"TCMCinema.fr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/FR"],"timezones":["Europe/Paris"],"languages":["fra","eng"],"format":"576i"}
+{"channel":"TCMEllada.gr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/GR"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
 {"channel":"TCMLatinAmerica.us","id":"Brazil","name":"Brazil","alt_names":[],"is_main":false,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
 {"channel":"TCMLatinAmerica.us","id":"Chile","name":"Chile","alt_names":[],"is_main":false,"broadcast_area":["c/CL"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
 {"channel":"TCMLatinAmerica.us","id":"Panregional","name":"Panregional","alt_names":[],"is_main":true,"broadcast_area":["r/HISPAM","r/CARIB"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
 {"channel":"TCMLatinAmerica.us","id":"South","name":"South","alt_names":[],"is_main":false,"broadcast_area":["c/AR","c/PY","c/UY"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
+{"channel":"TCMMiddleEast.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/MENA"],"timezones":["America/Toronto"],"languages":["eng"],"format":"576i"}
 {"channel":"TCMMovies.uk","id":"Plus1","name":"+1","alt_names":[],"is_main":false,"broadcast_area":["c/UK"],"timezones":["Europe/London"],"languages":["eng"],"format":"576i"}
 {"channel":"TCMMovies.uk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UK"],"timezones":["Europe/London"],"languages":["eng"],"format":"576i"}
 {"channel":"TCNN47.th","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/TH"],"timezones":["Asia/Bangkok"],"languages":["tha"],"format":"576i"}

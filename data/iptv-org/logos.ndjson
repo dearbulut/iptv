@@ -11300,7 +11300,7 @@
 {"channel":"FreeTV82.mx","feed":null,"in_use":true,"tags":[],"width":512,"height":160,"format":"PNG","url":"https://i.imgur.com/nX3L4TC.png"}
 {"channel":"FreeTVMovies10Stars.il","feed":null,"in_use":true,"tags":[],"width":220,"height":132,"format":"PNG","url":"https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png"}
 {"channel":"FreeTVMoviesFeelGood.il","feed":null,"in_use":true,"tags":[],"width":220,"height":132,"format":"PNG","url":"https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png"}
-{"channel":"FreeTVMoviesFeelGood.il","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png"}
+{"channel":"FreeTVMoviesFeelGood.il","feed":null,"in_use":false,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png"}
 {"channel":"FrenchLover.ru","feed":null,"in_use":true,"tags":[],"width":352,"height":198,"format":"PNG","url":"https://i.imgur.com/xQXpRtz.png"}
 {"channel":"FrenchLoverTV.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":45,"format":"PNG","url":"https://i.imgur.com/wagJGYd.png"}
 {"channel":"FrequenceNovelas.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":210,"format":"PNG","url":"https://i.imgur.com/fEjNAps.png"}
@@ -29245,7 +29245,9 @@
 {"channel":"TCM.us","feed":null,"in_use":true,"tags":[],"width":960,"height":467,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png"}
 {"channel":"TCM10HD.br","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/aMuMVvB.png"}
 {"channel":"TCMCinema.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":147,"format":"PNG","url":"https://i.imgur.com/fT4XxM6.png"}
+{"channel":"TCMEllada.gr","feed":null,"in_use":true,"tags":[],"width":1000,"height":177,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600"}
 {"channel":"TCMLatinAmerica.us","feed":null,"in_use":true,"tags":[],"width":508,"height":507,"format":"PNG","url":"https://i.imgur.com/QpDkrmT.png"}
+{"channel":"TCMMiddleEast.us","feed":null,"in_use":true,"tags":[],"width":1000,"height":177,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600"}
 {"channel":"TCMMovies.uk","feed":null,"in_use":true,"tags":[],"width":512,"height":145,"format":"PNG","url":"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb5605.png"}
 {"channel":"TCNN47.th","feed":null,"in_use":true,"tags":[],"width":98,"height":97,"format":"PNG","url":"https://i.imgur.com/bWb0KcZ.png"}
 {"channel":"TcoTv.ni","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/0k9MmQK.jpeg"}
