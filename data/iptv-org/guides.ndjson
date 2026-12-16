@@ -96754,7 +96754,7 @@
 {"channel":"Antena1.ro","feed":"SD","site":"programetv.ro","site_id":"antena-1","site_name":"Antena 1","lang":"ro","sources":[]}
 {"channel":null,"feed":null,"site":"programetv.ro","site_id":"antena-1-hd","site_name":"Antena 1 HD","lang":"ro","sources":[]}
 {"channel":null,"feed":null,"site":"programetv.ro","site_id":"antena-3-cnn","site_name":"Antena 3 CNN","lang":"ro","sources":[]}
-{"channel":null,"feed":null,"site":"programetv.ro","site_id":"antena-3-cnn-hd","site_name":"Antena 3 CNN HD","lang":"ro","sources":[]}
+{"channel":"Antena3CNN.ro","feed":"HD","site":"programetv.ro","site_id":"antena-3-cnn-hd","site_name":"Antena 3 CNN HD","lang":"ro","sources":[]}
 {"channel":"AntenaInternational.ro","feed":"SD","site":"programetv.ro","site_id":"antena-international","site_name":"Antena International","lang":"ro","sources":[]}
 {"channel":null,"feed":null,"site":"programetv.ro","site_id":"antena-international-hd","site_name":"Antena International HD","lang":"ro","sources":[]}
 {"channel":"AntenaStars.ro","feed":"SD","site":"programetv.ro","site_id":"antena-stars","site_name":"Antena Stars","lang":"ro","sources":[]}
@@ -96788,7 +96788,7 @@
 {"channel":"CartoonNetworkCEE.uk","feed":"Romania","site":"programetv.ro","site_id":"cartoon-network","site_name":"Cartoon Network","lang":"ro","sources":[]}
 {"channel":"CBSRealityEMEA.uk","feed":"SD","site":"programetv.ro","site_id":"cbs-reality","site_name":"CBS Reality","lang":"ro","sources":[]}
 {"channel":"CGTN.cn","feed":"SD","site":"programetv.ro","site_id":"cgtn","site_name":"CGTN","lang":"ro","sources":[]}
-{"channel":null,"feed":null,"site":"programetv.ro","site_id":"cinemaraton","site_name":"Cinemaraton","lang":"ro","sources":[]}
+{"channel":"CineMaraton.ro","feed":"SD","site":"programetv.ro","site_id":"cinemaraton","site_name":"Cinemaraton","lang":"ro","sources":[]}
 {"channel":"CinemaxCentralEurope.hu","feed":"HD","site":"programetv.ro","site_id":"cinemax","site_name":"CineMAX","lang":"ro","sources":[]}
 {"channel":"Cinemax2CentralEurope.hu","feed":"HD","site":"programetv.ro","site_id":"cinemax-2","site_name":"Cinemax 2","lang":"ro","sources":[]}
 {"channel":null,"feed":null,"site":"programetv.ro","site_id":"cinemax-2-hd","site_name":"Cinemax 2 HD","lang":"ro","sources":[]}
@@ -96803,7 +96803,7 @@
 {"channel":"CrimePlusInvestigation.uk","feed":"SD","site":"programetv.ro","site_id":"crime-investigation","site_name":"Crime + Investigation","lang":"ro","sources":[]}
 {"channel":"DaVinci.de","feed":"SD","site":"programetv.ro","site_id":"davinci-learning","site_name":"DaVinci Learning","lang":"ro","sources":[]}
 {"channel":"DW.de","feed":"English","site":"programetv.ro","site_id":"deutsche-welle","site_name":"Deutsche Welle","lang":"ro","sources":[]}
-{"channel":null,"feed":null,"site":"programetv.ro","site_id":"digi-4k","site_name":"Digi 4K","lang":"ro","sources":[]}
+{"channel":"Digi4K.ro","feed":"UHD","site":"programetv.ro","site_id":"digi-4k","site_name":"Digi 4K","lang":"ro","sources":[]}
 {"channel":"Digi24.ro","feed":"SD","site":"programetv.ro","site_id":"digi-24","site_name":"Digi 24","lang":"ro","sources":[]}
 {"channel":null,"feed":null,"site":"programetv.ro","site_id":"digi-24-hd","site_name":"Digi 24 HD","lang":"ro","sources":[]}
 {"channel":"DigiAnimalWorld.ro","feed":"SD","site":"programetv.ro","site_id":"digi-animal-world","site_name":"Digi Animal World","lang":"ro","sources":[]}
@@ -96829,7 +96829,7 @@
 {"channel":"Diva.ro","feed":"SD","site":"programetv.ro","site_id":"diva","site_name":"Diva","lang":"ro","sources":[]}
 {"channel":"DocuBox.nl","feed":"SD","site":"programetv.ro","site_id":"docu-box-hd","site_name":"DocuBox HD","lang":"ro","sources":[]}
 {"channel":"DorcelTV.nl","feed":"SD","site":"programetv.ro","site_id":"dorcel-tv","site_name":"Dorcel TV","lang":"en","sources":[]}
-{"channel":"ducktv.sk","feed":"SD","site":"programetv.ro","site_id":"duck-tv","site_name":"Duck TV","lang":"ro","sources":[]}
+{"channel":"DuckTV.ro","feed":"SD","site":"programetv.ro","site_id":"duck-tv","site_name":"Duck TV","lang":"ro","sources":[]}
 {"channel":null,"feed":null,"site":"programetv.ro","site_id":"duck-tv-hd","site_name":"Duck TV HD","lang":"ro","sources":[]}
 {"channel":"Duna.hu","feed":"SD","site":"programetv.ro","site_id":"duna","site_name":"Duna","lang":"ro","sources":[]}
 {"channel":"DunaWorld.hu","feed":"SD","site":"programetv.ro","site_id":"duna-world-hd","site_name":"Duna World HD","lang":"ro","sources":[]}
@@ -96843,6 +96843,7 @@
 {"channel":"EroXXX.nl","feed":"HD","site":"programetv.ro","site_id":"eroxxx-hd","site_name":"Eroxxx HD","lang":"en","sources":[]}
 {"channel":"EtnoTV.ro","feed":"SD","site":"programetv.ro","site_id":"etno-tv","site_name":"Etno TV","lang":"ro","sources":[]}
 {"channel":"EuronewsEnglish.fr","feed":"SD","site":"programetv.ro","site_id":"euronews","site_name":"Euronews","lang":"en","sources":[]}
+{"channel":"EuronewsRomania.ro","feed":"SD","site":"programetv.ro","site_id":"euronews-romania","site_name":"Euronews Romania","lang":"ro","sources":[]}
 {"channel":"Eurosport1.fr","feed":"Romania","site":"programetv.ro","site_id":"eurosport-1","site_name":"Eurosport 1","lang":"ro","sources":[]}
 {"channel":null,"feed":null,"site":"programetv.ro","site_id":"eurosport-1-hd","site_name":"Eurosport 1 HD","lang":"ro","sources":[]}
 {"channel":"Eurosport2.fr","feed":"Romania","site":"programetv.ro","site_id":"eurosport-2","site_name":"Eurosport 2","lang":"ro","sources":[]}
@@ -143859,7 +143860,7 @@
 {"channel":"AMC.us","feed":"East","site":"tvguide.com","site_id":"9233011832","site_name":"AMC","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"ABC.us","feed":"East","site":"tvguide.com","site_id":"9233011874","site_name":"ABC Network Feed","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"IONTV.us","feed":"East","site":"tvguide.com","site_id":"9233011910","site_name":"ION","lang":"en","sources":[]}
-{"channel":"5StarMax.us","feed":"East","site":"tvguide.com","site_id":"9233011931","site_name":"5StarMax","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
+{"channel":"CinemaxClassics.us","feed":"East","site":"tvguide.com","site_id":"9233011931","site_name":"Cinemax Classics","lang":"en","sources":[]}
 {"channel":"CBSSportsNetworkUSA.us","feed":"SD","site":"tvguide.com","site_id":"9233013235","site_name":"CBS Sports Network","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"NewsNation.us","feed":"SD","site":"tvguide.com","site_id":"9233013251","site_name":"NewsNation","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"HallmarkMoviesMysteries.us","feed":"East","site":"tvguide.com","site_id":"9233013351","site_name":"Hallmark Mystery","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
@@ -143872,7 +143873,7 @@
 {"channel":"DiscoveryLife.us","feed":"SD","site":"tvguide.com","site_id":"9233013857","site_name":"Discovery Life","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"FXMovieChannel.us","feed":"SD","site":"tvguide.com","site_id":"9233013967","site_name":"FX Movie","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"TheMovieChannel.us","feed":"East","site":"tvguide.com","site_id":"9233015305","site_name":"The Movie","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
-{"channel":"MoreMax.us","feed":"East","site":"tvguide.com","site_id":"9233015766","site_name":"MoreMax","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
+{"channel":"CinemaxHits.us","feed":"East","site":"tvguide.com","site_id":"9233015766","site_name":"Cinemax Hits","lang":"en","sources":[]}
 {"channel":"AmericanHeroesChannel.us","feed":"SD","site":"tvguide.com","site_id":"9233015768","site_name":"American Heroes","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"BloombergTV.us","feed":"US","site":"tvguide.com","site_id":"9233015798","site_name":"Bloomberg Television","lang":"en","sources":[]}
 {"channel":"Boomerang.us","feed":"SD","site":"tvguide.com","site_id":"9233015844","site_name":"Boomerang","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
@@ -162302,10 +162303,10 @@
 {"channel":"ACCNetwork.us","feed":"SD","site":"tvpassport.com","site_id":"acc-network/33964","site_name":"ACC Network","lang":"en","sources":[]}
 {"channel":"AccuWeatherNOW.us","feed":"SD","site":"tvpassport.com","site_id":"accuweather-hd/7335","site_name":"AccuWeather HD","lang":"en","sources":[]}
 {"channel":"AccuWeatherNOW.us","feed":"SD","site":"tvpassport.com","site_id":"accuweather/6140","site_name":"AccuWeather","lang":"en","sources":[]}
-{"channel":"ActionMax.us","feed":"East","site":"tvpassport.com","site_id":"actionmax--eastern-hd/7094","site_name":"Cinemax Action - Eastern HD","lang":"en","sources":[]}
-{"channel":"ActionMax.us","feed":"East","site":"tvpassport.com","site_id":"actionmax--eastern/1377","site_name":"Cinemax Action - Eastern","lang":"en","sources":[]}
-{"channel":"ActionMax.us","feed":"West","site":"tvpassport.com","site_id":"actionmax--pacific-hd/8473","site_name":"Cinemax Action - Pacific HD","lang":"en","sources":[]}
-{"channel":"ActionMax.us","feed":"West","site":"tvpassport.com","site_id":"actionmax--pacific/2582","site_name":"Cinemax Action - Pacific","lang":"en","sources":[]}
+{"channel":"CinemaxAction.us","feed":"EastHD","site":"tvpassport.com","site_id":"actionmax--eastern-hd/7094","site_name":"Cinemax Action - Eastern HD","lang":"en","sources":[]}
+{"channel":"CinemaxAction.us","feed":"East","site":"tvpassport.com","site_id":"actionmax--eastern/1377","site_name":"Cinemax Action - Eastern","lang":"en","sources":[]}
+{"channel":"CinemaxAction.us","feed":"WestHD","site":"tvpassport.com","site_id":"actionmax--pacific-hd/8473","site_name":"Cinemax Action - Pacific HD","lang":"en","sources":[]}
+{"channel":"CinemaxAction.us","feed":"West","site":"tvpassport.com","site_id":"actionmax--pacific/2582","site_name":"Cinemax Action - Pacific","lang":"en","sources":[]}
 {"channel":"addikTV.ca","feed":"SD","site":"tvpassport.com","site_id":"addik-tv/2033","site_name":"Addik TV","lang":"en","sources":[]}
 {"channel":"AMC.us","feed":"East","site":"tvpassport.com","site_id":"amc--eastern-feed-hd/6219","site_name":"AMC - Eastern Feed HD","lang":"en","sources":[]}
 {"channel":"AMC.us","feed":"East","site":"tvpassport.com","site_id":"amc--eastern-feed/177","site_name":"AMC - Eastern Feed","lang":"en","sources":[]}
