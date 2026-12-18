@@ -20045,6 +20045,7 @@
 {"channel":"NickJrClub.us","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"PNG","url":"https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png"}
 {"channel":"NickJrClub.us","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"SVG","url":"https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoSVG_1748351854967.svg"}
 {"channel":"NickJrenEspanol.us","feed":null,"in_use":true,"tags":[],"width":392,"height":170,"format":"PNG","url":"https://i.imgur.com/OmmWgcr.png"}
+{"channel":"NickJrGlobal.uk","feed":null,"in_use":true,"tags":[],"width":1461,"height":1375,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e0/Nick_Jr._logo_2023.svg"}
 {"channel":"NickJrIndonesia.id","feed":null,"in_use":true,"tags":[],"width":960,"height":913,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_%28outline%29.svg/960px-Nick_Jr._logo_2023_%28outline%29.svg.png"}
 {"channel":"NickJrLatinAmerica.us","feed":null,"in_use":true,"tags":[],"width":512,"height":487,"format":"PNG","url":"https://i.imgur.com/KT4tdQs.png"}
 {"channel":"NickJrPlutoTV.us","feed":null,"in_use":true,"tags":[],"width":420,"height":68,"format":"PNG","url":"https://i.imgur.com/8DAe8wr.png"}
@@ -23949,6 +23950,7 @@
 {"channel":"RadioElPueblo.pe","feed":null,"in_use":true,"tags":[],"width":264,"height":263,"format":"PNG","url":"https://i.imgur.com/Up1u4TH.png"}
 {"channel":"RadioElSembrador.cl","feed":null,"in_use":true,"tags":[],"width":124,"height":135,"format":"PNG","url":"https://i.imgur.com/gBpMAc3.png"}
 {"channel":"RadioEpistrofi.gr","feed":null,"in_use":true,"tags":[],"width":307,"height":126,"format":"JPEG","url":"https://i.imgur.com/T0zL9ov.jpg"}
+{"channel":"RadioEuropeNetwork.ee","feed":null,"in_use":true,"tags":["square"],"width":512,"height":512,"format":"PNG","url":"https://radioeurope.net/wp-content/uploads/favicon-512.png"}
 {"channel":"RadioEXA925FMQuito.ec","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://exafm.net/video/wp-content/uploads/2024/07/exa_fm_logo.png"}
 {"channel":"RadioExtremixTV.be","feed":null,"in_use":true,"tags":[],"width":512,"height":303,"format":"PNG","url":"https://i.imgur.com/zrcsCho.png"}
 {"channel":"RadioFannJordanCityView.jo","feed":null,"in_use":true,"tags":[],"width":300,"height":252,"format":"PNG","url":"https://i.imgur.com/kyUtYM4.png"}
@@ -30942,6 +30944,7 @@
 {"channel":"TravelChannel.ru","feed":null,"in_use":true,"tags":[],"width":1000,"height":392,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/8/82/Travel_Channel_International.svg/revision/latest?cb=20191226223708"}
 {"channel":"TravelChannel.us","feed":null,"in_use":true,"tags":[],"width":100,"height":49,"format":"PNG","url":"https://i.imgur.com/RmHGeP1.png"}
 {"channel":"TravelChannelAsia.sg","feed":null,"in_use":true,"tags":[],"width":503,"height":246,"format":"PNG","url":"https://i.imgur.com/rNfzYP5.png"}
+{"channel":"TravelChannelEMEA.uk","feed":"SD","in_use":true,"tags":[],"width":3840,"height":1506,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail"}
 {"channel":"TravelGuideTV.ua","feed":null,"in_use":true,"tags":[],"width":289,"height":156,"format":"PNG","url":"https://i.imgur.com/Yp49CNc.png"}
 {"channel":"TravelingoTV.xk","feed":null,"in_use":true,"tags":[],"width":200,"height":46,"format":"PNG","url":"https://i.imgur.com/PS0j4ic.png"}
 {"channel":"TravelMix.ro","feed":null,"in_use":true,"tags":[],"width":491,"height":479,"format":"PNG","url":"https://i.imgur.com/4dMeEQO.png"}

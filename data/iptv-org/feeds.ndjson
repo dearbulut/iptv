@@ -26334,6 +26334,7 @@
 {"channel":"NickJrClub.us","id":"Brazil","name":"Brazil","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
 {"channel":"NickJrClub.us","id":"LatAm","name":"LatAm","alt_names":[],"is_main":false,"broadcast_area":["r/LATAM"],"timezones":["America/Los_Angeles"],"languages":["spa"],"format":"720p"}
 {"channel":"NickJrenEspanol.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
+{"channel":"NickJrGlobal.uk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/EUR"],"timezones":["Europe/London"],"languages":["eng"],"format":"576i"}
 {"channel":"NickJrIndonesia.id","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/ID"],"timezones":["Asia/Jakarta"],"languages":["ind","eng"],"format":"576i"}
 {"channel":"NickJrLatinAmerica.us","id":"Panregional","name":"Panregional","alt_names":[],"is_main":true,"broadcast_area":["c/MX","c/CO","c/PE","c/EC","c/BO","c/CL","r/CENAMER","r/CARIB"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
 {"channel":"NickJrLatinAmerica.us","id":"South","name":"South","alt_names":[],"is_main":false,"broadcast_area":["c/AR","c/PY","c/UY"],"timezones":["America/New_York"],"languages":["spa","por","eng"],"format":"480i"}
@@ -31281,6 +31282,7 @@
 {"channel":"RadioElPueblo.pe","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["s/PE-AYA"],"timezones":["America/Lima"],"languages":["spa"],"format":"480i"}
 {"channel":"RadioElSembrador.cl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CL"],"timezones":["America/Santiago"],"languages":["spa"],"format":"480i"}
 {"channel":"RadioEpistrofi.gr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/GR"],"timezones":["Europe/Athens"],"languages":["ell"],"format":"576i"}
+{"channel":"RadioEuropeNetwork.ee","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["r/EUR"],"timezones":["Europe/Tallinn"],"languages":["eng"],"format":"720p"}
 {"channel":"RadioEXA925FMQuito.ec","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["ct/ECUIO"],"timezones":["America/Guayaquil"],"languages":["spa"],"format":"720p"}
 {"channel":"RadioExtremixTV.be","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BE"],"timezones":["Europe/Brussels"],"languages":["fra"],"format":"576i"}
 {"channel":"RadioFannJordanCityView.jo","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/JO"],"timezones":["Asia/Amman"],"languages":["ara"],"format":"576i"}
