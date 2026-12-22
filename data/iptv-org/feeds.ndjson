@@ -2438,6 +2438,7 @@
 {"channel":"AniKristyTV.mg","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MG"],"timezones":["Indian/Antananarivo"],"languages":["mlg"],"format":"576i"}
 {"channel":"ANIM45.sr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SR"],"timezones":["America/Paramaribo"],"languages":["nld"],"format":"576i"}
 {"channel":"ANIMALKINGDOM.de","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/DE"],"timezones":["Europe/Berlin"],"languages":["deu","eng"],"format":"576i"}
+{"channel":"AnimalPlanet.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AR"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"480i"}
 {"channel":"AnimalPlanet.au","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AU","c/NZ"],"timezones":["Australia/Sydney"],"languages":["eng"],"format":"576i"}
 {"channel":"AnimalPlanet.bg","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BG"],"timezones":["Europe/Sofia"],"languages":["bul"],"format":"576i"}
 {"channel":"AnimalPlanet.br","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/BR"],"timezones":["America/New_York"],"languages":["por"],"format":"1080i"}
@@ -2453,6 +2454,7 @@
 {"channel":"AnimalPlanet.in","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/IN"],"timezones":["Asia/Kolkata"],"languages":["eng","hin","tam"],"format":"576i"}
 {"channel":"AnimalPlanet.jp","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/JP"],"timezones":["Asia/Tokyo"],"languages":["jpn"],"format":"1080i"}
 {"channel":"AnimalPlanet.jp","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/JP"],"timezones":["Asia/Tokyo"],"languages":["jpn"],"format":"480i"}
+{"channel":"AnimalPlanet.mx","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MX","r/CENAMER"],"timezones":["America/Mexico_City"],"languages":["spa"],"format":"480i"}
 {"channel":"AnimalPlanet.nl","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/NL","c/BE"],"timezones":["Europe/Amsterdam"],"languages":["nld","eng"],"format":"1080i"}
 {"channel":"AnimalPlanet.nl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NL","c/BE"],"timezones":["Europe/Amsterdam"],"languages":["nld","eng"],"format":"576i"}
 {"channel":"AnimalPlanet.pl","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/PL"],"timezones":["Europe/Warsaw"],"languages":["eng","pol"],"format":"1080i"}
@@ -2472,8 +2474,8 @@
 {"channel":"AnimalPlanetEurope.uk","id":"Romania","name":"Romania","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Bucharest"],"languages":["ron"],"format":"576i"}
 {"channel":"AnimalPlanetEurope.uk","id":"RomaniaHD","name":"Romania HD","alt_names":[],"is_main":false,"broadcast_area":["c/RO"],"timezones":["Europe/Amsterdam"],"languages":["ron"],"format":"1080i"}
 {"channel":"AnimalPlanetEurope.uk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/MENA"],"timezones":["Europe/Amsterdam"],"languages":["eng"],"format":"576i"}
-{"channel":"AnimalPlanetLatinAmerica.us","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["r/LATAM"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
-{"channel":"AnimalPlanetLatinAmerica.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/LATAM"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
+{"channel":"AnimalPlanetLatinAmerica.us","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["c/PE","c/EC","c/VE","c/BO","c/CL","c/PY","c/UY"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
+{"channel":"AnimalPlanetLatinAmerica.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PE","c/EC","c/VE","c/BO","c/CL","c/PY","c/UY"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
 {"channel":"AnimalPlanetNordic.uk","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["r/NORD"],"timezones":["Europe/London"],"languages":["eng"],"format":"1080i"}
 {"channel":"AnimalPlanetNordic.uk","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/NORD"],"timezones":["Europe/London"],"languages":["eng"],"format":"576i"}
 {"channel":"AnimalPlanetSoutheastAsia.sg","id":"HD","name":"HD","alt_names":[],"is_main":false,"broadcast_area":["r/SEA"],"timezones":["Asia/Singapore"],"languages":["eng"],"format":"1080i"}
@@ -22182,6 +22184,7 @@
 {"channel":"Magic1TV.ug","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/UG"],"timezones":["Africa/Kampala"],"languages":["eng"],"format":"576i"}
 {"channel":"Magic899.ph","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/PH"],"timezones":["Asia/Manila"],"languages":["tgl","eng"],"format":"576i"}
 {"channel":"MagicaTv.ec","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/EC"],"timezones":["America/Guayaquil"],"languages":["spa"],"format":"480i"}
+{"channel":"MagicaTV.ve","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/VE"],"timezones":["America/Caracas"],"languages":["spa"],"format":"1080p"}
 {"channel":"MagicKids.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["ct/ARBUE"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"576i"}
 {"channel":"MagicoTV.sv","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/SV"],"timezones":["America/El_Salvador"],"languages":["spa"],"format":"576i"}
 {"channel":"MagicPowerRadio.nl","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/NL"],"timezones":["Europe/Amsterdam"],"languages":["nld"],"format":"576i"}
@@ -22640,7 +22643,7 @@
 {"channel":"MBCOn.kr","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/KR"],"timezones":["Asia/Seoul"],"languages":["kor"],"format":"480i"}
 {"channel":"MBCPersia.ae","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AE"],"timezones":["Asia/Dubai"],"languages":["fas"],"format":"576i"}
 {"channel":"MBCPlusDrama.sa","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/ARAB","r/MAGHREB"],"timezones":["Asia/Riyadh"],"languages":["ara"],"format":"576i"}
-{"channel":"MBCPluse.ae","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AE"],"timezones":["Asia/Dubai"],"languages":["ara"],"format":"576i"}
+{"channel":"MBCPlusEtisalat.ae","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AE"],"timezones":["Asia/Dubai"],"languages":["ara"],"format":"576i"}
 {"channel":"MBCPlusPower.ae","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AE"],"timezones":["Asia/Dubai"],"languages":["eng"],"format":"576i"}
 {"channel":"MBCPlusVariety.ae","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["r/ARAB","r/MAGHREB"],"timezones":["Asia/Dubai"],"languages":["eng","ara"],"format":"576i"}
 {"channel":"MBCSat.mu","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MU"],"timezones":["Indian/Mauritius"],"languages":["fra","eng","hin"],"format":"576i"}
@@ -32080,6 +32083,7 @@
 {"channel":"RedePremiumTV.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["ct/BROSA"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
 {"channel":"RedeQDM.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["s/BR-SP"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
 {"channel":"RedeRC.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
+{"channel":"REDESBC.br","id":"HD","name":"HD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"1080p"}
 {"channel":"RedeSeculo21.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
 {"channel":"RedeSeculo21Educa.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
 {"channel":"RedeSPTV.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["s/BR-SP"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
@@ -35636,6 +35640,7 @@
 {"channel":"SonyCanalNovelas.us","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/US"],"timezones":["America/New_York"],"languages":["spa"],"format":"480i"}
 {"channel":"SonyChannel.ar","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/AR"],"timezones":["America/Argentina/Buenos_Aires"],"languages":["spa"],"format":"576i"}
 {"channel":"SonyChannel.br","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/BR"],"timezones":["America/Sao_Paulo"],"languages":["por"],"format":"480i"}
+{"channel":"SonyChannel.co","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/CO"],"timezones":["America/Bogota"],"languages":["spa"],"format":"576i"}
 {"channel":"SonyChannel.de","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/DE"],"timezones":["Europe/Berlin"],"languages":["deu"],"format":"576i"}
 {"channel":"SonyChannel.mx","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/MX"],"timezones":["America/Mexico_City"],"languages":["spa"],"format":"480i"}
 {"channel":"SonyChannel.ru","id":"SD","name":"SD","alt_names":[],"is_main":true,"broadcast_area":["c/RU"],"timezones":["Europe/Moscow"],"languages":["rus"],"format":"576i"}
