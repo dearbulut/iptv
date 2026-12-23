@@ -2288,12 +2288,9 @@
 {"channel":"ArigUs.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":106,"format":"PNG","url":"https://i.imgur.com/Hb303ch.png"}
 {"channel":"ArihantTV.in","feed":null,"in_use":true,"tags":[],"width":326,"height":114,"format":"PNG","url":"https://i.imgur.com/7r566PQ.png"}
 {"channel":"ArirangRadio.kr","feed":null,"in_use":true,"tags":[],"width":496,"height":496,"format":"PNG","url":"https://i.imgur.com/dtfiG9k.png"}
-{"channel":"ArirangTV.kr","feed":"KBFDDT","in_use":true,"tags":[],"width":482,"height":80,"format":"PNG","url":"https://i.imgur.com/kk2MdNC.png"}
 {"channel":"ArirangTV.kr","feed":null,"in_use":true,"tags":[],"width":499,"height":131,"format":"PNG","url":"https://i.imgur.com/Asu5pE9.png"}
-{"channel":"ArirangTV.kr","feed":"WMDE","in_use":true,"tags":[],"width":512,"height":423,"format":"PNG","url":"https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png"}
-{"channel":"ArirangTV.kr","feed":"WOCKCD","in_use":true,"tags":[],"width":488,"height":128,"format":"PNG","url":"https://i.imgur.com/QQlKoim.png"}
-{"channel":"ArirangUN.kr","feed":null,"in_use":true,"tags":[],"width":499,"height":131,"format":"PNG","url":"https://i.imgur.com/Jdy3WNm.png"}
-{"channel":"ArirangWorld.kr","feed":null,"in_use":true,"tags":[],"width":800,"height":800,"format":"PNG","url":"https://i.imgur.com/5Aoithj.png"}
+{"channel":"ArirangTV.kr","feed":"UN","in_use":true,"tags":[],"width":499,"height":131,"format":"PNG","url":"https://i.imgur.com/Jdy3WNm.png"}
+{"channel":"ArirangTV.kr","feed":"World","in_use":false,"tags":[],"width":800,"height":800,"format":"PNG","url":"https://i.imgur.com/5Aoithj.png"}
 {"channel":"Aris24.ru","feed":null,"in_use":true,"tags":[],"width":284,"height":96,"format":"PNG","url":"https://i.imgur.com/CTFVEAb.png"}
 {"channel":"AriseNews.uk","feed":null,"in_use":true,"tags":[],"width":452,"height":312,"format":"PNG","url":"https://i.imgur.com/B5IXKIb.png"}
 {"channel":"ARISEPlay.uk","feed":null,"in_use":true,"tags":[],"width":512,"height":154,"format":"PNG","url":"https://i.imgur.com/XMeCJwz.png"}
@@ -11928,9 +11925,6 @@
 {"channel":"GMALifeTV.ph","feed":null,"in_use":true,"tags":[],"width":420,"height":203,"format":"PNG","url":"https://i.imgur.com/SojROZW.png"}
 {"channel":"GMANewsTV.ph","feed":null,"in_use":true,"tags":[],"width":504,"height":212,"format":"PNG","url":"https://i.imgur.com/f1LyHro.png"}
 {"channel":"GMAPinoyTV.ph","feed":null,"in_use":true,"tags":[],"width":295,"height":188,"format":"PNG","url":"https://i.imgur.com/cWCVP3j.png"}
-{"channel":"GMAPinoyTVAsiaPacific.ph","feed":null,"in_use":true,"tags":[],"width":126,"height":85,"format":"PNG","url":"https://i.imgur.com/A6wa6vK.png"}
-{"channel":"GMAPinoyTVMiddleEast.ph","feed":null,"in_use":true,"tags":[],"width":126,"height":79,"format":"PNG","url":"https://i.imgur.com/UvWAqDM.png"}
-{"channel":"GMAPinoyTVUSACanada.ph","feed":null,"in_use":true,"tags":[],"width":236,"height":150,"format":"PNG","url":"https://i.imgur.com/nWbJCc0.png"}
 {"channel":"GMATV.ph","feed":null,"in_use":true,"tags":[],"width":500,"height":226,"format":"PNG","url":"https://i.imgur.com/cGvKkQy.png"}
 {"channel":"GMATV.ph","feed":null,"in_use":false,"tags":[],"width":128,"height":64,"format":"PNG","url":"https://i.imgur.com/uAqFMLy.png"}
 {"channel":"GMATWebTV.tg","feed":null,"in_use":true,"tags":[],"width":512,"height":188,"format":"PNG","url":"https://i.imgur.com/zUqGQef.png"}
@@ -11984,12 +11978,8 @@
 {"channel":"GodsLearningChannel.us","feed":null,"in_use":true,"tags":[],"width":643,"height":155,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/f/f3/God%27s_Learning_Channel_logo_2022.png"}
 {"channel":"GodStandsKidsClubTV.pk","feed":null,"in_use":true,"tags":[],"width":512,"height":341,"format":"JPEG","url":"https://i.imgur.com/FxDBbpz.jpeg"}
 {"channel":"GodStandsTV.pk","feed":null,"in_use":true,"tags":[],"width":192,"height":192,"format":"PNG","url":"https://i.imgur.com/EO6cYUI.png"}
-{"channel":"GODTV.au","feed":null,"in_use":true,"tags":[],"width":507,"height":367,"format":"PNG","url":"https://i.imgur.com/hW4g2oe.png"}
-{"channel":"GODTV.uk","feed":"K11VZD","in_use":true,"tags":[],"width":507,"height":367,"format":"PNG","url":"https://i.imgur.com/oxdM3gm.png"}
-{"channel":"GODTV.uk","feed":"KAIL","in_use":true,"tags":[],"width":512,"height":147,"format":"PNG","url":"https://i.imgur.com/T8iP6wV.png"}
+{"channel":"GODTV.uk","feed":"K11VZD","in_use":false,"tags":[],"width":507,"height":367,"format":"PNG","url":"https://i.imgur.com/oxdM3gm.png"}
 {"channel":"GODTV.uk","feed":null,"in_use":true,"tags":[],"width":507,"height":367,"format":"PNG","url":"https://i.imgur.com/hW4g2oe.png"}
-{"channel":"GODTVAfrica.za","feed":null,"in_use":true,"tags":[],"width":507,"height":367,"format":"PNG","url":"https://i.imgur.com/hW4g2oe.png"}
-{"channel":"GODTVAsia.uk","feed":null,"in_use":true,"tags":[],"width":507,"height":367,"format":"PNG","url":"https://i.imgur.com/hW4g2oe.png"}
 {"channel":"GoGoPlayTV.bo","feed":null,"in_use":true,"tags":[],"width":729,"height":729,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg"}
 {"channel":"GoheTV.et","feed":null,"in_use":true,"tags":[],"width":512,"height":410,"format":"PNG","url":"https://i.imgur.com/JIPQzcb.png"}
 {"channel":"GoienaEus.es","feed":null,"in_use":true,"tags":[],"width":290,"height":290,"format":"PNG","url":"https://i.imgur.com/eaLIJzK.png"}
@@ -16911,6 +16901,7 @@
 {"channel":"MagicaTv.ec","feed":null,"in_use":true,"tags":[],"width":512,"height":402,"format":"JPEG","url":"https://i.imgur.com/h4FQuIz.jpg"}
 {"channel":"MagicaTv.ec","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://magicatv.com/magicatv-logo-512.png"}
 {"channel":"MagicaTV.ve","feed":"HD","in_use":true,"tags":[],"width":1080,"height":1099,"format":"PNG","url":"https://hostpannel.com/assets/logos-clientes/M%C3%A0gicaTV.png"}
+{"channel":"MagicaTVKids.ve","feed":"HD","in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://hostpannel.com/assets/logos-clientes/magicatv_kids.png"}
 {"channel":"MagicKids.ar","feed":null,"in_use":true,"tags":[],"width":427,"height":403,"format":"PNG","url":"https://i.imgur.com/CMImqQY.png"}
 {"channel":"MagicoTV.sv","feed":null,"in_use":true,"tags":[],"width":447,"height":447,"format":"JPEG","url":"https://i.imgur.com/30hVsZI.jpeg"}
 {"channel":"MagicPowerRadio.nl","feed":null,"in_use":true,"tags":[],"width":431,"height":318,"format":"PNG","url":"https://i.imgur.com/sWcwIte.png"}
@@ -17049,6 +17040,7 @@
 {"channel":"ManaEgliseOnline.pt","feed":null,"in_use":true,"tags":[],"width":180,"height":78,"format":"PNG","url":"https://i.imgur.com/xQYly8O.png"}
 {"channel":"ManaIglesiaOnline.pt","feed":null,"in_use":true,"tags":[],"width":180,"height":78,"format":"PNG","url":"https://i.imgur.com/0IUvfcJ.png"}
 {"channel":"ManaIgrejaOnline.pt","feed":null,"in_use":true,"tags":[],"width":180,"height":78,"format":"PNG","url":"https://i.imgur.com/0IUvfcJ.png"}
+{"channel":"ManamoTV.ve","feed":"HD","in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://hostpannel.com/assets/logos-clientes/Manamo-2026.png"}
 {"channel":"ManaraTV.ng","feed":null,"in_use":true,"tags":[],"width":130,"height":39,"format":"PNG","url":"https://i.imgur.com/sdj7FrS.png"}
 {"channel":"ManasBhakti.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/ManasBhakti.png"}
 {"channel":"ManasTV.kg","feed":null,"in_use":true,"tags":[],"width":512,"height":175,"format":"JPEG","url":"https://i.ibb.co/2Kvcj5Q/manas.jpg"}
@@ -27586,6 +27578,7 @@
 {"channel":"Soyuz.ru","feed":null,"in_use":true,"tags":[],"width":277,"height":267,"format":"PNG","url":"https://i.imgur.com/w3OewHc.png"}
 {"channel":"Soyuzny.ru","feed":null,"in_use":true,"tags":[],"width":1024,"height":576,"format":"PNG","url":"https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png"}
 {"channel":"SozcuTV.tr","feed":null,"in_use":true,"tags":[],"width":320,"height":213,"format":"PNG","url":"https://i.imgur.com/BxpdvsG.png"}
+{"channel":"Space.ar","feed":null,"in_use":true,"tags":[],"width":620,"height":620,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/3/39/Space_logo_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"}
 {"channel":"Space.ar","feed":null,"in_use":true,"tags":[],"width":960,"height":219,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png"}
 {"channel":"Space4KTV.np","feed":null,"in_use":true,"tags":[],"width":127,"height":100,"format":"PNG","url":"https://i.imgur.com/VuvXmoA.png"}
 {"channel":"SpaceChannel.us","feed":null,"in_use":true,"tags":[],"width":489,"height":246,"format":"PNG","url":"https://i.imgur.com/zofc9UJ.png"}
@@ -30303,12 +30296,7 @@
 {"channel":"TheExplorers.ru","feed":null,"in_use":true,"tags":[],"width":2162,"height":1438,"format":"PNG","url":"https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png"}
 {"channel":"TheFamilyChannel.us","feed":null,"in_use":true,"tags":[],"width":129,"height":67,"format":"PNG","url":"https://i.imgur.com/1L5AI1d.png"}
 {"channel":"TheFamilyChannel.us","feed":null,"in_use":true,"tags":[],"width":360,"height":270,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/5/5f/The_Family_Channel_Logo.png"}
-{"channel":"TheFilipinoChannelAsia.us","feed":null,"in_use":true,"tags":[],"width":960,"height":383,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png"}
-{"channel":"TheFilipinoChannelEurope.us","feed":null,"in_use":true,"tags":[],"width":960,"height":383,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png"}
-{"channel":"TheFilipinoChannelGuam.us","feed":null,"in_use":true,"tags":[],"width":960,"height":383,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png"}
-{"channel":"TheFilipinoChannelJapan.jp","feed":null,"in_use":true,"tags":[],"width":960,"height":383,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png"}
-{"channel":"TheFilipinoChannelMiddleEast.us","feed":null,"in_use":true,"tags":[],"width":960,"height":383,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png"}
-{"channel":"TheFilipinoChannelNorthAmerica.us","feed":null,"in_use":true,"tags":[],"width":960,"height":383,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png"}
+{"channel":"TheFilipinoChannel.ph","feed":null,"in_use":true,"tags":[],"width":960,"height":383,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png"}
 {"channel":"TheFilmDetective.us","feed":null,"in_use":true,"tags":[],"width":512,"height":305,"format":"PNG","url":"https://i.imgur.com/yfOwmsP.png"}
 {"channel":"TheFirstTV.us","feed":null,"in_use":true,"tags":[],"width":338,"height":320,"format":"PNG","url":"https://i.imgur.com/rOSlp93.png"}
 {"channel":"TheFishingHuntingChannel.hu","feed":null,"in_use":true,"tags":[],"width":512,"height":285,"format":"PNG","url":"https://i.imgur.com/KcTTnUA.png"}
@@ -31242,7 +31230,6 @@
 {"channel":"TsuriVision.jp","feed":null,"in_use":true,"tags":[],"width":128,"height":88,"format":"PNG","url":"https://i.imgur.com/OfnzMV4.png"}
 {"channel":"TSV.md","feed":null,"in_use":true,"tags":[],"width":180,"height":72,"format":"PNG","url":"https://i.imgur.com/6p4weSK.png"}
 {"channel":"Tsvetnyashki.ru","feed":null,"in_use":true,"tags":[],"width":1439,"height":1628,"format":"JPEG","url":"https://i.imgur.com/uHUczWq.jpeg"}
-{"channel":"Tsvetnyashki.ru","feed":null,"in_use":false,"tags":[],"width":900,"height":919,"format":"PNG","url":"https://images.kinorium.com/movie/plogo/2767467/w1500_56316045.png"}
 {"channel":"TT1.tn","feed":null,"in_use":true,"tags":[],"width":350,"height":350,"format":"PNG","url":"https://i.imgur.com/bFDWP2O.png"}
 {"channel":"TT24Teletutto.it","feed":null,"in_use":true,"tags":[],"width":512,"height":62,"format":"PNG","url":"https://i.imgur.com/RhrJjD5.png"}
 {"channel":"TT2Teletutto.it","feed":null,"in_use":true,"tags":[],"width":512,"height":66,"format":"PNG","url":"https://i.imgur.com/85BolCh.png"}
