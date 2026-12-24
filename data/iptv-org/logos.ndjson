@@ -85,7 +85,7 @@
 {"channel":"1Plus1International.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":270,"format":"PNG","url":"https://i.imgur.com/LOY0rtp.png"}
 {"channel":"1Plus1Marafon.ua","feed":null,"in_use":true,"tags":[],"width":576,"height":319,"format":"PNG","url":"https://i.imgur.com/smQKa2G.png"}
 {"channel":"1Plus1Ukraina.ua","feed":null,"in_use":true,"tags":[],"width":576,"height":320,"format":"PNG","url":"https://i.imgur.com/FlG7npq.png"}
-{"channel":"1Plus2.lv","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512"}
+{"channel":"1Plus2.ee","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512"}
 {"channel":"1Severnyy.kz","feed":null,"in_use":true,"tags":[],"width":211,"height":135,"format":"PNG","url":"https://i.imgur.com/1KlQvQH.png"}
 {"channel":"1SNews.in","feed":null,"in_use":true,"tags":[],"width":469,"height":512,"format":"PNG","url":"https://i.imgur.com/QsfYi9v.png"}
 {"channel":"1Sports.in","feed":null,"in_use":true,"tags":[],"width":335,"height":64,"format":"PNG","url":"https://i.imgur.com/J8w95kh.png"}
@@ -306,9 +306,11 @@
 {"channel":"5Gold.il","feed":null,"in_use":true,"tags":[],"width":127,"height":60,"format":"PNG","url":"https://i.imgur.com/zFLRfXh.png"}
 {"channel":"5GPs.us","feed":null,"in_use":true,"tags":[],"width":480,"height":186,"format":"PNG","url":"https://i.imgur.com/xrK2M3o.png"}
 {"channel":"5Kanal.kz","feed":null,"in_use":true,"tags":[],"width":180,"height":40,"format":"PNG","url":"https://i.imgur.com/SyXVJdM.png"}
+{"channel":"5Kids.eg","feed":null,"in_use":true,"tags":[],"width":900,"height":900,"format":"JPEG","url":"https://yt3.googleusercontent.com/kwloDgpPvjmoShr8MBzLcHFyc8uKqMkTyjqJPCIli-oidbNH-r9fQusRLNxjtd-3_QAsaFeQuQ=s900-c-k-c0x00ffffff-no-rj"}
 {"channel":"5Live.il","feed":null,"in_use":true,"tags":[],"width":122,"height":60,"format":"PNG","url":"https://i.imgur.com/0yr3yvd.png"}
 {"channel":"5Max.il","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"PNG","url":"https://i.postimg.cc/XNmh01pH/5sport-max-il.png"}
 {"channel":"5minuttishiny.ru","feed":null,"in_use":true,"tags":[],"width":940,"height":493,"format":"JPEG","url":"https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg"}
+{"channel":"5Movies.eg","feed":null,"in_use":true,"tags":[],"width":900,"height":900,"format":"JPEG","url":"https://yt3.googleusercontent.com/NqW6zBD8Ji9rIrGzc05_3YcTH2zXG_6rAz2zHQrsVHMA04ScHKSsKGrz--_PjjfOO3rbhC1zag=s900-c-k-c0x00ffffff-no-rj"}
 {"channel":"5onPlutoTV.de","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"PNG","url":"https://images.pluto.tv/channels/623c492627cb540007ca55c7/colorLogoPNG.png"}
 {"channel":"5onPlutoTV.de","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"SVG","url":"https://images.pluto.tv/channels/623c492627cb540007ca55c7/colorLogoSVG.svg"}
 {"channel":"5Plus.ch","feed":null,"in_use":true,"tags":[],"width":512,"height":460,"format":"PNG","url":"https://static.wikia.nocookie.net/logopedia/images/0/04/5_Plus_TV.svg/revision/latest/scale-to-width-down/512"}
@@ -3779,6 +3781,7 @@
 {"channel":"BIGBROTHERCLASSIC.de","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"SVG","url":"https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoSVG.svg"}
 {"channel":"BigBrotherIsrael.il","feed":null,"in_use":true,"tags":[],"width":128,"height":64,"format":"PNG","url":"https://i.imgur.com/LOUMm2z.png"}
 {"channel":"BigBrotherMzansi.za","feed":null,"in_use":true,"tags":[],"width":204,"height":253,"format":"PNG","url":"https://i.imgur.com/7OD7YhQ.png"}
+{"channel":"BigBrotherVIP1LIVE.al","feed":null,"in_use":true,"tags":[],"width":64,"height":64,"format":"SVG","url":"https://bbvipalbania.cc/img/eye.svg"}
 {"channel":"BigCityTV.us","feed":null,"in_use":true,"tags":[],"width":180,"height":180,"format":"JPEG","url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsY7aU58E0gIetGQxyJ673slax6pCAZbQBpfvbmIXepGQwThNkHNiAdDBGY9y29qEX-c8&usqp=CAU"}
 {"channel":"BIGCivicChannel.us","feed":null,"in_use":true,"tags":[],"width":512,"height":203,"format":"PNG","url":"https://i.imgur.com/6HDMVBB.png"}
 {"channel":"BIGCommunityChannel.us","feed":null,"in_use":true,"tags":[],"width":512,"height":203,"format":"PNG","url":"https://i.imgur.com/6HDMVBB.png"}
@@ -6613,6 +6616,7 @@
 {"channel":"Cine34.it","feed":null,"in_use":true,"tags":[],"width":960,"height":960,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png"}
 {"channel":"Cine35mm.co","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/CYLmLOI.jpeg"}
 {"channel":"Cine5.tr","feed":null,"in_use":true,"tags":[],"width":282,"height":135,"format":"PNG","url":"https://i.imgur.com/AmcOAIY.png"}
+{"channel":"Cine5TV.tr","feed":null,"in_use":true,"tags":[],"width":894,"height":413,"format":"PNG","url":"https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png"}
 {"channel":"Cine666byPlutoTV.de","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"PNG","url":"https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png"}
 {"channel":"Cine666byPlutoTV.de","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"SVG","url":"https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoSVG-1757404151.svg"}
 {"channel":"CineActionbyPlutoTV.de","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"PNG","url":"https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png"}
@@ -8738,6 +8742,7 @@
 {"channel":"DiscoveryJeet.in","feed":null,"in_use":true,"tags":[],"width":683,"height":399,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/a/a5/D.Jeet.jpg"}
 {"channel":"DiscoveryKids.au","feed":null,"in_use":true,"tags":[],"width":100,"height":88,"format":"PNG","url":"https://i.imgur.com/2JPtmZR.png"}
 {"channel":"DiscoveryKids.ca","feed":null,"in_use":true,"tags":[],"width":330,"height":270,"format":"PNG","url":"https://i.imgur.com/YFss1ul.png"}
+{"channel":"DiscoveryKids.ec","feed":null,"in_use":true,"tags":[],"width":960,"height":981,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png"}
 {"channel":"DiscoveryKids.in","feed":null,"in_use":true,"tags":[],"width":720,"height":540,"format":"PNG","url":"https://dtil.tmsimg.com/assets/s159011_ld_h15_aa.png?lock=720x540"}
 {"channel":"DiscoveryKids.in","feed":null,"in_use":true,"tags":[],"width":491,"height":432,"format":"PNG","url":"https://i.imgur.com/0iNQvoL.png"}
 {"channel":"DiscoveryKids.in","feed":null,"in_use":true,"tags":[],"width":843,"height":749,"format":"PNG","url":"https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Discovery%20Kids.png"}
@@ -16344,6 +16349,7 @@
 {"channel":"LibyasChannel.us","feed":null,"in_use":true,"tags":[],"width":128,"height":74,"format":"PNG","url":"https://i.imgur.com/hacmANY.png"}
 {"channel":"LibyaSportTV1.ly","feed":null,"in_use":true,"tags":[],"width":111,"height":99,"format":"PNG","url":"https://i.imgur.com/8pPhlQr.png"}
 {"channel":"LibyaSportTV2.ly","feed":null,"in_use":true,"tags":[],"width":111,"height":99,"format":"PNG","url":"https://i.imgur.com/PuslcKr.png"}
+{"channel":"LibyaTripoly.ly","feed":null,"in_use":true,"tags":[],"width":656,"height":402,"format":"JPEG","url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpfoMImVkp9l_fD6h4MFmkl7w6hJSPC-1DtwozmpNRDti5HLQKNJPrIF6W&s=10"}
 {"channel":"LiceumTV.hu","feed":null,"in_use":true,"tags":[],"width":512,"height":507,"format":"PNG","url":"https://i.imgur.com/Hf122ZD.png"}
 {"channel":"LidaTV.by","feed":null,"in_use":true,"tags":[],"width":226,"height":100,"format":"PNG","url":"https://i.imgur.com/ii1IFQJ.png"}
 {"channel":"LiderHaber.tr","feed":null,"in_use":true,"tags":[],"width":512,"height":130,"format":"PNG","url":"https://i.imgur.com/5B42KwY.png"}
@@ -16606,6 +16612,7 @@
 {"channel":"LookThoongTV.la","feed":null,"in_use":true,"tags":[],"width":278,"height":133,"format":"PNG","url":"https://i.imgur.com/eT7iE34.png"}
 {"channel":"LookTV.tw","feed":null,"in_use":true,"tags":[],"width":124,"height":67,"format":"PNG","url":"https://i.imgur.com/IfJ5s2r.png"}
 {"channel":"LookUpTV.ke","feed":null,"in_use":true,"tags":[],"width":512,"height":102,"format":"JPEG","url":"https://i.imgur.com/SKkulCM.jpg"}
+{"channel":"LooLooKidsTV.ro","feed":null,"in_use":true,"tags":[],"width":191,"height":210,"format":"PNG","url":"https://tv.loolookids.com/assets/identity/logo.png"}
 {"channel":"Loop80s.us","feed":null,"in_use":true,"tags":[],"width":729,"height":200,"format":"PNG","url":"https://i.imgur.com/lDmxwji.png"}
 {"channel":"Loop90s.us","feed":null,"in_use":true,"tags":[],"width":1150,"height":309,"format":"PNG","url":"https://i.imgur.com/K8YV2bR.png"}
 {"channel":"LoopBeastMode.us","feed":null,"in_use":true,"tags":[],"width":1920,"height":1080,"format":"JPEG","url":"https://static.12core.net/fb8c7ba652305a8700924347d46dcdff.jpeg"}
@@ -17478,6 +17485,7 @@
 {"channel":"MediavisionTV.in","feed":null,"in_use":true,"tags":[],"width":224,"height":224,"format":"PNG","url":"https://iptv.mediavisionlive.in/image/Media-Vision-TV.png"}
 {"channel":"MediBizTV.in","feed":null,"in_use":true,"tags":[],"width":1698,"height":1544,"format":"PNG","url":"https://www.medibiztv.com/assets/logo-E76jcvP9.png"}
 {"channel":"MediCOOLTV.ro","feed":null,"in_use":true,"tags":[],"width":512,"height":229,"format":"PNG","url":"https://i.imgur.com/Xe7x1k2.png"}
+{"channel":"MedikaTV.ro","feed":null,"in_use":true,"tags":[],"width":140,"height":140,"format":"JPEG","url":"https://www.medikatv.ro/wp-content/uploads/2023/08/logo-medikatv.jpg"}
 {"channel":"MedinaBayeTV.sn","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/AysJqI4.jpeg"}
 {"channel":"MedinaLive.bd","feed":null,"in_use":true,"tags":[],"width":323,"height":323,"format":"JPEG","url":"https://www.jagobd.com/wp-content/uploads/2020/05/Medina-Live.jpg"}
 {"channel":"MediterraniaTV.it","feed":null,"in_use":true,"tags":[],"width":284,"height":93,"format":"PNG","url":"https://i.imgur.com/PJbXCoe.png"}
@@ -26841,9 +26849,9 @@
 {"channel":"SkyCinemaClassics.de","feed":null,"in_use":true,"tags":[],"width":960,"height":122,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Sky_Cinema_Classics_DE_Logo_2020.svg/960px-Sky_Cinema_Classics_DE_Logo_2020.svg.png"}
 {"channel":"SkyCinemaClassics.it","feed":null,"in_use":true,"tags":[],"width":960,"height":116,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Sky_Cinema_Classics_-_Logo_2018.svg/960px-Sky_Cinema_Classics_-_Logo_2018.svg.png"}
 {"channel":"SkyCinemaCollection.it","feed":null,"in_use":true,"tags":[],"width":960,"height":113,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png"}
-{"channel":"SkyCinemaComedy.it","feed":null,"in_use":true,"tags":[],"width":960,"height":120,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png"}
+{"channel":"SkyCinemaComedy.it","feed":null,"in_use":true,"tags":[],"width":4049,"height":500,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg"}
 {"channel":"SkyCinemaComedy.uk","feed":null,"in_use":true,"tags":[],"width":512,"height":63,"format":"PNG","url":"https://i.imgur.com/Gd9DuRH.png"}
-{"channel":"SkyCinemaDrama.it","feed":null,"in_use":true,"tags":[],"width":960,"height":129,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png"}
+{"channel":"SkyCinemaDrama.it","feed":null,"in_use":true,"tags":[],"width":3755,"height":500,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg"}
 {"channel":"SkyCinemaDrama.uk","feed":null,"in_use":true,"tags":[],"width":512,"height":68,"format":"PNG","url":"https://i.imgur.com/bCVpVKE.png"}
 {"channel":"SkyCinemaDue.it","feed":null,"in_use":true,"tags":[],"width":960,"height":146,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png"}
 {"channel":"SkyCinemaDue.it","feed":"Plus24","in_use":true,"tags":[],"width":960,"height":120,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_%2B24_-_Logo_2021.svg/960px-Sky_Cinema_Due_%2B24_-_Logo_2021.svg.png"}
@@ -26889,7 +26897,7 @@
 {"channel":"skyICT.kr","feed":null,"in_use":true,"tags":[],"width":199,"height":64,"format":"PNG","url":"https://i.imgur.com/DrlTPt4.png"}
 {"channel":"SkyIndiaTV.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/Sky_India_Tv.png"}
 {"channel":"SkyInternationalTV.tz","feed":null,"in_use":true,"tags":[],"width":200,"height":150,"format":"PNG","url":"https://i.imgur.com/7QOQBRA.png"}
-{"channel":"SkyInvestigation.it","feed":null,"in_use":true,"tags":[],"width":960,"height":131,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png"}
+{"channel":"SkyInvestigation.it","feed":null,"in_use":true,"tags":[],"width":3681,"height":500,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg"}
 {"channel":"SkyKids.uk","feed":null,"in_use":true,"tags":[],"width":512,"height":132,"format":"PNG","url":"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png"}
 {"channel":"SkyKrimi.de","feed":null,"in_use":true,"tags":[],"width":960,"height":246,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Sky_Krimi_2020.svg/960px-Sky_Krimi_2020.svg.png"}
 {"channel":"SkyleafEcoTV.ru","feed":null,"in_use":true,"tags":[],"width":223,"height":189,"format":"PNG","url":"https://i.imgur.com/0wgFTKh.png"}
@@ -33898,6 +33906,7 @@
 {"channel":"ViaplayXtra.uk","feed":null,"in_use":true,"tags":[],"width":161,"height":81,"format":"PNG","url":"https://i.imgur.com/kzZHsLp.png"}
 {"channel":"Viasat2.hu","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/lEAhKPa.png"}
 {"channel":"Viasat3.hu","feed":null,"in_use":true,"tags":[],"width":485,"height":484,"format":"PNG","url":"https://i.imgur.com/ehx7R3A.png"}
+{"channel":"Viasat3D.se","feed":null,"in_use":true,"tags":[],"width":200,"height":55,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/a/a4/Viasat_3d.png"}
 {"channel":"Viasat4.no","feed":null,"in_use":true,"tags":[],"width":508,"height":508,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/7/70/V4_%28Norway%29_%282020%29.svg"}
 {"channel":"Viasat6.hu","feed":null,"in_use":true,"tags":[],"width":512,"height":511,"format":"PNG","url":"https://i.imgur.com/kypSbFX.png"}
 {"channel":"ViasatEpicDrama.uk","feed":null,"in_use":true,"tags":[],"width":650,"height":140,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg"}
