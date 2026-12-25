@@ -535,6 +535,7 @@
 {"channel":"AbaiTV.kz","feed":null,"in_use":true,"tags":[],"width":512,"height":105,"format":"PNG","url":"https://i.imgur.com/Nw2R7Dq.png"}
 {"channel":"AbajoeLaLineaTV.cl","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/CK5DBuh.png"}
 {"channel":"AbalfadhlTV.ir","feed":null,"in_use":true,"tags":[],"width":208,"height":116,"format":"PNG","url":"https://i.ibb.co/cCmjqtQ/logo-2.png"}
+{"channel":"AbanteNewsTV.ph","feed":null,"in_use":true,"tags":["transparent"],"width":1080,"height":417,"format":"PNG","url":"https://i.imgur.com/1h0XQlb.png"}
 {"channel":"AbanteTV.ph","feed":null,"in_use":true,"tags":[],"width":513,"height":110,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/d/d9/Abante_masthead.svg"}
 {"channel":"AbazaTV.ru","feed":null,"in_use":true,"tags":[],"width":1000,"height":857,"format":"PNG","url":"https://i.imgur.com/7Jo7UAf.png"}
 {"channel":"ABBATV.cd","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/pLpNOIo.jpeg"}
@@ -2289,6 +2290,7 @@
 {"channel":"AricaTV.cl","feed":null,"in_use":true,"tags":[],"width":430,"height":493,"format":"PNG","url":"https://i.imgur.com/I67WOgT.png"}
 {"channel":"ArigUs.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":106,"format":"PNG","url":"https://i.imgur.com/Hb303ch.png"}
 {"channel":"ArihantTV.in","feed":null,"in_use":true,"tags":[],"width":326,"height":114,"format":"PNG","url":"https://i.imgur.com/7r566PQ.png"}
+{"channel":"ArirangRadio.kr","feed":null,"in_use":true,"tags":["transparent"],"width":1038,"height":150,"format":"PNG","url":"https://i.imgur.com/5lPfpmV.png"}
 {"channel":"ArirangRadio.kr","feed":null,"in_use":true,"tags":[],"width":496,"height":496,"format":"PNG","url":"https://i.imgur.com/dtfiG9k.png"}
 {"channel":"ArirangTV.kr","feed":null,"in_use":true,"tags":[],"width":499,"height":131,"format":"PNG","url":"https://i.imgur.com/Asu5pE9.png"}
 {"channel":"ArirangTV.kr","feed":"UN","in_use":true,"tags":[],"width":499,"height":131,"format":"PNG","url":"https://i.imgur.com/Jdy3WNm.png"}
@@ -7617,7 +7619,6 @@
 {"channel":"CorTV.mx","feed":null,"in_use":true,"tags":[],"width":385,"height":178,"format":"PNG","url":"https://i.imgur.com/NLO7HO4.png"}
 {"channel":"Cositel.pe","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/qYwHNr9.png"}
 {"channel":"COSMO.es","feed":"HD","in_use":true,"tags":[],"width":249,"height":118,"format":"SVG","url":"https://www.canalcosmo.es/img/svgs/logo2026.svg"}
-{"channel":"COSMO.es","feed":null,"in_use":true,"tags":[],"width":161,"height":81,"format":"PNG","url":"https://i.imgur.com/L2KKKuB.png"}
 {"channel":"COSMO.es","feed":"SD","in_use":true,"tags":[],"width":1920,"height":908,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/LOGO_COSMO.png/1920px-LOGO_COSMO.png"}
 {"channel":"CosmoEN.tr","feed":null,"in_use":true,"tags":[],"width":500,"height":281,"format":"PNG","url":"https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/CosmoEN_Logo_White-1-ri2q9ehpitjq0jmyrvz3htjkkkmjvwu7pxfsjppce2.png"}
 {"channel":"CosmopolitanTV.gh","feed":null,"in_use":true,"tags":[],"width":99,"height":99,"format":"PNG","url":"https://i.imgur.com/Pt4492x.png"}
@@ -8737,6 +8738,7 @@
 {"channel":"DiscoveryFamilyMiddleEast.us","feed":null,"in_use":true,"tags":[],"width":3053,"height":1689,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057"}
 {"channel":"DiscoveryHistoria.pl","feed":null,"in_use":true,"tags":[],"width":509,"height":139,"format":"PNG","url":"https://i.imgur.com/CXqCG0G.png"}
 {"channel":"DiscoveryHistory.uk","feed":null,"in_use":true,"tags":[],"width":512,"height":133,"format":"PNG","url":"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2407.png"}
+{"channel":"DiscoveryHomeHealth.co","feed":null,"in_use":true,"tags":[],"width":960,"height":605,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png"}
 {"channel":"DiscoveryHomeHealthLatinAmerica.mx","feed":null,"in_use":true,"tags":[],"width":960,"height":606,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png"}
 {"channel":"DiscoveryJeet.in","feed":"HD","in_use":true,"tags":[],"width":723,"height":426,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/b/b1/Discovery_jeet_purple.png"}
 {"channel":"DiscoveryJeet.in","feed":null,"in_use":true,"tags":[],"width":683,"height":399,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/a/a5/D.Jeet.jpg"}
@@ -9072,6 +9074,7 @@
 {"channel":"DostTV.tr","feed":null,"in_use":true,"tags":[],"width":160,"height":53,"format":"PNG","url":"https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png"}
 {"channel":"DottoTV.ro","feed":null,"in_use":true,"tags":[],"width":300,"height":57,"format":"PNG","url":"https://i.imgur.com/pfs882Z.png"}
 {"channel":"DottoTV.ro","feed":null,"in_use":true,"tags":[],"width":638,"height":633,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/1/1a/Dotto_TV.png/revision/latest?cb=20241108194725"}
+{"channel":"DotTVLebanon.lb","feed":null,"in_use":true,"tags":[],"width":1080,"height":1080,"format":"JPEG","url":"https://pbs.twimg.com/media/HZ_xS1uWsAAypSs?format=jpg&name=large"}
 {"channel":"DouglasCountyTV.us","feed":null,"in_use":true,"tags":[],"width":430,"height":430,"format":"PNG","url":"https://i.imgur.com/HmOr2m8.png"}
 {"channel":"DouniaTV.ne","feed":null,"in_use":true,"tags":[],"width":225,"height":56,"format":"PNG","url":"https://i.imgur.com/ENBCDaQ.png"}
 {"channel":"DoverTV.us","feed":null,"in_use":true,"tags":[],"width":512,"height":481,"format":"PNG","url":"https://i.imgur.com/pcxf5es.png"}
@@ -12939,6 +12942,7 @@
 {"channel":"Historia.ca","feed":null,"in_use":true,"tags":[],"width":389,"height":411,"format":"PNG","url":"https://i.imgur.com/TMXYZ3r.png"}
 {"channel":"Historia.es","feed":null,"in_use":true,"tags":[],"width":512,"height":478,"format":"PNG","url":"https://i.imgur.com/VUy8xIG.png"}
 {"channel":"Historia.pt","feed":null,"in_use":true,"tags":[],"width":512,"height":478,"format":"PNG","url":"https://i.imgur.com/VUy8xIG.png"}
+{"channel":"HistoriaenEspanol.us","feed":null,"in_use":true,"tags":[],"width":732,"height":766,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/6/69/Historia_2022_Spain.png/revision/latest?cb=20230401101057"}
 {"channel":"HistoriaYVida.es","feed":null,"in_use":true,"tags":["horizontal","white"],"width":1500,"height":1000,"format":"PNG","url":"https://i.imgur.com/3lbh2X6.png"}
 {"channel":"HistoriaYVida.es","feed":null,"in_use":true,"tags":[],"width":550,"height":250,"format":"PNG","url":"https://i.imgur.com/56ZtCA1.png"}
 {"channel":"History.au","feed":null,"in_use":true,"tags":[],"width":500,"height":524,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/500px-History_Logo.svg.png"}
@@ -22164,7 +22168,7 @@
 {"channel":"PLAYYWellMadeMovie.kr","feed":null,"in_use":true,"tags":[],"width":178,"height":58,"format":"PNG","url":"https://i.imgur.com/9TwBqPd.png"}
 {"channel":"Plazacanal.uy","feed":null,"in_use":true,"tags":[],"width":400,"height":400,"format":"JPEG","url":"https://i.imgur.com/XMwX6qi.jpeg"}
 {"channel":"PlazaTV.cl","feed":null,"in_use":true,"tags":[],"width":404,"height":119,"format":"PNG","url":"https://i.imgur.com/a6fMBfl.png"}
-{"channel":"PleasantProgramming.us","feed":null,"in_use":true,"tags":[],"width":184,"height":192,"format":"WebP","url":"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"}
+{"channel":"PleasantProgrammingTheRobotMeditationChannel.us","feed":null,"in_use":true,"tags":[],"width":184,"height":192,"format":"WebP","url":"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"}
 {"channel":"PlenaTV.br","feed":null,"in_use":true,"tags":[],"width":200,"height":104,"format":"PNG","url":"https://i.imgur.com/lH4RT7b.png"}
 {"channel":"PlenitudTV.gt","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://i.imgur.com/BFJ7EGj.png"}
 {"channel":"PlexACTION.us","feed":null,"in_use":true,"tags":[],"width":509,"height":233,"format":"PNG","url":"https://i.imgur.com/UgsVv3Q.png"}
@@ -24246,6 +24250,7 @@
 {"channel":"RadioZU.ro","feed":null,"in_use":true,"tags":["white"],"width":79,"height":64,"format":"PNG","url":"https://radiozu.ro/img/logo-zu.png"}
 {"channel":"RadostMoya.ru","feed":null,"in_use":true,"tags":[],"width":191,"height":157,"format":"PNG","url":"https://i.imgur.com/B5FA62o.png"}
 {"channel":"RadyoBandidoTV.ph","feed":null,"in_use":true,"tags":[],"width":300,"height":278,"format":"PNG","url":"https://i.imgur.com/JrNir4R.png"}
+{"channel":"RadyoGunes.tr","feed":null,"in_use":true,"tags":["square"],"width":600,"height":600,"format":"PNG","url":"https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png"}
 {"channel":"RadyoPilipinasRadyoPubliko.ph","feed":null,"in_use":true,"tags":[],"width":376,"height":408,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/8/87/RP-RadyoPubliko-logo.png"}
 {"channel":"RaftaarMedia.in","feed":null,"in_use":true,"tags":[],"width":103,"height":99,"format":"PNG","url":"https://i.imgur.com/05B5USY.png"}
 {"channel":"RaftaarMedia.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/Raftaar_Media.png"}
@@ -26222,6 +26227,7 @@
 {"channel":"SECNetworkAlternate2.us","feed":null,"in_use":true,"tags":[],"width":960,"height":495,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png"}
 {"channel":"SecondChanceTV.gh","feed":null,"in_use":true,"tags":[],"width":130,"height":72,"format":"PNG","url":"https://i.imgur.com/zekpNLn.png"}
 {"channel":"SecretDealers.us","feed":null,"in_use":true,"tags":[],"width":489,"height":66,"format":"PNG","url":"https://i.imgur.com/z3z5tyh.png"}
+{"channel":"SecretOfFutureTV.ke","feed":null,"in_use":true,"tags":[],"width":745,"height":490,"format":"PNG","url":"https://vofsounds.com/logo.png"}
 {"channel":"Secrets.mx","feed":null,"in_use":true,"tags":[],"width":132,"height":44,"format":"PNG","url":"https://i.imgur.com/e5wsRZR.png"}
 {"channel":"SEEMUZZIK.rs","feed":null,"in_use":true,"tags":[],"width":512,"height":172,"format":"PNG","url":"https://i.imgur.com/9dz8MsD.png"}
 {"channel":"Seenluft24.de","feed":null,"in_use":true,"tags":[],"width":300,"height":168,"format":"JPEG","url":"https://i.imgur.com/3TgBg9v.jpg"}
@@ -30328,6 +30334,7 @@
 {"channel":"TheHillTV.us","feed":null,"in_use":true,"tags":[],"width":512,"height":187,"format":"PNG","url":"https://i.imgur.com/Ioh5xbx.png"}
 {"channel":"TheHind24News.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/TheHind24News.png"}
 {"channel":"TheHomeChannel.za","feed":null,"in_use":true,"tags":[],"width":512,"height":145,"format":"PNG","url":"https://i.imgur.com/RAcxeqk.png"}
+{"channel":"TheIndieBeatTelevision.us","feed":null,"in_use":true,"tags":["square","png"],"width":1500,"height":1500,"format":"PNG","url":"https://tv.theindiebeat.fm/logo"}
 {"channel":"TheIndonesiaChannel.id","feed":null,"in_use":true,"tags":[],"width":117,"height":54,"format":"PNG","url":"https://i.imgur.com/jAAPgpV.png"}
 {"channel":"TheIslamicNetwork.tt","feed":null,"in_use":true,"tags":[],"width":231,"height":188,"format":"PNG","url":"https://i.imgur.com/EtQolw6.png"}
 {"channel":"TheIslandInfoChannel.as","feed":null,"in_use":true,"tags":[],"width":291,"height":145,"format":"PNG","url":"https://i.imgur.com/4b1O1rO.png"}
@@ -30944,6 +30951,7 @@
 {"channel":"TraceBrazuca.fr","feed":null,"in_use":true,"tags":[],"width":1000,"height":478,"format":"PNG","url":"https://i.imgur.com/DFBocPu.png"}
 {"channel":"TraceBrazuca.fr","feed":null,"in_use":true,"tags":[],"width":146,"height":68,"format":"PNG","url":"https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669893fbac4421ebc533690/images/logo_20231219_223457_68.png"}
 {"channel":"TraceCaribbean.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":246,"format":"PNG","url":"https://i.imgur.com/ZHD7Vxy.png"}
+{"channel":"TraceChristmas.fr","feed":null,"in_use":true,"tags":[],"width":206,"height":160,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png"}
 {"channel":"TraceGospel.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":243,"format":"PNG","url":"https://i.imgur.com/X0UmU3K.png"}
 {"channel":"TraceHipHop.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":245,"format":"PNG","url":"https://i.imgur.com/9E7zEwT.png"}
 {"channel":"TraceHits.uk","feed":null,"in_use":true,"tags":[],"width":512,"height":240,"format":"PNG","url":"https://i.imgur.com/Vvxz6KX.png"}
