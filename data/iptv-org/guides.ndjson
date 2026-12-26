@@ -2184,6 +2184,12 @@
 {"channel":"GMTV.kr","feed":"SD","site":"berrymedia.co.kr","site_id":"4","site_name":"GMTV","lang":"ko","sources":[]}
 {"channel":"UHDDreamTV.kr","feed":"SD","site":"berrymedia.co.kr","site_id":"5","site_name":"UHDDreamTV","lang":"ko","sources":[]}
 {"channel":"BallTV.kr","feed":"SD","site":"berrymedia.co.kr","site_id":"6","site_name":"BallTV","lang":"ko","sources":[]}
+{"channel":"BotflixTV.us","feed":"HD","site":"botflix.tv","site_id":"BotflixTV.us@HD","site_name":"Botflix TV","lang":"en","sources":[]}
+{"channel":"BotflixRadioo.us","feed":"HD","site":"botflix.tv","site_id":"BotflixRadioo.us@HD","site_name":"Botflix Radioo","lang":"en","sources":[]}
+{"channel":"VH010RobotMusicTelevision.us","feed":"HD","site":"botflix.tv","site_id":"VH010RobotMusicTelevision.us@HD","site_name":"VH010 Robot Music Television","lang":"en","sources":[]}
+{"channel":"PleasantProgrammingTheRobotMeditationChannel.us","feed":"HD","site":"botflix.tv","site_id":"PleasantProgrammingTheRobotMeditationChannel.us@HD","site_name":"Pleasant Programming - The Robot Meditation Channel","lang":"en","sources":[]}
+{"channel":"BotflixKids.us","feed":"HD","site":"botflix.tv","site_id":"BotflixKids.us@HD","site_name":"Botflix Kids","lang":"en","sources":[]}
+{"channel":"BotflixNewsNetwork.us","feed":"HD","site":"botflix.tv","site_id":"BotflixNewsNetwork.us@HD","site_name":"Botflix News Network","lang":"en","sources":[]}
 {"channel":"Canal26.ar","feed":"SD","site":"cableplus.com.uy","site_id":"3","site_name":"CANAL 26","lang":"es","sources":[]}
 {"channel":"CanalRural.ar","feed":"SD","site":"cableplus.com.uy","site_id":"11","site_name":"CANAL RURAL","lang":"es","sources":[]}
 {"channel":"HBOMundiLatinAmerica.us","feed":"SD","site":"cableplus.com.uy","site_id":"12","site_name":"HBO MUNDI","lang":"es","sources":[]}
@@ -98071,6 +98077,7 @@
 {"channel":null,"feed":null,"site":"raiplay.it","site_id":"raiplay","site_name":"RAIPLAY","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"raiplay.it","site_id":"raiplay-2","site_name":"RAIPLAY 2","lang":"it","sources":[]}
 {"channel":null,"feed":null,"site":"raiplay.it","site_id":"raiplay-3","site_name":"RAIPLAY 3","lang":"it","sources":[]}
+{"channel":"RedeSeculo21.br","feed":"SD","site":"redeseculo21.com.br","site_id":"redeseculo21","site_name":"Rede Século 21","lang":"pt","sources":[]}
 {"channel":null,"feed":null,"site":"reportv.com.ar","site_id":"0","site_name":"Todos","lang":"es","sources":[]}
 {"channel":"LasEstrellasLatinAmerica.mx","feed":"SD","site":"reportv.com.ar","site_id":"9","site_name":"LAS ESTRELLAS","lang":"es","sources":[]}
 {"channel":"CNNInternational.us","feed":"LatinAmerica","site":"reportv.com.ar","site_id":"13","site_name":"CNN","lang":"es","sources":[]}
@@ -98376,6 +98383,7 @@
 {"channel":"RUV2.is","feed":"SD","site":"ruv.is","site_id":"ruv2","site_name":"RÚV 2","lang":"is","sources":[]}
 {"channel":"TokyoMX1.jp","feed":"SD","site":"s.mxtv.jp","site_id":"1","site_name":"Tokyo MX1","lang":"ja","sources":[]}
 {"channel":"TokyoMX2.jp","feed":"SD","site":"s.mxtv.jp","site_id":"2","site_name":"Tokyo MX2","lang":"ja","sources":[]}
+{"channel":"TVCamaradeSaoPaulo.br","feed":"SD","site":"saopaulo.sp.leg.br","site_id":"tvcamara","site_name":"TV Câmara São Paulo","lang":"pt","sources":[]}
 {"channel":null,"feed":null,"site":"sat.tv","site_id":"1#33#1 بي ان سبورت ماكس","site_name":"1 بي ان سبورت ماكس","lang":"ar","sources":[]}
 {"channel":null,"feed":null,"site":"sat.tv","site_id":"1#33#1 موفي","site_name":"1 موفي","lang":"ar","sources":[]}
 {"channel":null,"feed":null,"site":"sat.tv","site_id":"1#33#2M وطني","site_name":"2M وطني","lang":"ar","sources":[]}
@@ -143536,6 +143544,7 @@
 {"channel":"ArenaSport8.hr","feed":"SD","site":"tvarenasport.hr","site_id":"08","site_name":"Arena Sport 8","lang":"hr","sources":[]}
 {"channel":"ArenaSport9.hr","feed":"SD","site":"tvarenasport.hr","site_id":"09","site_name":"Arena Sport 9","lang":"hr","sources":[]}
 {"channel":"ArenaSport10.hr","feed":"SD","site":"tvarenasport.hr","site_id":"10","site_name":"Arena Sport 10","lang":"hr","sources":[]}
+{"channel":"TVBrasil.br","feed":"SD","site":"tvbrasil.ebc.com.br","site_id":"2","site_name":"TV Brasil","lang":"pt","sources":[]}
 {"channel":"France2.fr","feed":"SD","site":"tvcesoir.fr","site_id":"657850/france-2","site_name":"France 2","lang":"fr","sources":[]}
 {"channel":"France24.fr","feed":"French","site":"tvcesoir.fr","site_id":"705052/france-24","site_name":"France 24","lang":"fr","sources":[]}
 {"channel":"France3.fr","feed":"SD","site":"tvcesoir.fr","site_id":"708251/france-3","site_name":"France 3","lang":"fr","sources":[]}

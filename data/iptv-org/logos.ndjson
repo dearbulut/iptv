@@ -85,7 +85,7 @@
 {"channel":"1Plus1International.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":270,"format":"PNG","url":"https://i.imgur.com/LOY0rtp.png"}
 {"channel":"1Plus1Marafon.ua","feed":null,"in_use":true,"tags":[],"width":576,"height":319,"format":"PNG","url":"https://i.imgur.com/smQKa2G.png"}
 {"channel":"1Plus1Ukraina.ua","feed":null,"in_use":true,"tags":[],"width":576,"height":320,"format":"PNG","url":"https://i.imgur.com/FlG7npq.png"}
-{"channel":"1Plus2.ee","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512"}
+{"channel":"1Plus2.ee","feed":null,"in_use":false,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512"}
 {"channel":"1Severnyy.kz","feed":null,"in_use":true,"tags":[],"width":211,"height":135,"format":"PNG","url":"https://i.imgur.com/1KlQvQH.png"}
 {"channel":"1SNews.in","feed":null,"in_use":true,"tags":[],"width":469,"height":512,"format":"PNG","url":"https://i.imgur.com/QsfYi9v.png"}
 {"channel":"1Sports.in","feed":null,"in_use":true,"tags":[],"width":335,"height":64,"format":"PNG","url":"https://i.imgur.com/J8w95kh.png"}
@@ -5214,7 +5214,6 @@
 {"channel":"CanaldeLaCosta.co","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/WXwYJjs.jpeg"}
 {"channel":"CanaldelaFe.us","feed":null,"in_use":true,"tags":[],"width":255,"height":255,"format":"PNG","url":"https://i.imgur.com/n3FffgF.png"}
 {"channel":"CanaldelaFe.us","feed":null,"in_use":true,"tags":[],"width":131,"height":85,"format":"PNG","url":"https://i.imgur.com/RcdOYIL.png"}
-{"channel":"CanaldelAssemblee.ca","feed":null,"in_use":true,"tags":[],"width":93,"height":95,"format":"PNG","url":"https://i.imgur.com/jAtq0U8.png"}
 {"channel":"CanaldelCongreso451.mx","feed":null,"in_use":true,"tags":[],"width":55,"height":26,"format":"PNG","url":"https://i.imgur.com/xAC6gQO.png"}
 {"channel":"CanaldelCongreso452.mx","feed":null,"in_use":true,"tags":[],"width":55,"height":25,"format":"PNG","url":"https://i.imgur.com/TtVZR5W.png"}
 {"channel":"CanaldelCongreso453.mx","feed":null,"in_use":true,"tags":[],"width":52,"height":25,"format":"PNG","url":"https://i.imgur.com/DS3166S.png"}
@@ -11346,7 +11345,6 @@
 {"channel":"FreedomTV.ke","feed":null,"in_use":true,"tags":[],"width":512,"height":85,"format":"JPEG","url":"https://i.imgur.com/H3FNayt.jpg"}
 {"channel":"FreedomTV.us","feed":null,"in_use":true,"tags":[],"width":244,"height":207,"format":"PNG","url":"https://i.imgur.com/hvkx4iO.png"}
 {"channel":"FreedomTVNews.in","feed":null,"in_use":true,"tags":[],"width":544,"height":544,"format":"JPEG","url":"https://yt3.googleusercontent.com/4o1pSWEU0iYmY3mzG2I3z8PCpnaoPhfcvoPftrnie9vHlvx8wspjeV37-ZXTPkaS9SmRMJFtYK0=w544-c-h544-k-c0x00ffffff-no-l90-rj"}
-{"channel":"Freeform.us","feed":null,"in_use":true,"tags":[],"width":100,"height":60,"format":"PNG","url":"https://i.ibb.co/qYtLJt8Q/IMG-2280.png"}
 {"channel":"Freeform.us","feed":null,"in_use":false,"tags":[],"width":181,"height":200,"format":"PNG","url":"https://i.imgur.com/BGAGeIf.png"}
 {"channel":"Freeform.us","feed":null,"in_use":true,"tags":[],"width":1920,"height":340,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Freeform_2022_pink.svg/1920px-Freeform_2022_pink.svg.png"}
 {"channel":"FreeIndeedTV.ng","feed":null,"in_use":true,"tags":[],"width":99,"height":98,"format":"PNG","url":"https://i.imgur.com/VCrK9yp.png"}
@@ -14000,6 +13998,7 @@
 {"channel":"InvestigationDiscovery.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":551,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"}
 {"channel":"InvestigationDiscovery.cz","feed":null,"in_use":true,"tags":[],"width":1000,"height":576,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600"}
 {"channel":"InvestigationDiscovery.fr","feed":null,"in_use":true,"tags":[],"width":960,"height":551,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"}
+{"channel":"InvestigationDiscovery.hu","feed":null,"in_use":true,"tags":[],"width":1000,"height":576,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600"}
 {"channel":"InvestigationDiscovery.hu","feed":null,"in_use":true,"tags":[],"width":960,"height":551,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"}
 {"channel":"InvestigationDiscovery.in","feed":null,"in_use":true,"tags":[],"width":720,"height":540,"format":"PNG","url":"https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540"}
 {"channel":"InvestigationDiscovery.in","feed":null,"in_use":true,"tags":[],"width":960,"height":551,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"}
@@ -19567,7 +19566,6 @@
 {"channel":"NewEpsilonTV.gr","feed":null,"in_use":true,"tags":[],"width":114,"height":114,"format":"PNG","url":"https://i.imgur.com/DxdhCXz.png"}
 {"channel":"NewEpsilonTVThessaloniki.gr","feed":null,"in_use":true,"tags":[],"width":114,"height":114,"format":"PNG","url":"https://i.imgur.com/DxdhCXz.png"}
 {"channel":"NewExplorer.th","feed":null,"in_use":true,"tags":[],"width":131,"height":76,"format":"PNG","url":"https://i.imgur.com/a0n9u23.png"}
-{"channel":"NewfoundlandTV.ca","feed":null,"in_use":true,"tags":[],"width":104,"height":96,"format":"PNG","url":"https://i.imgur.com/GXjWaOo.png"}
 {"channel":"NewFrontiersTV.ng","feed":null,"in_use":true,"tags":[],"width":130,"height":58,"format":"PNG","url":"https://i.imgur.com/dYRIJjh.png"}
 {"channel":"NewGreekTV.us","feed":null,"in_use":true,"tags":[],"width":510,"height":508,"format":"PNG","url":"https://i.imgur.com/UuM5URp.png"}
 {"channel":"NewJapanProWrestlingWorld.jp","feed":null,"in_use":true,"tags":[],"width":960,"height":953,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/New_Japan_Pro_Wrestling_Logo_2.svg/960px-New_Japan_Pro_Wrestling_Logo_2.svg.png"}
@@ -20277,8 +20275,6 @@
 {"channel":"Noovo.ca","feed":"CFGSDT","in_use":true,"tags":[],"width":499,"height":98,"format":"PNG","url":"https://i.imgur.com/vboUrfA.png"}
 {"channel":"Noovo.ca","feed":"CFVSDT","in_use":true,"tags":[],"width":299,"height":96,"format":"PNG","url":"https://i.imgur.com/3dEKzMc.png"}
 {"channel":"Noovo.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":199,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png"}
-{"channel":"NoovoEstrie.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":199,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png"}
-{"channel":"NoovoQuebec.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":199,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png"}
 {"channel":"NoParentsAllowed.us","feed":null,"in_use":true,"tags":[],"width":290,"height":230,"format":"PNG","url":"https://i.imgur.com/Aowuy89.png"}
 {"channel":"NopolaNews.fi","feed":null,"in_use":true,"tags":[],"width":355,"height":322,"format":"PNG","url":"https://i.imgur.com/vDoQaGl.png"}
 {"channel":"NoraTV.tr","feed":null,"in_use":true,"tags":[],"width":160,"height":160,"format":"JPEG","url":"https://yt3.googleusercontent.com/f3FBYMxUi6GsQ7ZbWn9nlOezmu7tEynB5e5ilk3MpI3tPU5Rd_zFZdAeyBZDyTzCygvT8Gi3=s160-c-k-c0x00ffffff-no-rj"}
@@ -31002,7 +30998,7 @@
 {"channel":"TravelChannel.in","feed":null,"in_use":true,"tags":[],"width":960,"height":381,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png"}
 {"channel":"TravelChannel.pl","feed":null,"in_use":true,"tags":[],"width":960,"height":381,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png"}
 {"channel":"TravelChannel.ru","feed":null,"in_use":true,"tags":[],"width":1000,"height":392,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/8/82/Travel_Channel_International.svg/revision/latest?cb=20191226223708"}
-{"channel":"TravelChannel.us","feed":null,"in_use":true,"tags":[],"width":100,"height":49,"format":"PNG","url":"https://i.imgur.com/RmHGeP1.png"}
+{"channel":"TravelChannel.us","feed":null,"in_use":true,"tags":[],"width":1920,"height":960,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png"}
 {"channel":"TravelChannelAsia.sg","feed":null,"in_use":true,"tags":[],"width":503,"height":246,"format":"PNG","url":"https://i.imgur.com/rNfzYP5.png"}
 {"channel":"TravelChannelEMEA.uk","feed":"SD","in_use":true,"tags":[],"width":3840,"height":1506,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail"}
 {"channel":"TravelGuideTV.ua","feed":null,"in_use":true,"tags":[],"width":289,"height":156,"format":"PNG","url":"https://i.imgur.com/Yp49CNc.png"}
