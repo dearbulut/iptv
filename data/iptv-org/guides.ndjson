@@ -58654,7 +58654,7 @@
 {"channel":"ALLBLKGems.us","feed":"SD","site":"i.mjh.nz","site_id":"PlutoTV/us#6793ea255225b515b4ba91a7","site_name":"ALLBLK Gems","lang":"en","sources":[]}
 {"channel":"AllRealitybyWEtv.us","feed":"SD","site":"i.mjh.nz","site_id":"PlutoTV/us#5e82530945600e0007ca076c","site_name":"All Reality WE tv","lang":"en","sources":[]}
 {"channel":"AmericasTestKitchen.us","feed":"SD","site":"i.mjh.nz","site_id":"PlutoTV/us#5e84f54a82f05300080e6746","site_name":"America's Test Kitchen","lang":"en","sources":[]}
-{"channel":"AmericasVoiceNews.us","feed":"SD","site":"i.mjh.nz","site_id":"PlutoTV/us#5e1f7da4bc7d740009831259","site_name":"America's Voice News","lang":"en","sources":[]}
+{"channel":"RealAmericasVoice.us","feed":"SD","site":"i.mjh.nz","site_id":"PlutoTV/us#5e1f7da4bc7d740009831259","site_name":"America's Voice News","lang":"en","sources":[]}
 {"channel":"Andromeda.us","feed":"UK","site":"i.mjh.nz","site_id":"PlutoTV/gb#5e8db96bccae160007c71eec","site_name":"Andromeda","lang":"en","sources":[]}
 {"channel":"AntiquesRoadshowUK.us","feed":"SD","site":"i.mjh.nz","site_id":"PlutoTV/us#5ce44810b421747ae467b7cd","site_name":"Antiques Roadshow UK","lang":"en","sources":[]}
 {"channel":"AntiquesRoadTrip.us","feed":"SD","site":"i.mjh.nz","site_id":"PlutoTV/gb#66f135b45e4a6e0008b80606","site_name":"Antiques Road Trip","lang":"en","sources":[]}
@@ -61126,7 +61126,7 @@
 {"channel":"StingrayNaturescape.ca","feed":"SD","site":"i.mjh.nz","site_id":"Roku/all#d12329eda6e3dcc1f42ce2a350a4623d","site_name":"Stingray Naturescape","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"i.mjh.nz","site_id":"Roku/all#d20927e3b82c57ffa623db10618f115d","site_name":"Teenage Mutant Ninja Turtles","lang":"en","sources":[]}
 {"channel":"DoveChannel.us","feed":"SD","site":"i.mjh.nz","site_id":"Roku/all#d93912b4b21158fd95af2ceb8979c586","site_name":"Dove","lang":"en","sources":[]}
-{"channel":"AmericasVoice.us","feed":"SD","site":"i.mjh.nz","site_id":"Roku/all#d748045d77105901b8e25fcc34aa9e2f","site_name":"America's Voice","lang":"en","sources":[]}
+{"channel":"RealAmericasVoice.us","feed":"SD","site":"i.mjh.nz","site_id":"Roku/all#d748045d77105901b8e25fcc34aa9e2f","site_name":"America's Voice","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"i.mjh.nz","site_id":"Roku/all#d8513011aa1c50aa9b08894f5576ad99","site_name":"PBS Food","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"i.mjh.nz","site_id":"Roku/all#d32267711c6a5cf36520716c96b5b3fa","site_name":"Movie Hub","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"i.mjh.nz","site_id":"Roku/all#d812492073755dc4bb4293091e25df15","site_name":"Laff More","lang":"en","sources":[]}
@@ -95844,7 +95844,7 @@
 {"channel":null,"feed":null,"site":"pluto.tv","site_id":"691cf0410a78a9ce61ad2121","site_name":"America's Funniest Home Videos","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":null,"feed":null,"site":"pluto.tv","site_id":"68757c45759366af05b3b199","site_name":"America's Next Top Model","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":"AmericasTestKitchen.us","feed":"SD","site":"pluto.tv","site_id":"5e84f54a82f05300080e6746","site_name":"America's Test Kitchen","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
-{"channel":"AmericasVoiceNews.us","feed":"SD","site":"pluto.tv","site_id":"5e1f7da4bc7d740009831259","site_name":"America's Voice News","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
+{"channel":"RealAmericasVoice.us","feed":"SD","site":"pluto.tv","site_id":"5e1f7da4bc7d740009831259","site_name":"America's Voice News","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"pluto.tv","site_id":"65492fc7056b9700088560b5","site_name":"American Crimes","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":null,"feed":null,"site":"pluto.tv","site_id":"6887a8fd8e92b5e0a7244e88","site_name":"Ancient Aliens","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
 {"channel":null,"feed":null,"site":"pluto.tv","site_id":"66c638726838ee00085ac20d","site_name":"Andromeda","lang":"en","sources":[{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml","format":"XML"},{"host":"epg.kanya.io/us/","url":"https://epg.kanya.io/us/guide.xml.gz","format":"GZIP"}]}
@@ -144137,7 +144137,7 @@
 {"channel":null,"feed":null,"site":"tvhebdo.com","site_id":"city/CITHD","site_name":"City HD","lang":"fr","sources":[]}
 {"channel":"CITYDT.ca","feed":"SD","site":"tvhebdo.com","site_id":"city/CITY","site_name":"CITY","lang":"fr","sources":[]}
 {"channel":"CTVLifeChannel.ca","feed":"SD","site":"tvhebdo.com","site_id":"clif/CLIF","site_name":"CTV LIFE SD","lang":"fr","sources":[]}
-{"channel":"CTVComedyChannel.ca","feed":"SD","site":"tvhebdo.com","site_id":"cmdy/CMDY","site_name":"CTV Comedy SD","lang":"fr","sources":[]}
+{"channel":"CTVComedyChannel.ca","feed":"East","site":"tvhebdo.com","site_id":"cmdy/CMDY","site_name":"CTV Comedy SD","lang":"fr","sources":[]}
 {"channel":"CMT.ca","feed":"SD","site":"tvhebdo.com","site_id":"cmt/CMT","site_name":"COUNTRY MUSIC TELEVISION","lang":"fr","sources":[]}
 {"channel":"CNBC.us","feed":"SD","site":"tvhebdo.com","site_id":"cnbc/CNBC","site_name":"CNBC","lang":"fr","sources":[]}
 {"channel":"CNNInternational.us","feed":"NorthAmerica","site":"tvhebdo.com","site_id":"cnn/CNN","site_name":"CNN","lang":"fr","sources":[]}
@@ -144396,7 +144396,7 @@
 {"channel":"MAtv.ca","feed":"SD","site":"tvhebdo.com","site_id":"vox/MATV","site_name":"MAMTL","lang":"fr","sources":[]}
 {"channel":"VisionTV.ca","feed":"SD","site":"tvhebdo.com","site_id":"vtv/VISION","site_name":"VISION","lang":"fr","sources":[]}
 {"channel":"WGNDT1.us","feed":"SD","site":"tvhebdo.com","site_id":"wgn9/WGN","site_name":"WGN TV 9","lang":"fr","sources":[]}
-{"channel":"WGNHD.us","feed":"SD","site":"tvhebdo.com","site_id":"wgn9/WGN9","site_name":"WGN9 HD","lang":"fr","sources":[]}
+{"channel":"WGNTV91.us","feed":"SD","site":"tvhebdo.com","site_id":"wgn9/WGN9","site_name":"WGN9 HD","lang":"fr","sources":[]}
 {"channel":"WildTV.ca","feed":"SD","site":"tvhebdo.com","site_id":"wild/WILD","site_name":"Wild","lang":"fr","sources":[]}
 {"channel":"WPIX71.us","feed":"HD","site":"tvhebdo.com","site_id":"wpix/WPIX","site_name":"WPIX","lang":"fr","sources":[]}
 {"channel":"WSBKTV381.us","feed":"HD","site":"tvhebdo.com","site_id":"wsbk/WSBK","site_name":"WSBK","lang":"fr","sources":[]}
@@ -173908,9 +173908,9 @@
 {"channel":"Fox.us","feed":"East","site":"tvtv.us","site_id":"10212","site_name":"Fox East","lang":"en","sources":[]}
 {"channel":"Galavision.us","feed":"East","site":"tvtv.us","site_id":"10222","site_name":"Galavisión Este","lang":"en","sources":[]}
 {"channel":"HBO.us","feed":"East","site":"tvtv.us","site_id":"10240","site_name":"HBO East","lang":"en","sources":[]}
-{"channel":"HBO2.us","feed":"East","site":"tvtv.us","site_id":"10241","site_name":"HBO2 East","lang":"en","sources":[]}
-{"channel":"HBO2.us","feed":"West","site":"tvtv.us","site_id":"10242","site_name":"HBO2 West","lang":"en","sources":[]}
-{"channel":"HBOSignature.us","feed":"East","site":"tvtv.us","site_id":"10243","site_name":"HBO Signature East","lang":"en","sources":[]}
+{"channel":"HBOHits.us","feed":"East","site":"tvtv.us","site_id":"10241","site_name":"HBO Hits East","lang":"en","sources":[]}
+{"channel":"HBOHits.us","feed":"West","site":"tvtv.us","site_id":"10242","site_name":"HBO Hits West","lang":"en","sources":[]}
+{"channel":"HBODrama.us","feed":"East","site":"tvtv.us","site_id":"10243","site_name":"HBO Drama East","lang":"en","sources":[]}
 {"channel":"HBO.us","feed":"West","site":"tvtv.us","site_id":"10244","site_name":"HBO West","lang":"en","sources":[]}
 {"channel":"ATNZoom.ca","feed":"SD","site":"tvtv.us","site_id":"10246","site_name":"ATN Zoom","lang":"en","sources":[]}
 {"channel":"HSN.us","feed":"East","site":"tvtv.us","site_id":"10269","site_name":"HSN","lang":"en","sources":[]}
@@ -173922,7 +173922,7 @@
 {"channel":"ETTVChina.tw","feed":"SD","site":"tvtv.us","site_id":"10488","site_name":"ETTV China","lang":"en","sources":[]}
 {"channel":"ArirangWorld.kr","feed":"SD","site":"tvtv.us","site_id":"10575","site_name":"Arirang World","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"tvtv.us","site_id":"10601","site_name":"KNXT (KNXT) Fresno, CA","lang":"en","sources":[]}
-{"channel":"CartoonNetwork.ca","feed":"SD","site":"tvtv.us","site_id":"10613","site_name":"Cartoon Network Canada","lang":"en","sources":[]}
+{"channel":"CartoonNetwork.ca","feed":"East","site":"tvtv.us","site_id":"10613","site_name":"Cartoon Network Canada","lang":"en","sources":[]}
 {"channel":"CBSSportsNetworkCanada.ca","feed":"SD","site":"tvtv.us","site_id":"10708","site_name":"CBS Sports Network Canada","lang":"en","sources":[]}
 {"channel":"AMItv.ca","feed":"SD","site":"tvtv.us","site_id":"10756","site_name":"AMI-tv","lang":"en","sources":[]}
 {"channel":"Lifetime.us","feed":"West","site":"tvtv.us","site_id":"10919","site_name":"Lifetime West","lang":"en","sources":[]}
@@ -174067,7 +174067,7 @@
 {"channel":"WNXYLD3.us","feed":"SD","site":"tvtv.us","site_id":"16458","site_name":"CGTN Español (WNXY-LD3) New York, NY","lang":"en","sources":[]}
 {"channel":"BETGospel.us","feed":"SD","site":"tvtv.us","site_id":"16484","site_name":"BET Gospel","lang":"en","sources":[]}
 {"channel":"Flix.us","feed":"West","site":"tvtv.us","site_id":"16575","site_name":"Flix West","lang":"en","sources":[]}
-{"channel":"HBOSignature.us","feed":"West","site":"tvtv.us","site_id":"16576","site_name":"HBO Signature West","lang":"en","sources":[]}
+{"channel":"HBODrama.us","feed":"West","site":"tvtv.us","site_id":"16576","site_name":"HBO Drama West","lang":"en","sources":[]}
 {"channel":"ShowtimeShowcase.us","feed":"West","site":"tvtv.us","site_id":"16584","site_name":"Showtime Showcase West","lang":"en","sources":[]}
 {"channel":"HBOFamily.us","feed":"East","site":"tvtv.us","site_id":"16585","site_name":"HBO Family East","lang":"en","sources":[]}
 {"channel":"JewelryTV.us","feed":"SD","site":"tvtv.us","site_id":"16604","site_name":"Jewelry TV","lang":"en","sources":[]}
@@ -174076,7 +174076,7 @@
 {"channel":"DestinationAmerica.us","feed":"SD","site":"tvtv.us","site_id":"16617","site_name":"Destination America","lang":"en","sources":[]}
 {"channel":"DiscoveryFamily.us","feed":"SD","site":"tvtv.us","site_id":"16618","site_name":"Discovery Family","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"tvtv.us","site_id":"16619","site_name":"HBO Family West","lang":"en","sources":[]}
-{"channel":"MoreMax.us","feed":"West","site":"tvtv.us","site_id":"16620","site_name":"MoreMax West","lang":"en","sources":[]}
+{"channel":"CinemaxHits.us","feed":"West","site":"tvtv.us","site_id":"16620","site_name":"Cinemax Hits West","lang":"en","sources":[]}
 {"channel":"WCBSTV21.us","feed":"HD","site":"tvtv.us","site_id":"16689","site_name":"CBS (WCBS-DT1) New York, NY","lang":"en","sources":[]}
 {"channel":"Pop.us","feed":"East","site":"tvtv.us","site_id":"16715","site_name":"Pop East","lang":"en","sources":[]}
 {"channel":"KTVPLD233.us","feed":"SD","site":"tvtv.us","site_id":"16718","site_name":"Shop LC (KTVP-LD3) Phoenix, AZ","lang":"en","sources":[]}
@@ -174154,10 +174154,10 @@
 {"channel":"Galavision.us","feed":"West","site":"tvtv.us","site_id":"18350","site_name":"Galavisión Oeste","lang":"en","sources":[]}
 {"channel":"HBOComedy.us","feed":"East","site":"tvtv.us","site_id":"18429","site_name":"HBO Comedy East","lang":"en","sources":[]}
 {"channel":"HBOComedy.us","feed":"West","site":"tvtv.us","site_id":"18430","site_name":"HBO Comedy West","lang":"en","sources":[]}
-{"channel":"HBOZone.us","feed":"East","site":"tvtv.us","site_id":"18431","site_name":"HBO Zone East","lang":"en","sources":[]}
-{"channel":"HBOZone.us","feed":"West","site":"tvtv.us","site_id":"18432","site_name":"HBO Zone West","lang":"en","sources":[]}
-{"channel":"ActionMax.us","feed":"East","site":"tvtv.us","site_id":"18433","site_name":"ActionMax East","lang":"en","sources":[]}
-{"channel":"ActionMax.us","feed":"West","site":"tvtv.us","site_id":"18434","site_name":"ActionMax West","lang":"en","sources":[]}
+{"channel":"HBOMovies.us","feed":"East","site":"tvtv.us","site_id":"18431","site_name":"HBO Movies East","lang":"en","sources":[]}
+{"channel":"HBOMovies.us","feed":"West","site":"tvtv.us","site_id":"18432","site_name":"HBO Movies West","lang":"en","sources":[]}
+{"channel":"CinemaxAction.us","feed":"East","site":"tvtv.us","site_id":"18433","site_name":"Cinemax Action East","lang":"en","sources":[]}
+{"channel":"CinemaxAction.us","feed":"West","site":"tvtv.us","site_id":"18434","site_name":"Cinemax Action West","lang":"en","sources":[]}
 {"channel":"ThrillerMax.us","feed":"East","site":"tvtv.us","site_id":"18435","site_name":"ThrillerMax East","lang":"en","sources":[]}
 {"channel":"ThrillerMax.us","feed":"West","site":"tvtv.us","site_id":"18436","site_name":"ThrillerMax West","lang":"en","sources":[]}
 {"channel":"LifetimeMovies.us","feed":"East","site":"tvtv.us","site_id":"18480","site_name":"LMN East","lang":"en","sources":[]}
@@ -174400,7 +174400,7 @@
 {"channel":"WISHTV82.us","feed":"SD","site":"tvtv.us","site_id":"25526","site_name":"GetTV (WISH-DT2) Indianapolis, IN","lang":"en","sources":[]}
 {"channel":"WISHTV83.us","feed":"SD","site":"tvtv.us","site_id":"25527","site_name":"Twist (WISH-DT3) Indianapolis, IN","lang":"en","sources":[]}
 {"channel":"ESPNDeportes.us","feed":"SD","site":"tvtv.us","site_id":"25595","site_name":"ESPN Deportes","lang":"en","sources":[]}
-{"channel":"5StarMax.us","feed":"East","site":"tvtv.us","site_id":"25620","site_name":"5 StarMax East","lang":"en","sources":[]}
+{"channel":"CinemaxClassics.us","feed":"East","site":"tvtv.us","site_id":"25620","site_name":"Cinemax Classics East","lang":"en","sources":[]}
 {"channel":"MovieMax.us","feed":"East","site":"tvtv.us","site_id":"25621","site_name":"MovieMax East","lang":"en","sources":[]}
 {"channel":"OuterMax.us","feed":"East","site":"tvtv.us","site_id":"25622","site_name":"OuterMax East","lang":"en","sources":[]}
 {"channel":"ATTSportsNetPittsburgh.us","feed":"SD","site":"tvtv.us","site_id":"26028","site_name":"AT&T SportsNet Pittsburgh","lang":"en","sources":[]}
@@ -174429,7 +174429,7 @@
 {"channel":"CNBCWorld.us","feed":"SD","site":"tvtv.us","site_id":"26849","site_name":"CNBC World","lang":"en","sources":[]}
 {"channel":"KSTRDT491.us","feed":"HD","site":"tvtv.us","site_id":"27421","site_name":"UniMas (KSTR-DT1) Dallas, TX","lang":"en","sources":[]}
 {"channel":"KDINTV111.us","feed":"HD","site":"tvtv.us","site_id":"27422","site_name":"PBS (KDIN-TV) Des Moines, IA","lang":"en","sources":[]}
-{"channel":"News12Conneticut.us","feed":"SD","site":"tvtv.us","site_id":"27512","site_name":"News12 Conneticut","lang":"en","sources":[]}
+{"channel":"News12Connecticut.us","feed":"SD","site":"tvtv.us","site_id":"27512","site_name":"News12 Conneticut","lang":"en","sources":[]}
 {"channel":"TheIsraeliNetwork.il","feed":"SD","site":"tvtv.us","site_id":"27549","site_name":"The Israeli Network","lang":"en","sources":[]}
 {"channel":"KIVITV61.us","feed":"HD","site":"tvtv.us","site_id":"28023","site_name":"ABC (KIVI-DT1) Boise, ID","lang":"en","sources":[]}
 {"channel":"KOLOTV81.us","feed":"HD","site":"tvtv.us","site_id":"28025","site_name":"ABC (KOLO-DT1) Reno, NV","lang":"en","sources":[]}
