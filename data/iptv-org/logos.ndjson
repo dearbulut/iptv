@@ -304,6 +304,7 @@
 {"channel":"5CruisingwithJaneMcDonald.us","feed":null,"in_use":true,"tags":[],"width":510,"height":156,"format":"PNG","url":"https://i.imgur.com/Cw6foyA.png"}
 {"channel":"5DestinationBritain.us","feed":null,"in_use":true,"tags":[],"width":512,"height":180,"format":"PNG","url":"https://i.imgur.com/pcfTefk.png"}
 {"channel":"5DiasTV.py","feed":null,"in_use":true,"tags":[],"width":512,"height":225,"format":"PNG","url":"https://i.imgur.com/AX25tmv.png"}
+{"channel":"5Drama.uk","feed":null,"in_use":true,"tags":[],"width":2799,"height":889,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg"}
 {"channel":"5Gold.il","feed":null,"in_use":true,"tags":[],"width":127,"height":60,"format":"PNG","url":"https://i.imgur.com/zFLRfXh.png"}
 {"channel":"5GPs.us","feed":null,"in_use":true,"tags":[],"width":480,"height":186,"format":"PNG","url":"https://i.imgur.com/xrK2M3o.png"}
 {"channel":"5Kanal.kz","feed":null,"in_use":true,"tags":[],"width":180,"height":40,"format":"PNG","url":"https://i.imgur.com/SyXVJdM.png"}
@@ -554,12 +555,11 @@
 {"channel":"ABC.us","feed":"KEROTV","in_use":true,"tags":[],"width":230,"height":130,"format":"PNG","url":"https://i.imgur.com/CMANZWk.png"}
 {"channel":"ABC.us","feed":"KETV","in_use":true,"tags":[],"width":190,"height":187,"format":"PNG","url":"https://i.imgur.com/CWZtYNi.png"}
 {"channel":"ABC.us","feed":"KEYTTV","in_use":true,"tags":[],"width":256,"height":256,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/en/f/fa/3_ABC_KEYT.png"}
-{"channel":"ABC.us","feed":"KHRR","in_use":true,"tags":[],"width":304,"height":329,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/en/1/1a/KGUN_ABC_9_Tucson.svg"}
+{"channel":"ABC.us","feed":"KGUNTV","in_use":true,"tags":[],"width":304,"height":329,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/en/1/1a/KGUN_ABC_9_Tucson.svg"}
 {"channel":"ABC.us","feed":"KIII","in_use":true,"tags":["square","red"],"width":1000,"height":1000,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/b/b2/KIII_3.svg"}
 {"channel":"ABC.us","feed":"KITV","in_use":true,"tags":[],"width":510,"height":139,"format":"PNG","url":"https://i.imgur.com/pj0O5nu.png"}
 {"channel":"ABC.us","feed":"KIVITV","in_use":true,"tags":[],"width":908,"height":338,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/3/3c/KIVI_ABC_6_Nampa.svg"}
 {"channel":"ABC.us","feed":"KIVITV","in_use":true,"tags":[],"width":307,"height":133,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e5/KIVI-TV_Idaho_News_6_logo.png"}
-{"channel":"ABC.us","feed":"KJZZTV","in_use":true,"tags":[],"width":1483,"height":1426,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/f/f8/KTVX2022LOGO.svg"}
 {"channel":"ABC.us","feed":"KMBCTV","in_use":true,"tags":[],"width":960,"height":855,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/KMBC_9_ABC.svg/960px-KMBC_9_ABC.svg.png"}
 {"channel":"ABC.us","feed":"KMCY","in_use":true,"tags":[],"width":240,"height":98,"format":"PNG","url":"https://i.imgur.com/hhivMav.png"}
 {"channel":"ABC.us","feed":"KMGHTV","in_use":true,"tags":[],"width":189,"height":122,"format":"PNG","url":"https://i.imgur.com/MWvoICD.png"}
@@ -592,6 +592,7 @@
 {"channel":"ABC.us","feed":"WDIODT","in_use":true,"tags":[],"width":512,"height":153,"format":"PNG","url":"https://i.imgur.com/ZQ5uRhr.png"}
 {"channel":"ABC.us","feed":"WEWSTV","in_use":true,"tags":[],"width":299,"height":296,"format":"PNG","url":"https://i.imgur.com/sUonBr6.png"}
 {"channel":"ABC.us","feed":"WFAA","in_use":true,"tags":[],"width":96,"height":47,"format":"PNG","url":"https://i.imgur.com/3dK1ocU.png"}
+{"channel":"ABC.us","feed":"WFTV","in_use":true,"tags":[],"width":1577,"height":417,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/2/29/WFTV_logo.svg"}
 {"channel":"ABC.us","feed":"WGNO","in_use":true,"tags":[],"width":188,"height":54,"format":"PNG","url":"https://i.imgur.com/EfUeE4c.png"}
 {"channel":"ABC.us","feed":"WJAR","in_use":true,"tags":[],"width":265,"height":61,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/d/dd/WJAR-DT2_Coastal_ABC_%282025%29.svg"}
 {"channel":"ABC.us","feed":"WJCL","in_use":true,"tags":[],"width":372,"height":261,"format":"PNG","url":"https://i.imgur.com/Q4B9h5L.png"}
@@ -602,19 +603,16 @@
 {"channel":"ABC.us","feed":"WMURTV","in_use":true,"tags":[],"width":306,"height":122,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/b/b2/WMUR_9_%282014%2C_with_2021_ABC_logo%29.svg"}
 {"channel":"ABC.us","feed":"WMYD","in_use":true,"tags":[],"width":214,"height":179,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/3/37/WXYZ-TV_logo.svg"}
 {"channel":"ABC.us","feed":"WPBF","in_use":true,"tags":[],"width":400,"height":134,"format":"PNG","url":"https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/htv_default_image/wpbf/logo.png"}
-{"channel":"ABC.us","feed":"WPIX","in_use":true,"tags":[],"width":265,"height":194,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/a/a3/WABC_TV_New_2021.svg"}
-{"channel":"ABC.us","feed":"WRBW","in_use":true,"tags":[],"width":1577,"height":417,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/2/29/WFTV_logo.svg"}
 {"channel":"ABC.us","feed":"WSBTV","in_use":true,"tags":[],"width":242,"height":100,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/3/38/WSB-TV_2_logo.png"}
 {"channel":"ABC.us","feed":"WSVN","in_use":true,"tags":[],"width":960,"height":320,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/WSVN-WDFL_ABC_Miami_%282025%29.svg/960px-WSVN-WDFL_ABC_Miami_%282025%29.svg.png"}
 {"channel":"ABC.us","feed":"WSYX","in_use":true,"tags":[],"width":358,"height":248,"format":"PNG","url":"https://i.imgur.com/Lv6HuCT.png"}
+{"channel":"ABC.us","feed":"WSYX","in_use":true,"tags":[],"width":272,"height":180,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e8/WSYX2021.svg"}
 {"channel":"ABC.us","feed":"WTAETV","in_use":true,"tags":["color"],"width":422,"height":341,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/9/97/WTAE-TV_logo_2022.svg"}
 {"channel":"ABC.us","feed":"WTTO","in_use":true,"tags":[],"width":1274,"height":878,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/f/f3/ABC_3340_logo_2020s.svg"}
 {"channel":"ABC.us","feed":"WTVA","in_use":true,"tags":[],"width":150,"height":62,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/0/09/WTVA9-2.png"}
 {"channel":"ABC.us","feed":"WTVQDT","in_use":true,"tags":[],"width":132,"height":88,"format":"PNG","url":"https://i.imgur.com/XIoBeja.png"}
 {"channel":"ABC.us","feed":"WVEC","in_use":true,"tags":[],"width":64,"height":47,"format":"PNG","url":"https://i.imgur.com/py4bBTS.png"}
-{"channel":"ABC.us","feed":"WWHO","in_use":true,"tags":[],"width":272,"height":180,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e8/WSYX2021.svg"}
 {"channel":"ABC.us","feed":"WWSB","in_use":true,"tags":[],"width":104,"height":96,"format":"PNG","url":"https://i.imgur.com/C6WKJwu.png"}
-{"channel":"ABC.us","feed":"WXFTDT","in_use":true,"tags":[],"width":265,"height":194,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/a/a3/WABC_TV_New_2021.svg"}
 {"channel":"ABC.us","feed":"WXYZTV","in_use":true,"tags":[],"width":161,"height":81,"format":"PNG","url":"https://ewscripps.brightspotcdn.com/f7/ba/53c4c0b14d649fb08d19e76d3fc2/main-logo.png"}
 {"channel":"ABC.us","feed":"WZZM","in_use":true,"tags":[],"width":120,"height":47,"format":"PNG","url":"https://i.imgur.com/SkHxsJG.png"}
 {"channel":"ABCAmbaTV.cm","feed":null,"in_use":true,"tags":[],"width":512,"height":362,"format":"JPEG","url":"https://i.imgur.com/cpOgAoV.jpg"}
@@ -6916,7 +6914,6 @@
 {"channel":"Citytv.ca","feed":"CKPGTV","in_use":true,"tags":[],"width":128,"height":48,"format":"PNG","url":"https://i.imgur.com/pex7BP4.png"}
 {"channel":"Citytv.ca","feed":"CKSADT","in_use":true,"tags":[],"width":512,"height":148,"format":"PNG","url":"https://i.imgur.com/NkXMeU1.png"}
 {"channel":"Citytv.ca","feed":"CKSADT","in_use":true,"tags":[],"width":512,"height":148,"format":"PNG","url":"https://i.imgur.com/Q0TIiI4.png"}
-{"channel":"Citytv.ca","feed":"CKSATV","in_use":true,"tags":[],"width":512,"height":148,"format":"PNG","url":"https://i.imgur.com/Q0TIiI4.png"}
 {"channel":"Citytv.ca","feed":null,"in_use":true,"tags":[],"width":610,"height":205,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/9/9e/Citytv_logo.svg"}
 {"channel":"Citytv.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":324,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Citytv_logo.svg/960px-Citytv_logo.svg.png"}
 {"channel":"CityTV.hu","feed":null,"in_use":true,"tags":[],"width":144,"height":61,"format":"PNG","url":"https://i.imgur.com/u0AKhzj.png"}
@@ -7468,6 +7465,7 @@
 {"channel":"ComedyCentralAnimation.us","feed":null,"in_use":true,"tags":[],"width":488,"height":124,"format":"PNG","url":"https://i.imgur.com/uENch0P.png"}
 {"channel":"ComedyCentralAsia.us","feed":null,"in_use":true,"tags":[],"width":960,"height":332,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png"}
 {"channel":"ComedyCentralBrasil.br","feed":null,"in_use":true,"tags":[],"width":752,"height":259,"format":"PNG","url":"https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png"}
+{"channel":"ComedyCentralBrasil.br","feed":null,"in_use":true,"tags":[],"width":960,"height":332,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png"}
 {"channel":"ComedyCentralenEspanol.us","feed":null,"in_use":true,"tags":[],"width":310,"height":178,"format":"PNG","url":"https://i.imgur.com/6xTD3G8.png"}
 {"channel":"ComedyCentralExtra.ie","feed":null,"in_use":true,"tags":[],"width":377,"height":512,"format":"PNG","url":"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1813.png"}
 {"channel":"ComedyCentralExtra.nl","feed":null,"in_use":true,"tags":[],"width":690,"height":1000,"format":"PNG","url":"https://i.imgur.com/TO7UfUU.png"}
@@ -10596,9 +10594,9 @@
 {"channel":"FanDuelSportsNetworkSouthGeorgia.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
 {"channel":"FanDuelSportsNetworkSouthKentucky.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
 {"channel":"FanDuelSportsNetworkSouthMississippi.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
-{"channel":"FanDuelSportsNetworkSouthNorthCarolinas.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
+{"channel":"FanDuelSportsNetworkSouthNorthCarolina.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
 {"channel":"FanDuelSportsNetworkSouthPlus.us","feed":null,"in_use":true,"tags":[],"width":512,"height":458,"format":"PNG","url":"https://i.imgur.com/kD4PYYB.png"}
-{"channel":"FanDuelSportsNetworkSouthSouthCarolinas.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
+{"channel":"FanDuelSportsNetworkSouthSouthCarolina.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
 {"channel":"FanDuelSportsNetworkSouthTennessee.us","feed":null,"in_use":true,"tags":[],"width":800,"height":450,"format":"PNG","url":"https://i.imgur.com/HE0h13u.png"}
 {"channel":"FanDuelSportsNetworkSouthwest.us","feed":null,"in_use":true,"tags":[],"width":512,"height":367,"format":"PNG","url":"https://i.imgur.com/fuGKMAP.png"}
 {"channel":"FanDuelSportsNetworkSouthwestArkansas.us","feed":null,"in_use":true,"tags":[],"width":512,"height":367,"format":"PNG","url":"https://i.imgur.com/7kdTMgW.png"}
@@ -11163,7 +11161,6 @@
 {"channel":"Fox.us","feed":"WBKO","in_use":true,"tags":[],"width":501,"height":348,"format":"PNG","url":"https://i.imgur.com/ZhN51Fb.png"}
 {"channel":"Fox.us","feed":"WCAV","in_use":true,"tags":[],"width":211,"height":119,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/0/06/WAHU_FOX27.png"}
 {"channel":"Fox.us","feed":"WDAFTV","in_use":true,"tags":["horizontal","color"],"width":265,"height":75,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/7/7b/WDAF_Fox_4_%282025%29.svg"}
-{"channel":"Fox.us","feed":"WDCA","in_use":true,"tags":[],"width":347,"height":225,"format":"PNG","url":"https://i.imgur.com/Yc30icu.png"}
 {"channel":"Fox.us","feed":"WEVVTV","in_use":true,"tags":[],"width":191,"height":51,"format":"PNG","url":"https://i.imgur.com/EQzjMgu.png"}
 {"channel":"Fox.us","feed":"WFOXTV","in_use":true,"tags":[],"width":512,"height":207,"format":"PNG","url":"https://i.imgur.com/tyEvEtW.png"}
 {"channel":"Fox.us","feed":"WHBQTV","in_use":true,"tags":["horizontal","color"],"width":210,"height":59,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/4/4a/WHBQ_%282015%29.svg"}
@@ -11528,7 +11525,6 @@
 {"channel":"FXLife.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":435,"format":"PNG","url":"https://i.imgur.com/VLv4r50.png"}
 {"channel":"FXMiddleEast.us","feed":null,"in_use":true,"tags":[],"width":126,"height":80,"format":"PNG","url":"https://i.imgur.com/AKsg0q3.png"}
 {"channel":"FXMLatinAmerica.us","feed":null,"in_use":true,"tags":[],"width":152,"height":72,"format":"PNG","url":"https://i.imgur.com/7dyLCv4.png"}
-{"channel":"FXMovieChannel.us","feed":null,"in_use":true,"tags":[],"width":960,"height":413,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/FX_Movies_logo.svg/960px-FX_Movies_logo.svg.png"}
 {"channel":"FXMovieChannel.us","feed":null,"in_use":true,"tags":[],"width":960,"height":495,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/FXM_Logo.svg/960px-FXM_Logo.svg.png"}
 {"channel":"FXX.ca","feed":null,"in_use":true,"tags":[],"width":960,"height":767,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png"}
 {"channel":"FXX.us","feed":null,"in_use":true,"tags":[],"width":1409,"height":516,"format":"PNG","url":"https://i.ibb.co/Q7jLGRLN/IMG-2452.png"}
@@ -19310,7 +19306,6 @@
 {"channel":"NBC.us","feed":"KHNL","in_use":true,"tags":[],"width":462,"height":95,"format":"PNG","url":"https://i.imgur.com/gPdv36O.png"}
 {"channel":"NBC.us","feed":"KINGTV","in_use":true,"tags":[],"width":128,"height":47,"format":"PNG","url":"https://i.imgur.com/fTRLwhP.png"}
 {"channel":"NBC.us","feed":"KMCITV","in_use":true,"tags":[],"width":191,"height":191,"format":"PNG","url":"https://i.imgur.com/QMMdGGd.png"}
-{"channel":"NBC.us","feed":"KONG","in_use":true,"tags":[],"width":132,"height":49,"format":"PNG","url":"https://i.imgur.com/C0g6Ala.png"}
 {"channel":"NBC.us","feed":"KPLRTV","in_use":true,"tags":[],"width":463,"height":236,"format":"JPEG","url":"https://www.nexstar.tv/wp-content/uploads/2019/06/stLouis_kplr.jpg"}
 {"channel":"NBC.us","feed":"KSDK","in_use":true,"tags":[],"width":960,"height":851,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/KSDK_5_On_Your_Side_logo.svg/960px-KSDK_5_On_Your_Side_logo.svg.png"}
 {"channel":"NBC.us","feed":"KSEE","in_use":true,"tags":[],"width":130,"height":47,"format":"PNG","url":"https://i.imgur.com/Ct2Mgp3.png"}
@@ -19533,6 +19528,7 @@
 {"channel":"NepalNetworkTV.np","feed":null,"in_use":true,"tags":[],"width":240,"height":240,"format":"JPEG","url":"https://i.imgur.com/ylp4qvw.jpeg"}
 {"channel":"NepalTelevision.np","feed":"HD","in_use":true,"tags":[],"width":1009,"height":504,"format":"PNG","url":"https://i.ibb.co/dJPqP0Nb/ntv-hd.png"}
 {"channel":"NepalTelevision.np","feed":null,"in_use":true,"tags":[],"width":251,"height":324,"format":"PNG","url":"https://i.imgur.com/y3qhVcT.png"}
+{"channel":"NERYTV.br","feed":null,"in_use":true,"tags":[],"width":204,"height":204,"format":"PNG","url":"https://nerytv.pages.dev/logo.png"}
 {"channel":"NeshaminySchoolDistrctTV.us","feed":null,"in_use":true,"tags":[],"width":143,"height":150,"format":"PNG","url":"https://i.imgur.com/lZiTWwF.png"}
 {"channel":"NesihaTV.et","feed":null,"in_use":true,"tags":[],"width":121,"height":97,"format":"PNG","url":"https://i.imgur.com/rqEyzjE.png"}
 {"channel":"NESN.us","feed":null,"in_use":true,"tags":[],"width":224,"height":174,"format":"PNG","url":"https://i.imgur.com/Lv1bUG5.png"}
@@ -20454,6 +20450,7 @@
 {"channel":"Novocomedy.fr","feed":null,"in_use":true,"tags":[],"width":1490,"height":159,"format":"PNG","url":"https://novocomedy.com/wp-content/uploads/LogoNovocomedy.png"}
 {"channel":"NovoeRadio.ru","feed":null,"in_use":true,"tags":[],"width":512,"height":125,"format":"PNG","url":"https://i.imgur.com/AsMjZ51.png"}
 {"channel":"Novoetelevidenie.kz","feed":null,"in_use":true,"tags":[],"width":360,"height":496,"format":"PNG","url":"https://i.imgur.com/mmKWrWs.png"}
+{"channel":"Novogodni.ru","feed":null,"in_use":true,"tags":[],"width":640,"height":640,"format":"PNG","url":"https://i.ibb.co/7xKgpcS6/IMG-2260.png"}
 {"channel":"NovorossiyaTV.ru","feed":null,"in_use":true,"tags":[],"width":276,"height":45,"format":"PNG","url":"https://i.imgur.com/ijmf0bV.png"}
 {"channel":"NovosadskaTV.rs","feed":null,"in_use":true,"tags":[],"width":512,"height":106,"format":"PNG","url":"https://i.imgur.com/s0SCAeV.png"}
 {"channel":"NovosilkyTV.ua","feed":null,"in_use":true,"tags":[],"width":640,"height":640,"format":"JPEG","url":"https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg"}
@@ -26167,6 +26164,7 @@
 {"channel":"ScottsdaleChannel11.us","feed":null,"in_use":true,"tags":[],"width":225,"height":122,"format":"PNG","url":"https://i.imgur.com/lfE6Q9i.png"}
 {"channel":"SCPTV.us","feed":null,"in_use":true,"tags":[],"width":512,"height":155,"format":"PNG","url":"https://i.imgur.com/G5i7kcP.png"}
 {"channel":"Scream.ru","feed":null,"in_use":true,"tags":[],"width":239,"height":138,"format":"PNG","url":"https://ip.ontivi.net/img/scream.png"}
+{"channel":"ScreamboxTV.us","feed":null,"in_use":true,"tags":[],"width":717,"height":290,"format":"PNG","url":"https://i.imgur.com/MghRT59.png"}
 {"channel":"ScreamFactoryTV.us","feed":null,"in_use":true,"tags":[],"width":493,"height":511,"format":"PNG","url":"https://i.imgur.com/9IsBu9m.png"}
 {"channel":"Screamfest.us","feed":null,"in_use":true,"tags":[],"width":300,"height":66,"format":"PNG","url":"https://i.imgur.com/bZstXT1.png"}
 {"channel":"ScreamIN.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":181,"format":"PNG","url":"https://i.imgur.com/tGmKbil.png"}
@@ -33372,14 +33370,11 @@
 {"channel":"UniMas.us","feed":"KFTRDT","in_use":true,"tags":[],"width":96,"height":96,"format":"PNG","url":"https://i.imgur.com/e3Z2wzG.png"}
 {"channel":"UniMas.us","feed":"KFTUDT","in_use":true,"tags":[],"width":98,"height":99,"format":"PNG","url":"https://i.imgur.com/GATw1kK.png"}
 {"channel":"UniMas.us","feed":"KSTRDT","in_use":true,"tags":[],"width":132,"height":80,"format":"PNG","url":"https://i.imgur.com/LglifeO.png"}
-{"channel":"UniMas.us","feed":"KTVWDT","in_use":true,"tags":[],"width":111,"height":99,"format":"PNG","url":"https://i.imgur.com/xgUiynQ.png"}
 {"channel":"UniMas.us","feed":"KUOK","in_use":true,"tags":[],"width":0,"height":0,"format":"PNG","url":"https://seeklogo.com/images/U/unimas-logo-BB80394EED-seeklogo.com.png"}
-{"channel":"UniMas.us","feed":"KUVNDT","in_use":true,"tags":[],"width":131,"height":32,"format":"PNG","url":"https://i.imgur.com/PGJOFD4.png"}
 {"channel":"UniMas.us","feed":null,"in_use":true,"tags":[],"width":960,"height":242,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png"}
 {"channel":"UniMas.us","feed":"WAMIDT","in_use":true,"tags":[],"width":350,"height":138,"format":"PNG","url":"https://i.imgur.com/UpnzXnr.png"}
 {"channel":"UniMas.us","feed":"WFUTDT","in_use":true,"tags":[],"width":960,"height":379,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/WFUT-DT_(2021).svg/960px-WFUT-DT_(2021).svg.png"}
 {"channel":"UniMas.us","feed":"WUTFTV","in_use":true,"tags":[],"width":128,"height":99,"format":"PNG","url":"https://i.imgur.com/nYOHs35.png"}
-{"channel":"UniMas.us","feed":"WXTVDT","in_use":true,"tags":[],"width":130,"height":84,"format":"PNG","url":"https://i.imgur.com/Q7xrM2w.png"}
 {"channel":"UnimaxTV.ec","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/8kLYMBa.jpg"}
 {"channel":"UniNettunoUniversityTV.it","feed":null,"in_use":true,"tags":[],"width":348,"height":70,"format":"PNG","url":"https://i.imgur.com/c9So8nf.png"}
 {"channel":"Uninter1.br","feed":null,"in_use":true,"tags":[],"width":120,"height":96,"format":"PNG","url":"https://i.imgur.com/MNCSx0a.png"}
