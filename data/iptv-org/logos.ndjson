@@ -5466,6 +5466,7 @@
 {"channel":"CanalPlusSport1.fi","feed":null,"in_use":false,"tags":[],"width":797,"height":100,"format":"SVG","url":"https://static.wikia.nocookie.net/logopedia/images/d/db/Canal%2B_Sport_1.svg"}
 {"channel":"CanalPlusSport1.fr","feed":null,"in_use":true,"tags":[],"width":288,"height":113,"format":"PNG","url":"https://i.imgur.com/Said4EJ.png"}
 {"channel":"CanalPlusSport1.se","feed":null,"in_use":false,"tags":[],"width":797,"height":100,"format":"PNG","url":"https://i.imgur.com/nuVSNEy.png"}
+{"channel":"CanalPlusSport2.cz","feed":"HD","in_use":true,"tags":[],"width":983,"height":450,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/4/40/Canal%2B_Sport_2_PL.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original"}
 {"channel":"CanalPlusSport2.fr","feed":null,"in_use":true,"tags":[],"width":512,"height":237,"format":"PNG","url":"https://i.imgur.com/Aq2hnUj.png"}
 {"channel":"CanalPlusSport2.pl","feed":null,"in_use":true,"tags":[],"width":512,"height":237,"format":"PNG","url":"https://i.imgur.com/Aq2hnUj.png"}
 {"channel":"CanalPlusSport2.se","feed":null,"in_use":false,"tags":[],"width":797,"height":100,"format":"PNG","url":"https://i.imgur.com/3QirJD7.png"}
@@ -5964,7 +5965,6 @@
 {"channel":"CBS.us","feed":"WAFB","in_use":true,"tags":["horizontal","color"],"width":247,"height":74,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/en/2/2e/WAFB_2024_Logo.svg"}
 {"channel":"CBS.us","feed":"WAGMTV","in_use":true,"tags":[],"width":500,"height":530,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/WAGM-TV_logo.svg/500px-WAGM-TV_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"}
 {"channel":"CBS.us","feed":"WAKA","in_use":true,"tags":[],"width":960,"height":960,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/WAKA_2023.svg/960px-WAKA_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"}
-{"channel":"CBS.us","feed":"WANF","in_use":true,"tags":[],"width":208,"height":136,"format":"PNG","url":"https://i.imgur.com/1yYlLZg.png"}
 {"channel":"CBS.us","feed":"WBNGTV","in_use":true,"tags":[],"width":500,"height":552,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/WBNG-TV_%282016%29.svg/500px-WBNG-TV_%282016%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"}
 {"channel":"CBS.us","feed":"WBNSTV","in_use":true,"tags":[],"width":48,"height":47,"format":"PNG","url":"https://i.imgur.com/S5Hqowu.png"}
 {"channel":"CBS.us","feed":"WBOCTV","in_use":true,"tags":[],"width":1493,"height":575,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/e/e6/WBOC_Logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"}
@@ -16804,7 +16804,6 @@
 {"channel":"LuzNacienteTV.cr","feed":null,"in_use":true,"tags":[],"width":512,"height":499,"format":"PNG","url":"https://i.imgur.com/GC2lubh.png"}
 {"channel":"LuzTV.mz","feed":null,"in_use":true,"tags":[],"width":123,"height":94,"format":"PNG","url":"https://i.imgur.com/3kuZ6Vb.png"}
 {"channel":"LuzTVInternacional.ve","feed":null,"in_use":true,"tags":[],"width":512,"height":457,"format":"PNG","url":"https://i.imgur.com/sC8p438.png"}
-{"channel":"LVM.do","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"PNG","url":"https://images-na.ssl-images-amazon.com/images/I/814AENk%2BEaL.png"}
 {"channel":"LVPRadioTV.ni","feed":null,"in_use":true,"tags":[],"width":150,"height":150,"format":"PNG","url":"https://i.imgur.com/9kAkCtm.png"}
 {"channel":"LWDTV.us","feed":null,"in_use":true,"tags":[],"width":314,"height":314,"format":"PNG","url":"https://i.imgur.com/wwppGd0.png"}
 {"channel":"LychnosTV.gr","feed":null,"in_use":true,"tags":[],"width":150,"height":105,"format":"PNG","url":"https://i.ibb.co/pJbKsVm/Lychnos-Tv-live-vipotv-greece.png"}
@@ -25466,6 +25465,9 @@
 {"channel":"RTVDrenthe.nl","feed":null,"in_use":true,"tags":[],"width":410,"height":318,"format":"PNG","url":"https://i.imgur.com/UBQCjnG.png"}
 {"channel":"RTVDukagjini.xk","feed":null,"in_use":true,"tags":[],"width":182,"height":190,"format":"PNG","url":"https://i.imgur.com/AIOLG8v.png"}
 {"channel":"RTVECC.cd","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/ltZtmTJ.jpeg"}
+{"channel":"RTVECocina.es","feed":null,"in_use":true,"tags":[],"width":651,"height":372,"format":"PNG","url":"https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png"}
+{"channel":"RTVELaModerna.es","feed":null,"in_use":true,"tags":[],"width":476,"height":476,"format":"PNG","url":"https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png"}
+{"channel":"RTVELaPromesa.es","feed":null,"in_use":true,"tags":[],"width":764,"height":248,"format":"PNG","url":"https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png"}
 {"channel":"RTVELaRevuelta.es","feed":null,"in_use":true,"tags":[],"width":512,"height":599,"format":"PNG","url":"https://img.rtve.es/p/1000646/logo/?w=512"}
 {"channel":"RTVElDiario.pe","feed":null,"in_use":true,"tags":[],"width":291,"height":291,"format":"JPEG","url":"https://i.imgur.com/leAcl1p.jpeg"}
 {"channel":"RTVElVendrell.es","feed":null,"in_use":true,"tags":[],"width":138,"height":83,"format":"PNG","url":"https://i.imgur.com/x9CgczD.png"}
@@ -25473,6 +25475,8 @@
 {"channel":"RTVEPlayevent2.es","feed":null,"in_use":true,"tags":[],"width":500,"height":500,"format":"JPEG","url":"https://i.imgur.com/1KmHTlx.jpeg"}
 {"channel":"RTVEPlayevent3.es","feed":null,"in_use":true,"tags":[],"width":500,"height":500,"format":"JPEG","url":"https://i.imgur.com/1KmHTlx.jpeg"}
 {"channel":"RTVEPlayevent4.es","feed":null,"in_use":true,"tags":[],"width":500,"height":500,"format":"JPEG","url":"https://i.imgur.com/1KmHTlx.jpeg"}
+{"channel":"RTVESaberyGanar.es","feed":null,"in_use":true,"tags":[],"width":476,"height":476,"format":"PNG","url":"https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png"}
+{"channel":"RTVESomosCine.es","feed":null,"in_use":true,"tags":[],"width":740,"height":248,"format":"PNG","url":"https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png"}
 {"channel":"RTVEume.es","feed":null,"in_use":true,"tags":[],"width":150,"height":150,"format":"PNG","url":"https://i.imgur.com/ZZs5aOC.png"}
 {"channel":"RTVFocusTV.nl","feed":null,"in_use":true,"tags":[],"width":50,"height":50,"format":"PNG","url":"https://i.imgur.com/QBf49f8.png"}
 {"channel":"RTVFontana.xk","feed":null,"in_use":true,"tags":[],"width":512,"height":512,"format":"JPEG","url":"https://i.imgur.com/cRnz7sw.jpeg"}
@@ -27602,7 +27606,7 @@
 {"channel":"Soyuz.ru","feed":null,"in_use":true,"tags":[],"width":277,"height":267,"format":"PNG","url":"https://i.imgur.com/w3OewHc.png"}
 {"channel":"Soyuzny.ru","feed":null,"in_use":true,"tags":[],"width":1024,"height":576,"format":"PNG","url":"https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png"}
 {"channel":"SozcuTV.tr","feed":null,"in_use":true,"tags":[],"width":320,"height":213,"format":"PNG","url":"https://i.imgur.com/BxpdvsG.png"}
-{"channel":"Space.ar","feed":null,"in_use":true,"tags":[],"width":620,"height":620,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/3/39/Space_logo_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"}
+{"channel":"Space.ar","feed":null,"in_use":false,"tags":[],"width":620,"height":620,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/3/39/Space_logo_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"}
 {"channel":"Space.ar","feed":null,"in_use":true,"tags":[],"width":960,"height":219,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png"}
 {"channel":"Space4KTV.np","feed":null,"in_use":true,"tags":[],"width":127,"height":100,"format":"PNG","url":"https://i.imgur.com/VuvXmoA.png"}
 {"channel":"SpaceChannel.us","feed":null,"in_use":true,"tags":[],"width":489,"height":246,"format":"PNG","url":"https://i.imgur.com/zofc9UJ.png"}
@@ -28284,6 +28288,14 @@
 {"channel":"StarzEncoreWesterns.us","feed":null,"in_use":true,"tags":[],"width":960,"height":169,"format":"PNG","url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Starz_Encore_Westerns_Logo_2022.svg/960px-Starz_Encore_Westerns_Logo_2022.svg.png"}
 {"channel":"StarzInBlack.us","feed":null,"in_use":true,"tags":[],"width":100,"height":35,"format":"PNG","url":"https://i.imgur.com/g51a2le.png"}
 {"channel":"StarzKidsFamily.us","feed":null,"in_use":true,"tags":[],"width":248,"height":220,"format":"PNG","url":"https://i.imgur.com/eE9FzEP.png"}
+{"channel":"StarzplayAction.ae","feed":null,"in_use":true,"tags":[],"width":616,"height":165,"format":"PNG","url":"https://mena-img-cdn-lb.aws.playco.com/livechannels/STARZPLAYACTIONY2023M/STARZPLAYACTIONY2023M-title-logo-en.png"}
+{"channel":"StarzplayComedy.ae","feed":null,"in_use":true,"tags":[],"width":804,"height":360,"format":"SVG","url":"https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplaycomedy/active/c22c35132e0248abc7b9d7f7237c8bf1.svg"}
+{"channel":"StarzplayCricket.ae","feed":null,"in_use":true,"tags":[],"width":616,"height":163,"format":"PNG","url":"https://mena-img-cdn-lb.aws.playco.com/criclife/CRICLIVE1Y2021M/CRICLIVE1Y2021M-title-logo-en.png"}
+{"channel":"StarzplayMovies.ae","feed":null,"in_use":true,"tags":[],"width":616,"height":165,"format":"PNG","url":"https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODSTARZPLAYMOVIEY2026M/AVODSTARZPLAYMOVIEY2026M-title-logo-en.png"}
+{"channel":"StarzplaySeries.ae","feed":null,"in_use":true,"tags":[],"width":804,"height":360,"format":"SVG","url":"https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplayseries/active/59bedaa3fc8514753e68827418d5afba.svg"}
+{"channel":"StarzplaySports1.ae","feed":null,"in_use":true,"tags":[],"width":224,"height":150,"format":"PNG","url":"https://cablevision.com.lb/Content/uploads/Channel/1788335085.png"}
+{"channel":"StarzplaySports2.ae","feed":null,"in_use":true,"tags":[],"width":224,"height":150,"format":"PNG","url":"https://cablevision.com.lb/Content/uploads/Channel/1788335118.png"}
+{"channel":"StarzplaySports3.ae","feed":null,"in_use":true,"tags":[],"width":224,"height":150,"format":"PNG","url":"https://cablevision.com.lb/Content/uploads/Channel/1788335150.png"}
 {"channel":"STATV.kr","feed":null,"in_use":true,"tags":[],"width":102,"height":40,"format":"PNG","url":"https://i.imgur.com/Ou8Nxxq.png"}
 {"channel":"STB.kr","feed":null,"in_use":true,"tags":[],"width":348,"height":272,"format":"PNG","url":"https://i.imgur.com/MTGJD0m.png"}
 {"channel":"STB.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":446,"format":"PNG","url":"https://i.imgur.com/DCbfsyW.png"}
@@ -30374,6 +30386,7 @@
 {"channel":"TheMillers.se","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"PNG","url":"https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoPNG_1776168453662.png"}
 {"channel":"TheMillers.se","feed":null,"in_use":true,"tags":[],"width":576,"height":288,"format":"SVG","url":"https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoSVG_1776168453662.svg"}
 {"channel":"TheMontereyChannel.us","feed":null,"in_use":true,"tags":[],"width":272,"height":143,"format":"PNG","url":"https://i.imgur.com/400m3ow.png"}
+{"channel":"TheMorningShowTV.mt","feed":null,"in_use":true,"tags":[],"width":1024,"height":1023,"format":"JPEG","url":"https://scontent.fmla1-2.fna.fbcdn.net/v/t39.30808-6/961620654_122225039468466635_7745094857145137528_n.avif?stp=cp6_dst-jpg_tt6&cstp=mx1024x1023&ctp=s1024x1023&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=PLIgFeuqP7QQ7kNvwEWuKFA&_nc_oc=Adrxdj_1bD5tqYFj28jTiNFPzNDA-BLBuphEqGQRH57g3Nv7w9PKic2f0NMwDt880Ck&_nc_zt=23&_nc_ht=scontent.fmla1-2.fna&_nc_gid=YlrR6o7j-1p55wMDjFruTQ&_nc_ss=7b3a8&oh=00_AQbIK_9Z66INPwteRgiKgWddwrFkwqyY8OAwQoaQuuwEOA&oe=6B3AB018"}
 {"channel":"TheMovie.kr","feed":null,"in_use":true,"tags":[],"width":151,"height":66,"format":"PNG","url":"https://i.imgur.com/Rsunizo.png"}
 {"channel":"TheMovieChannel.us","feed":null,"in_use":true,"tags":[],"width":3200,"height":2400,"format":"PNG","url":"https://i.imgur.com/kvypSE7.png"}
 {"channel":"TheMovieChannel.us","feed":null,"in_use":true,"tags":[],"width":960,"height":351,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png"}
@@ -33728,6 +33741,7 @@
 {"channel":"VaticanNewsItaliano.va","feed":null,"in_use":true,"tags":[],"width":176,"height":176,"format":"JPEG","url":"https://i.imgur.com/4kSW6RM.jpg"}
 {"channel":"VaticanNewsPortugues.va","feed":null,"in_use":true,"tags":[],"width":176,"height":176,"format":"JPEG","url":"https://i.imgur.com/4kSW6RM.jpg"}
 {"channel":"VatiLao.la","feed":null,"in_use":true,"tags":[],"width":256,"height":107,"format":"PNG","url":"https://i.imgur.com/NwxXABV.png"}
+{"channel":"VatraTV.ro","feed":null,"in_use":false,"tags":[],"width":843,"height":843,"format":"WebP","url":"https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-6/909694442_1831124482172376_1322832815072097394_n.avif?stp=dst-webp_p843x403_q70&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2db13d&_nc_ohc=MdKC5MvLvpcQ7kNvwGv-5I_&_nc_oc=Adp_2K8-oe__f8Gi_Xf2OFDmk0bmxSMW_Zb8eva8a2TrnmJK_g3OKPHxD5J-dhX1kKQ&_nc_zt=23&_nc_ht=scontent.fotp3-2.fna&_nc_gid=7CO8l0WdaG1hHEx8YiL6Wg&_nc_ss=7b389&oh=00_AQYXMsryGkJN6mxZjGkyI_1cqih3MP71Q5ty1KwQaRfSdw&oe=6B3B06D6"}
 {"channel":"Vavoom.rs","feed":null,"in_use":true,"tags":[],"width":512,"height":167,"format":"PNG","url":"https://i.imgur.com/Qy6SXkm.png"}
 {"channel":"VavTV.tr","feed":null,"in_use":true,"tags":[],"width":160,"height":68,"format":"PNG","url":"https://i.imgur.com/jw0gB8L.png"}
 {"channel":"Vayasemanita.us","feed":null,"in_use":true,"tags":[],"width":414,"height":186,"format":"PNG","url":"https://i.imgur.com/0bCLNUG.png"}
@@ -35954,8 +35968,8 @@
 {"channel":"ZemedTV.us","feed":null,"in_use":true,"tags":[],"width":200,"height":150,"format":"PNG","url":"https://i.imgur.com/td4pQ1C.png"}
 {"channel":"ZemgalesTV.lv","feed":null,"in_use":true,"tags":[],"width":130,"height":130,"format":"PNG","url":"https://i.imgur.com/BGF4Fgi.png"}
 {"channel":"Zenebutik.hu","feed":null,"in_use":true,"tags":[],"width":512,"height":180,"format":"PNG","url":"https://i.imgur.com/xGUlF78.png"}
-{"channel":"zenith.fr","feed":null,"in_use":true,"tags":[],"width":7621,"height":5000,"format":"PNG","url":"https://znth.tv/images/logo.png"}
 {"channel":"ZenLIFEbyStingray.ca","feed":null,"in_use":true,"tags":[],"width":1457,"height":368,"format":"SVG","url":"https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg"}
+{"channel":"zenth.fr","feed":null,"in_use":true,"tags":[],"width":7621,"height":5000,"format":"PNG","url":"https://znth.tv/images/logo.png"}
 {"channel":"ZeopTV.re","feed":null,"in_use":true,"tags":[],"width":512,"height":187,"format":"PNG","url":"https://i.imgur.com/LGZ4HkP.png"}
 {"channel":"ZeriTV.xk","feed":null,"in_use":true,"tags":[],"width":114,"height":44,"format":"PNG","url":"https://i.imgur.com/nx03blS.png"}
 {"channel":"ZerounoTVMusic.it","feed":null,"in_use":true,"tags":[],"width":512,"height":105,"format":"PNG","url":"https://i.imgur.com/RMPVvGR.png"}
@@ -36007,6 +36021,7 @@
 {"channel":"ZiggoSport6.nl","feed":null,"in_use":true,"tags":[],"width":960,"height":367,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png"}
 {"channel":"ZiggoSportExtra.nl","feed":null,"in_use":true,"tags":[],"width":127,"height":48,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg"}
 {"channel":"ZiggoSportExtra.nl","feed":null,"in_use":true,"tags":[],"width":960,"height":367,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png"}
+{"channel":"ZikaTV.fr","feed":null,"in_use":true,"tags":[],"width":544,"height":256,"format":"SVG","url":"https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg"}
 {"channel":"ZIKPROMOTV.cm","feed":null,"in_use":true,"tags":[],"width":256,"height":256,"format":"PNG","url":"https://i.imgur.com/84o3xKC.png"}
 {"channel":"ZillarBartaNews.in","feed":null,"in_use":true,"tags":[],"width":344,"height":385,"format":"JPEG","url":"https://i.imgur.com/6uestzY.jpeg"}
 {"channel":"ZillarBartaNews.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png"}

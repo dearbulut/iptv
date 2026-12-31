@@ -66929,7 +66929,7 @@
 {"channel":"CBeebiesMiddleEast.uk","feed":"SD","site":"melita.com","site_id":"8a2323cc-73de-4824-b6a7-98aaee0cfdc5","site_name":"CBeeBies HD","lang":"en","sources":[]}
 {"channel":"BBCEarth.uk","feed":"Greece","site":"melita.com","site_id":"8de17b4d-1798-402f-927e-cac7e1d38103","site_name":"BBC Earth HD","lang":"en","sources":[]}
 {"channel":"TGCom24.it","feed":"SD","site":"melita.com","site_id":"8f5204cc-d20e-4f8f-a463-b9f6a50adf1e","site_name":"TGCOM 24","lang":"it","sources":[]}
-{"channel":null,"feed":null,"site":"melita.com","site_id":"9a077164-80c8-473b-b97f-9e7c4f749fa1","site_name":"NET HD","lang":"en","sources":[]}
+{"channel":"NET.mt","feed":"SD","site":"melita.com","site_id":"9a077164-80c8-473b-b97f-9e7c4f749fa1","site_name":"NET HD","lang":"en","sources":[]}
 {"channel":"Eurosport1.fr","feed":"France","site":"melita.com","site_id":"9b2ff2da-b9d9-4ef7-be19-c16f7b6981f3","site_name":"Eurosport HD","lang":"en","sources":[]}
 {"channel":"BBCNews.uk","feed":"Europe","site":"melita.com","site_id":"9b3f6254-4f89-4a4b-9046-dc4c4f03b928","site_name":"BBC News","lang":"en","sources":[]}
 {"channel":null,"feed":null,"site":"melita.com","site_id":"9c9f5e3e-a78a-463e-b147-4cfc5207dba0","site_name":"Promo Channel","lang":"en","sources":[]}
@@ -67033,7 +67033,7 @@
 {"channel":"StingrayiConcerts.ca","feed":"SD","site":"melita.com","site_id":"f47884ed-751b-4656-99a7-26dc294476de","site_name":"iConcerts HD","lang":"en","sources":[]}
 {"channel":"TVEInternacionalEuropeAsia.es","feed":"SD","site":"melita.com","site_id":"fb8b9877-9af9-449e-9e6d-ee5cb1e2d417","site_name":"TVE Internacional","lang":"es","sources":[]}
 {"channel":null,"feed":null,"site":"melita.com","site_id":"ff10cb21-d45d-46dc-8b98-6d9cf5abd9aa","site_name":"Melita More HD","lang":"en","sources":[]}
-{"channel":null,"feed":null,"site":"melita.com","site_id":"ff41ddd8-8650-4921-bf99-e625d75f3605","site_name":"TVMSport+","lang":"en","sources":[]}
+{"channel":"TVMsportPlus.mt","feed":"SD","site":"melita.com","site_id":"ff41ddd8-8650-4921-bf99-e625d75f3605","site_name":"TVMSport+","lang":"en","sources":[]}
 {"channel":"1Plus1UnitedNews.ua","feed":"SD","site":"meo.pt","site_id":"1E1UNEW","site_name":"1+1 United News","lang":"pt","sources":[]}
 {"channel":"1Plus1International.ua","feed":"SD","site":"meo.pt","site_id":"1E1INT","site_name":"1+1 International","lang":"pt","sources":[]}
 {"channel":"24Horas.es","feed":"SD","site":"meo.pt","site_id":"TVE24HD","site_name":"TVE24","lang":"pt","sources":[]}
