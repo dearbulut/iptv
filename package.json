@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "commander": "^15.1.0",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
