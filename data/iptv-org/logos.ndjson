@@ -14935,7 +14935,7 @@
 {"channel":"KaravanaTV.cl","feed":null,"in_use":true,"tags":[],"width":246,"height":154,"format":"PNG","url":"https://i.imgur.com/uiaWFbx.png"}
 {"channel":"KaravanaUrbano.cl","feed":null,"in_use":true,"tags":[],"width":280,"height":160,"format":"JPEG","url":"https://i.imgur.com/wIQYUe1.jpeg"}
 {"channel":"KaravanTV.ua","feed":null,"in_use":true,"tags":[],"width":512,"height":160,"format":"PNG","url":"https://i.imgur.com/nxEDdB0.png"}
-{"channel":"KarbalaDocumentary.iq","feed":null,"in_use":true,"tags":[],"width":96,"height":64,"format":"PNG","url":"https://www.karbala-tv.iq/documentary/static/img/logo.png"}
+{"channel":"KarbalaDocumentary.iq","feed":null,"in_use":true,"tags":[],"width":554,"height":554,"format":"PNG","url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXelKhgdr5XCN4IGOVo6lle8A4ghx489SOESSjmcJeyPHFpB6tLioiC10&s=10"}
 {"channel":"KarbalaSatelliteChannel.iq","feed":null,"in_use":true,"tags":[],"width":71,"height":94,"format":"PNG","url":"https://i.imgur.com/uXUHM9L.png"}
 {"channel":"KarbalaTV.iq","feed":null,"in_use":true,"tags":[],"width":331,"height":512,"format":"PNG","url":"https://i.imgur.com/jPykyMf.png"}
 {"channel":"KarcagTV.hu","feed":null,"in_use":true,"tags":[],"width":165,"height":77,"format":"PNG","url":"https://i.imgur.com/QcrVj3Q.png"}
@@ -18091,6 +18091,7 @@
 {"channel":"MoconomyEconomyFinanceInfotainment.us","feed":null,"in_use":true,"tags":[],"width":512,"height":58,"format":"PNG","url":"https://i.imgur.com/GvqbLZB.png"}
 {"channel":"ModaHuancayoTV.pe","feed":null,"in_use":true,"tags":[],"width":242,"height":242,"format":"PNG","url":"https://i.imgur.com/Bb9U3Xy.png"}
 {"channel":"ModernEducationChannel.cn","feed":null,"in_use":true,"tags":[],"width":200,"height":200,"format":"JPEG","url":"https://image.qcc.com/product/66d8b7f2-9aac-4323-962b-cd746731a17b.jpg?x-oss-process=style/logo_200"}
+{"channel":"ModernmtiTV.eg","feed":null,"in_use":true,"tags":[],"width":524,"height":294,"format":"JPEG","url":"https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPAYjxa572RwcBecrUSvAOBPrQV9SnBy_rdxES2oqbaucJjODHLqwp3Qs4i0Q"}
 {"channel":"ModoViagem.br","feed":null,"in_use":true,"tags":[],"width":104,"height":45,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/f/ff/Logotipo_do_Modo_Viagem.svg"}
 {"channel":"MOFTV.ke","feed":null,"in_use":true,"tags":[],"width":512,"height":472,"format":"PNG","url":"https://i.imgur.com/XVBNfaa.png"}
 {"channel":"MOGPATV.gh","feed":null,"in_use":true,"tags":[],"width":435,"height":131,"format":"PNG","url":"https://i.imgur.com/34PmVAq.png"}
@@ -18461,9 +18462,9 @@
 {"channel":"MTV3MaxSport1.fi","feed":"HD","in_use":false,"tags":[],"width":478,"height":104,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/a/ad/MTV3_Max_Sport_1_HD.png"}
 {"channel":"MTV3MaxSport1.fi","feed":null,"in_use":false,"tags":[],"width":541,"height":133,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/2/21/MTV3_Max_Sport_1_2012.png"}
 {"channel":"MTV3MaxSport2.fi","feed":null,"in_use":false,"tags":[],"width":416,"height":100,"format":"WebP","url":"https://static.wikia.nocookie.net/logopedia/images/e/e0/MTV3_Max_Sport_2_2012.png"}
-{"channel":"MTV80s.uk","feed":null,"in_use":true,"tags":[],"width":393,"height":485,"format":"PNG","url":"https://i.imgur.com/N9e5hv5.png"}
+{"channel":"MTV80s.uk","feed":null,"in_use":false,"tags":[],"width":393,"height":485,"format":"PNG","url":"https://i.imgur.com/N9e5hv5.png"}
 {"channel":"MTV80s.uk","feed":null,"in_use":true,"tags":[],"width":810,"height":880,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/8/8e/MTV_80s_2022.png"}
-{"channel":"MTV90s.uk","feed":null,"in_use":true,"tags":[],"width":393,"height":490,"format":"PNG","url":"https://i.imgur.com/au5zhwP.png"}
+{"channel":"MTV90s.uk","feed":null,"in_use":false,"tags":[],"width":393,"height":490,"format":"PNG","url":"https://i.imgur.com/au5zhwP.png"}
 {"channel":"MTV90s.uk","feed":null,"in_use":true,"tags":[],"width":298,"height":336,"format":"SVG","url":"https://upload.wikimedia.org/wikipedia/commons/9/9e/MTV_90s_2022.svg"}
 {"channel":"MTVAfrica.za","feed":null,"in_use":true,"tags":[],"width":960,"height":594,"format":"PNG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png"}
 {"channel":"MTVAitio.fi","feed":null,"in_use":true,"tags":[],"width":500,"height":500,"format":"PNG","url":"https://i.imgur.com/1Fh5bMe.png"}
@@ -19448,6 +19449,7 @@
 {"channel":"NDTVIndia.in","feed":null,"in_use":true,"tags":[],"width":376,"height":288,"format":"PNG","url":"https://jiotvimages.cdn.jio.com/dare_images/images/NDTV_India.png"}
 {"channel":"NDTVIndia.in","feed":null,"in_use":true,"tags":[],"width":577,"height":416,"format":"PNG","url":"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png"}
 {"channel":"NDTVLANKA.lk","feed":null,"in_use":true,"tags":[],"width":290,"height":90,"format":"PNG","url":"https://i.imgur.com/5cyTVRJ.png"}
+{"channel":"NDTVLANKA.lk","feed":null,"in_use":true,"tags":[],"width":1600,"height":440,"format":"PNG","url":"https://www.ndtvlanka.lk/wp-content/uploads/2026/10/NDTVLANKA-LOGO-PNG-1.png"}
 {"channel":"NDTVMadhyaPradeshChhattisgarh.in","feed":null,"in_use":true,"tags":[],"width":720,"height":540,"format":"PNG","url":"https://dtil.tmsimg.com/assets/s158324_ld_h15_aa.png?lock=720x540"}
 {"channel":"NDTVMadhyaPradeshChhattisgarh.in","feed":null,"in_use":true,"tags":[],"width":2000,"height":1225,"format":"PNG","url":"https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NDTV-MP-logo-Transparent.png"}
 {"channel":"NDTVMadhyaPradeshChhattisgarh.in","feed":null,"in_use":true,"tags":[],"width":576,"height":416,"format":"PNG","url":"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MPCG/images/LOGO_HD/image.png"}
@@ -19545,6 +19547,7 @@
 {"channel":"NET5.nl","feed":null,"in_use":true,"tags":[],"width":1165,"height":951,"format":"JPEG","url":"https://upload.wikimedia.org/wikipedia/commons/4/4f/Net5_Logo_2023.jpg"}
 {"channel":"NET5.nl","feed":null,"in_use":true,"tags":[],"width":250,"height":80,"format":"JPEG","url":"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Net5_Logo_2023.jpg/250px-Net5_Logo_2023.jpg"}
 {"channel":"NetalkoleTV.ht","feed":null,"in_use":true,"tags":[],"width":176,"height":192,"format":"PNG","url":"https://i.imgur.com/SdVrpzY.png"}
+{"channel":"NetergyInfo.ro","feed":null,"in_use":true,"tags":[],"width":715,"height":208,"format":"PNG","url":"https://i.imgur.com/VIeL1tF.png"}
 {"channel":"NethraTV.lk","feed":null,"in_use":true,"tags":[],"width":512,"height":511,"format":"JPEG","url":"https://i.imgur.com/vSrIN1U.jpg"}
 {"channel":"NetmaxTV.gr","feed":null,"in_use":true,"tags":[],"width":509,"height":118,"format":"PNG","url":"https://i.imgur.com/dLvRD4k.png"}
 {"channel":"NetProTV.mg","feed":null,"in_use":true,"tags":[],"width":504,"height":206,"format":"PNG","url":"https://i.imgur.com/eKBg6oH.png"}
